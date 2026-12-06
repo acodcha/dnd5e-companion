@@ -8,30 +8,30 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ## Generic Humanoids
 
-- [Commoner](#commoner)
-- [Bandit](#bandit)
-- [Cultist](#cultist)
-- [Tribal Warrior](#tribal-warrior)
-- [Acolyte](#acolyte)
-- [Guard](#guard)
-- [Noble](#noble)
-- [Scout](#scout)
-- [Thug](#thug)
-- [Spy](#spy)
-- [Apprentice Mage](#apprentice-mage)
-- [Bard](#bard)
-- [Berserker](#berserker)
-- [Cult Fanatic](#cult-fanatic)
-- [Swashbuckler](#swashbuckler)
-- [Archer](#archer)
-- [Bandit Captain](#bandit-captain)
-- [Druid](#druid)
-- [Martial Arts Adept](#martial-arts-adept)
-- [Priest](#priest)
-- [Veteran](#veteran)
-- [Gladiator](#gladiator)
-- [Knight](#knight)
-- [Kraken Priest](#kraken-priest)
+- [Commoner (CR 0)](#commoner)
+- [Bandit (CR ⅛)](#bandit)
+- [Cultist (CR ⅛)](#cultist)
+- [Tribal Warrior (CR ⅛)](#tribal-warrior)
+- [Acolyte (CR ¼)](#acolyte)
+- [Guard (CR ¼)](#guard)
+- [Noble (CR ½)](#noble)
+- [Scout (CR ½)](#scout)
+- [Thug (CR ½)](#thug)
+- [Spy (CR 1)](#spy)
+- [Apprentice Mage (CR 2)](#apprentice-mage)
+- [Bard (CR 2)](#bard)
+- [Berserker (CR 2)](#berserker)
+- [Cult Fanatic (CR 2)](#cult-fanatic)
+- [Swashbuckler (CR 2)](#swashbuckler)
+- [Archer (CR 3)](#archer)
+- [Bandit Captain (CR 3)](#bandit-captain)
+- [Druid (CR 3)](#druid)
+- [Martial Arts Adept (CR 3)](#martial-arts-adept)
+- [Priest (CR 3)](#priest)
+- [Veteran (CR 3)](#veteran)
+- [Gladiator (CR 4)](#gladiator)
+- [Knight (CR 4)](#knight)
+- [Kraken Priest (CR 4)](#kraken-priest)
 
 [(Back to Top)](#)
 
@@ -158,8 +158,8 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 ***Traits***
 
 - **Spellcasting.** The acolyte is a 2nd-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
-  - **Cantrips (at-will):** Light, Sacred Flame, Thaumaturgy.
-  - **1st level (3 slots):** Bless, Cure Wounds, Guiding Bolt.
+  - Cantrips (at-will): Light, Sacred Flame, Thaumaturgy.
+  - 1st level (3 slots): Bless, Cure Wounds, Guiding Bolt.
 
 ***Actions***
 
