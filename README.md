@@ -34,6 +34,8 @@
 
 - **[Monster Customization](docs/monster_customization):** [Challenge Rating Examples](docs/monster_customization#challenge-rating-examples), [Typical Monster Statistics](docs/monster_customization#typical-monster-statistics)
 
+- **[Rebalanced Monsters](docs/rebalanced_monsters):** [Generic Humanoids](docs/rebalanced_monsters#generic_humanoids)
+
 [(Back to Top)](#)
 
 ## Tokens
