@@ -1,13 +1,13 @@
-# Custom Monsters
+# Monster Customization
 
-- [Monster and Player Character Equivalence](#monster-and-player-character-equivalence)
-- [Custom Monster Table](#custom-monster-table)
+- [Challenge Rating Examples](#challenge-rating-examples)
+- [Typical Monster Statistics](#typical-monster-statistics)
 
 [(Back to Main Page)](../../#)
 
-## Monster and Player Character Equivalence
+## Challenge Rating Examples
 
-The following table shows the approximate combat equivalence between monster challenge ratings (CR) and player character levels. For example, a CR 1 monster is roughly equivalent to a 3rd-level player character in combat. Similarly, if a CR 1 monster is a spellcaster, it is likely a 3rd-level spellcaster.
+The following table shows the approximate combat equivalence between monster challenge ratings (CR) and player character levels, along with a few sample monsters at each challenge rating. For example, a CR 1 monster is roughly equivalent to a 3rd-level player character in combat. Similarly, if a CR 1 monster is a spellcaster, it is likely a 3rd-level spellcaster.
 
 | Monster CR | Player Character | Sample Monsters |
 | :--------: | :--------------: | :-------------- |
@@ -42,7 +42,7 @@ The following table shows the approximate combat equivalence between monster cha
 
 [(Back to Top)](#)
 
-## Custom Monster Table
+## Typical Monster Statistics
 
 The following table shows the typical statistics of monsters of various challenge ratings. As usual, follow the guidelines in the *Dungeon Master's Guide* when customizing monsters.
 
