@@ -32,6 +32,21 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - [Gladiator (CR 4)](#gladiator)
 - [Knight (CR 4)](#knight)
 - [Kraken Priest (CR 4)](#kraken-priest)
+- [Bone Knight (CR 5)](#bone-knight)
+- [Mage (CR 5)](#mage)
+- [Master Thief (CR 5)](#master-thief)
+- [Abjurer (CR 7)](#abjurer)
+- [Assassin (CR 7)](#assassin)
+- [Blackguard (CR 7)](#blackguard)
+- [Diviner (CR 7)](#diviner)
+- [Illusionist (CR 7)](#illusionist)
+- [Champion (CR 9)](#champion)
+- [Conjurer (CR 9)](#conjurer)
+- [Enchanter (CR 9)](#enchanter)
+- [Evoker (CR 9)](#evoker)
+- [Necromancer (CR 9)](#necromancer)
+- [Transmuter (CR 9)](#transmuter)
+- [War Priest (CR 9)](#war-priest)
 
 [(Back to Top)](#)
 
@@ -726,7 +741,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - **Saving Throws:** CON +4.
 - **Skills:** Athletics +6, Perception +2, Persuasion +4.
 - **Senses:** Passive Perception 12.
-- **Languages:** Any one language (usually Common)
+- **Languages:** Any one language (usually Common).
 - **Challenge:** 4 (1100 XP).
 - **Proficiency Bonus:** +2.
 
@@ -781,9 +796,586 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ***Actions***
 
-- **Trident (Melee, Two-Handed).** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 4 (1d8) piercing damage.
-- **Trident (Melee, One-Handed).** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.
-- **Trident (Thrown).** Ranged Weapon Attack: +2, range 20/60 ft., one target. Hit: 3 (1d6) piercing damage.
-- **Voice of the Kraken (Recharge 5–6).** A kraken speaks through the priest with a thunderous voice audible within 300 feet. Creatures of the priest’s choice that can hear the kraken’s words (which are spoken in Primordial) must succeed on a DC 14 Charisma saving throw or be frightened for 1 minute. A frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+- **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Voice of the Kraken (Recharge 5–6).** A kraken speaks through the priest with a thunderous voice audible within 300 feet. Creatures of the priest's choice that can hear the kraken's words (which are spoken in Primordial) must succeed on a DC 14 Charisma saving throw or be frightened for 1 minute. A frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Bone Knight
+
+***Medium humanoid (any race), any non-good alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 18 (+4) | 11 (+0) | 14 (+2) | 11 (+0) | 11 (+0) | 16 (+3) |
+
+- **Armor Class:** 18 (plate armor).
+- **Hit Points:** 84 (13d8+26).
+- **Speed:** 30 ft.
+- **Saving Throws:** CON +5, CHA +6.
+- **Skills:** Athletics +7, Intimidation +6, Perception +3, Persuasion +6.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
+- **Languages:** Any one language (usually Common).
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Marshall Undead.** Unless the bone knight is incapacitated, undead creatures of its choice within 60 feet of it have advantage on saving throws against features that turn undead.
+- **Spellcasting.** The bone knight is a 5th-level spellcaster. Its spellcast­ing ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It knows the following spells:
+  - 1st level (4 slots): Command, Compelled Duel, Detect Evil and Good, Thunderous Smite, Wrathful Smite.
+  - 2nd level (3 slots): Branding Smite, Find Steed, Lesser Restoration, Magic Weapon.
+  - 3rd level (2 slots): Blinding Smite, Dispel Magic, Spirit Shroud.
+
+***Bonus Actions***
+
+- **Commander of Bones.** As a bonus action, the bone knight can target one skeleton or zombie it can see within 30 feet of it. The tar­get must make a DC 14 Wisdom saving throw. On a failed save, the target must obey the bone knight's commands until the bone knight dies or until the bone knight releases it as a bonus action. The bone knight can command up to twelve undead at a time this way.
+
+***Reactions***
+
+- **Parry.** The bone knight adds 3 to its AC against one melee attack that would hit it. To do so, the bone knight must see the attacker and be wielding a melee weapon.
+
+***Actions***
+
+- **Multiattack.** The bone knight makes two melee weapon attacks.
+- **Greatsword.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 11 (2d6+4) slashing damage.
+- **Warhammer (Two-Handed).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 9 (1d10+4) bludgeoning damage.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 8 (1d8+4) bludgeoning damage.
+- **Javelin (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 7 (1d6+4) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +7, range 30/120 ft., one target. Hit: 7 (1d6+4) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Mage
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 14 (+2) | 12 (+1) | 18 (+4) | 13 (+1) | 15 (+2) |
+
+- **Armor Class:** 12 (15 with Mage Armor).
+- **Hit Points:** 44 (8d8+8).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** INT +7, WIS +4.
+- **Skills:** Arcana +7, History +7, Investigation +7, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Any four languages.
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Spellcasting.** The mage is an 8th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Fire Bolt, Mage Hand, Mind Sliver, Prestidigitation.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Shield.
+  - 2nd level (3 slots): Blur, Hold Person, Mirror Image, Misty Step, Suggestion, Tasha's Mind Whip.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Sending.
+  - 4th level (2 slots): Confusion, Dimension Door, Sickening Radiance.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Master Thief
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+0) | 18 (+4) | 12 (+1) | 14 (+2) | 13 (+1) | 13 (+1) |
+
+- **Armor Class:** 16 (studded leather armor).
+- **Hit Points:** 60 (11d8+11).
+- **Speed:** 30 ft.
+- **Saving Throws:** DEX +7, INT +5.
+- **Skills:** Acrobatics +7, Athletics +3, Deception +4, Investigation +5, Perception +7, Sleight of Hand +7, Stealth +7.
+- **Senses:** Passive Perception 17.
+- **Languages:** Thieves' Cant plus any one language (usually Common).
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Evasion.** If the master thief is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the master thief instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.
+- **Sneak Attack (1/Turn).** The master thief deals an extra 14 (4d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of the master thief that isn't incapacitated and the master thief doesn't have disadvantage on the attack roll.
+
+***Bonus Actions***
+
+- **Cunning Action.** The master thief can take the Dash, Disengage, or Hide action as a bonus action.
+
+***Reactions***
+
+- **Uncanny Dodge.** The master thief halves the damage that it takes from an attack that hits it. The master thief must be able to see the attacker.
+
+***Actions***
+
+- **Multiattack.** The master thief makes two melee weapon attacks.
+- **Heavy Crossbow.** Ranged Weapon Attack: +7, range 100/400 ft., one target. Hit: 9 (1d10+4) piercing damage.
+- **Rapier.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 8 (1d8+4) piercing damage.
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 6 (1d4+4) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Abjurer
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 14 (+2) | 14 (+2) | 20 (+5) | 13 (+1) | 15 (+2) |
+
+- **Armor Class:** 12 (15 with Mage Armor).
+- **Hit Points:** 91 (14d8+28).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** INT +8, WIS +4.
+- **Skills:** Arcana +8, History +8, Investigation +8, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Any four languages.
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Spellcasting.** The abjurer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Blade Ward, Light, Mage Hand, Mind Sliver, Prestidigitation.
+  - 1st level (4 slots): Absorb Elements, Alarm, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Protection from Evil and Good, Shield.
+  - 2nd level (3 slots): Arcane Lock, Mirror Image, Misty Step.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Glyph of Warding, Intellect Fortress, Magic Circle, Nondetection, Protection from Energy, Remove Curse, Sending.
+  - 4th level (3 slots): Banishment, Dimension Door, Mordenkainen's Private Sanctum, Stoneskin.
+  - 5th level (2 slots): Planar Binding, Teleportation Circle.
+  - 6th level (1 slot): Globe of Invulnerability.
+  - 7th level (1 slot): Symbol.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Assassin
+
+***Medium humanoid (any race), any non-good alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+0) | 20 (+5) | 13 (+1) | 14 (+2) | 14 (+2) | 13 (+1) |
+
+- **Armor Class:** 17 (studded leather armor).
+- **Hit Points:** 77 (14d8+14).
+- **Speed:** 30 ft., climb 15 ft.
+- **Saving Throws:** DEX +8, INT +5.
+- **Skills:** Acrobatics +8, Athletics +3, Deception +4, Investigation +5, Perception +8, Sleight of Hand +8, Stealth +8.
+- **Senses:** Passive Perception 18.
+- **Languages:** Thieves' Cant plus any one language (usually Common).
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Assassinate.** During its first turn, the assassin has advantage on attack rolls against any creature that hasn't taken a turn. Any hit the assassin scores against a surprised creature is a critical hit.
+- **Evasion.** If the assassin is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the assassin instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.
+- **Poisoned Weapons.** The assassin's weapons and ammunition are poisoned with serpent venom (included in the attacks).
+- **Sneak Attack (1/Turn).** The assassin deals an extra 21 (6d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 feet of an ally of the assassin that isn't incapacitated and the assassin doesn't have disadvantage on the attack roll.
+
+***Bonus Actions***
+
+- **Cunning Action.** The assassin can take the Dash, Disengage, or Hide action as a bonus action.
+
+***Reactions***
+
+- **Uncanny Dodge.** The assassin halves the damage that it takes from an attack that hits it. The assassin must be able to see the attacker.
+
+***Actions***
+
+- **Multiattack.** The assassin makes two melee weapon attacks.
+- **Heavy Crossbow.** Ranged Weapon Attack: +8, range 100/400 ft., one target. Hit: 10 (1d10+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Rapier.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 9 (1d8+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Dagger (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 7 (1d4+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Dagger (Thrown).** Ranged Weapon Attack: +8, range 20/60 ft., one target. Hit: 7 (1d4+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Blackguard
+
+***Medium humanoid (any race), any non-good alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 20 (+5) | 11 (+0) | 14 (+2) | 11 (+0) | 12 (+1) | 17 (+3) |
+
+- **Armor Class:** 18 (plate armor).
+- **Hit Points:** 143 (22d8+44).
+- **Speed:** 30 ft.
+- **Saving Throws:** WIS +4, CHA +6.
+- **Skills:** Athletics +8, Deception +6, Intimidation +6, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Any one language (usually Common).
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Spellcasting.** The blackguard is a 6th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It knows the following spells:
+  - 1st level (4 slots): Command, Compelled Duel, Detect Evil and Good, Protection from Evil and Good, Thunderous Smite, Wrathful Smite.
+  - 2nd level (3 slots): Branding Smite, Find Steed, Lesser Restoration, Magic Weapon, Protection from Poison.
+  - 3rd level (3 slots): Blinding Smite, Dispel Magic, Remove Curse, Spirit Shroud.
+
+***Reactions***
+
+- **Parry.** The blackguard adds 3 to its AC against one melee attack that would hit it. To do so, the blackguard must see the attacker and be wielding a melee weapon.
+
+***Actions***
+
+- **Multiattack.** The blackguard makes three melee weapon attacks or two thrown javelin attacks.
+- **Greatsword.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage.
+- **Warhammer (Two-Handed).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 10 (1d10+5) bludgeoning damage.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 9 (1d8+5) bludgeoning damage.
+- **Javelin (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +8, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Diviner
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 14 (+2) | 14 (+2) | 20 (+5) | 13 (+1) | 15 (+2) |
+
+- **Armor Class:** 12 (15 with Mage Armor).
+- **Hit Points:** 91 (14d8+28).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** INT +8, WIS +4.
+- **Skills:** Arcana +8, History +8, Investigation +8, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Any four languages.
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Spellcasting.** The diviner is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Mage Hand, Message, Mind Sliver, Prestidigitation, True Strike.
+  - 1st level (4 slots): Absorb Elements, Comprehend Languages, Detect Magic, Feather Fall, Identify, Mage Armor, Magic Missile, Shield.
+  - 2nd level (3 slots): Augury, Detect Thoughts, Locate Object, Mind Spike, Mirror Image, Misty Step, See Invisibility.
+  - 3rd level (3 slots): Clairvoyance, Counterspell, Dispel Magic, Fireball, Fly, Sending, Tongues.
+  - 4th level (3 slots): Arcane Eye, Dimension Door, Divination, Locate Creature.
+  - 5th level (2 slots): Rary's Telepathic Bond, Scrying, Teleportation Circle.
+  - 6th level (1 slot): True Seeing.
+  - 7th level (1 slot): Teleport.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Illusionist
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 14 (+2) | 14 (+2) | 20 (+5) | 13 (+1) | 15 (+2) |
+
+- **Armor Class:** 12 (15 with Mage Armor).
+- **Hit Points:** 91 (14d8+28).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** INT +8, WIS +4.
+- **Skills:** Arcana +8, History +8, Investigation +8, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Any four languages.
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Spellcasting.** The illusionist is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Light, Mage Hand, Mind Sliver, Minor Illusion, Prestidigitation.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Disguise Self, Feather Fall, Longstrider, Mage Armor, Magic Missile, Shield, Silent Image.
+  - 2nd level (3 slots): Blur, Invisibility, Mirror Image, Misty Step, Nystul's Magic Aura, Phantasmal Force, Shadow Blade.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fear, Fireball, Fly, Hypnotic Pattern, Major Image, Sending.
+  - 4th level (3 slots): Dimension Door, Greater Invisibility, Hallucinatory Terrain, Phantasmal Killer.
+  - 5th level (2 slots): Dream, Mislead, Teleportation Circle.
+  - 6th level (1 slot): Mental Prison, Programmed Illusion.
+  - 7th level (1 slot): Mirage Arcane.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Champion
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 20 (+5) | 18 (+4) | 16 (+3) | 11 (+0) | 13 (+1) | 11 (+0) |
+
+- **Armor Class:** 18 (plate armor).
+- **Hit Points:** 180 (24d8+72).
+- **Speed:** 30 ft.
+- **Saving Throws:** STR +9, CON +7, WIS +5.
+- **Skills:** Acrobatics +8, Athletics +13, Intimidation +4, Perception +5.
+- **Senses:** Passive Perception 15.
+- **Languages:** Any one language (usually Common).
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Brave.** The champion has advantage on saving throws against being frightened.
+
+***Reactions***
+
+- **Parry.** The champion adds 4 to its AC against one melee attack that would hit it. To do so, the champion must see the attacker and be wielding a melee weapon.
+
+***Actions***
+
+- **Multiattack.** The champion makes four melee weapon attacks, four attacks with its longbow, or three thrown handaxe attacks.
+- **Greatsword.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage.
+- **Warhammer (Two-Handed).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 10 (1d10+5) bludgeoning damage.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 9 (1d8+5) bludgeoning damage.
+- **Handaxe (Melee).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage.
+- **Handaxe (Thrown).** Ranged Weapon Attack: +9, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage.
+- **Longbow.** Ranged Weapon Attack: +8, range 150/600 ft., one target. Hit: 8 (1d8+4) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Conjurer
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
+
+- **Armor Class:** 13 (16 with Mage Armor).
+- **Hit Points:** 78 (12d8+24).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +6, INT +9, WIS +6.
+- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any four languages.
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The conjurer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Acid Splash, Light, Mage Hand, Poison Spray, Prestidigitation, Sword Burst.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Ice Knife, Longstrider, Mage Armor, Shield, Tenser's Floating Disk.
+  - 2nd level (3 slots): Flaming Sphere, Mirror Image, Misty Step, Vortex Warp, Web.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fly, Sending, Sleet Storm, Stinking Cloud, Thunder Step, Tidal Wave.
+  - 4th level (3 slots): Dimension Door, Evard's Black Tentacles, Summon Greater Demon, Watery Sphere.
+  - 5th level (2 slots): Cloudkill, Conjure Elemental, Far Step, Steel Wind Strike, Teleportation Circle.
+  - 6th level (1 slot): Scatter.
+  - 7th level (1 slot): Teleport.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Enchanter
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
+
+- **Armor Class:** 13 (16 with Mage Armor).
+- **Hit Points:** 78 (12d8+24).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +6, INT +9, WIS +6.
+- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any four languages.
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The enchanter is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Friends, Light, Mage Hand, Mind Sliver, Message, Prestidigitation.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Shield, Sleep, Tasha's Hideous Laughter.
+  - 2nd level (3 slots): Hold Person, Mirror Image, Misty Step, Suggestion, Tasha's Mind Whip.
+  - 3rd level (3 slots): Catnap, Counterspell, Dispel Magic, Enemies Abound, Fly, Sending.
+  - 4th level (3 slots): Confusion, Dimension Door, Raulothim's Psychic Lance.
+  - 5th level (2 slots): Geas, Hold Monster, Synaptic Static, Teleportation Circle.
+  - 6th level (1 slot): Mass Suggestion, Otto's Irresistible Dance.
+  - 7th level (1 slot): Power Word Pain.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Evoker
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
+
+- **Armor Class:** 13 (16 with Mage Armor).
+- **Hit Points:** 78 (12d8+24).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +6, INT +9, WIS +6.
+- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any four languages.
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The evoker is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Fire Bolt, Light, Mage Hand, Prestidigitation, Ray of Frost, Shocking Grasp.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Shield, Thunderwave.
+  - 2nd level (3 slots): Continual Flame, Gust of Wind, Mirror Image, Misty Step, Rime's Binding Ice, Shatter, Warding Wind.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Lightning Bolt, Sending.
+  - 4th level (3 slots): Dimension Door, Otiluke's Resilient Sphere, Sickening Radiance, Storm Sphere, Wall of Fire.
+  - 5th level (2 slots): Bigby's Hand, Cone of Cold, Teleportation Circle, Wall of Force.
+  - 6th level (1 slot): Chain Lightning, Sunbeam, Wall of Ice.
+  - 7th level (1 slot): Crown of Stars, Prismatic Spray.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Necromancer
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
+
+- **Armor Class:** 13 (16 with Mage Armor).
+- **Hit Points:** 78 (12d8+24).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +6, INT +9, WIS +6.
+- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
+- **Damage Resistances:** Necrotic.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any four languages.
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The necromancer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Chill Touch, Light, Mage Hand, Poison Spray, Prestidigitation, Toll the Dead.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Ray of Sickness, Shield.
+  - 2nd level (3 slots): Blindness/Deafness, Gentle Repose, Misty Step, Ray of Enfeeblement.
+  - 3rd level (3 slots): Animate Dead, Bestow Curse, Counterspell, Dispel Magic, Speak with Dead, Spirit Shroud, Vampiric Touch.
+  - 4th level (3 slots): Blight, Dimension Door, Evard's Black Tentacles.
+  - 5th level (2 slots): Cloudkill, Danse Macabre, Enervation, Negative Energy Flood, Teleportation Circle.
+  - 6th level (1 slot): Circle of Death, Create Undead, Eyebite.
+  - 7th level (1 slot): Finger of Death.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Transmuter
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
+
+- **Armor Class:** 13 (16 with Mage Armor).
+- **Hit Points:** 78 (12d8+24).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +6, INT +9, WIS +6.
+- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any four languages.
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The transmuter is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Gust, Light, Mage Hand, Mending, Mold Earth, Prestidigitation.
+  - 1st level (4 slots): Absorb Elements, Catapult, Detect Magic, Feather Fall, Jump, Longstrider, Mage Armor, Shield.
+  - 2nd level (3 slots): Alter Self, Enlarge/Reduce, Knock, Levitate, Maximillian's Earthen Grasp, Mirror Image, Misty Step.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Erupting Earth, Fly, Haste, Sending, Slow.
+  - 4th level (3 slots): Dimension Door, Fabricate, Polymorph.
+  - 5th level (2 slots): Animate Objects, Control Winds, Telekinesis, Teleportation Circle.
+  - 6th level (1 slot): Disintegrate, Mold Earth.
+  - 7th level (1 slot): Reverse Gravity.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### War Priest
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 10 (+0) | 16 (+3) | 13 (+1) | 20 (+5) | 15 (+2) |
+
+- **Armor Class:** 20 (plate armor, shield).
+- **Hit Points:** 120 (16d8+48).
+- **Speed:** 30 ft.
+- **Saving Throws:** CON +7, WIS +9, CHA +6.
+- **Skills:** Athletics +7, Insight +9, Medicine +9, Persuasion +6, Religion +5.
+- **Senses:** Passive Perception 15.
+- **Languages:** Any two languages.
+- **Challenge:** 9 (5000 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The war priest is a 14th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Light, Mending, Sacred Flame, Spare the Dying, Thaumaturgy, Word of Radiance.
+  - 1st level (4 slots): Bless, Ceremony, Command, Cure Wounds, Detect Magic, Detect Poison and Disease, Guiding Bolt, Healing Word, Protection from Evil and Good.
+  - 2nd level (3 slots): Augury, Gentle Repose, Hold Person, Lesser Restoration, Misty Step, Protection from Poison, Silence, Spiritual Weapon.
+  - 3rd level (3 slots): Aura of Vitality, Daylight, Dispel Magic, Mass Healing Word, Remove Curse, Revivify, Spirit Guardians.
+  - 4th level (3 slots): Aura of Purity, Banishment, Death Ward, Divination, Freedom of Movement, Guardian of Faith.
+  - 5th level (2 slots): Dawn, Flame Strike, Greater Restoration, Mass Cure Wounds, Raise Dead.
+  - 6th level (1 slot): Heal, Sunbeam, True Seeing, Word of Recall.
+  - 7th level (1 slot): Fire Storm, Regenerate, Resurrection.
+
+***Actions***
+
+- **Multiattack.** The war priest makes two melee weapon attacks.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 6 (1d8+2) bludgeoning damage.
+- **Light Hammer (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
+- **Light Hammer (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
+- **Turn Undead (1/Day).** Each undead that can see or hear the war priest within 30 feet of it must make a DC 17 Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from the war priest as it can, and it can't willingly move to a space within 30 feet of the war priest. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
