@@ -40,13 +40,16 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - [Blackguard (CR 7)](#blackguard)
 - [Diviner (CR 7)](#diviner)
 - [Illusionist (CR 7)](#illusionist)
-- [Champion (CR 9)](#champion)
+- [Champion (CR 8)](#champion)
 - [Conjurer (CR 9)](#conjurer)
 - [Enchanter (CR 9)](#enchanter)
 - [Evoker (CR 9)](#evoker)
 - [Necromancer (CR 9)](#necromancer)
 - [Transmuter (CR 9)](#transmuter)
-- [War Priest (CR 9)](#war-priest)
+- [War Priest (CR 11)](#war-priest)
+- [Warlord (CR 12)](#warlord)
+- [Archdruid (CR 13)](#archdruid)
+- [Archmage (CR 13)](#archmage)
 
 [(Back to Top)](#)
 
@@ -1122,17 +1125,17 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 20 (+5) | 18 (+4) | 16 (+3) | 11 (+0) | 13 (+1) | 11 (+0) |
+| 20 (+5) | 18 (+4) | 14 (+2) | 11 (+0) | 13 (+1) | 11 (+0) |
 
 - **Armor Class:** 18 (plate armor).
-- **Hit Points:** 180 (24d8+72).
+- **Hit Points:** 156 (24d8+48).
 - **Speed:** 30 ft.
-- **Saving Throws:** STR +9, CON +7, WIS +5.
-- **Skills:** Acrobatics +8, Athletics +13, Intimidation +4, Perception +5.
-- **Senses:** Passive Perception 15.
+- **Saving Throws:** CON +5, WIS +4.
+- **Skills:** Acrobatics +7, Athletics +8, Intimidation +3, Perception +4.
+- **Senses:** Passive Perception 14.
 - **Languages:** Any one language (usually Common).
-- **Challenge:** 9 (5000 XP).
-- **Proficiency Bonus:** +4.
+- **Challenge:** 8 (3900 XP).
+- **Proficiency Bonus:** +3.
 
 ***Traits***
 
@@ -1140,17 +1143,17 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ***Reactions***
 
-- **Parry.** The champion adds 4 to its AC against one melee attack that would hit it. To do so, the champion must see the attacker and be wielding a melee weapon.
+- **Parry.** The champion adds 3 to its AC against one melee attack that would hit it. To do so, the champion must see the attacker and be wielding a melee weapon.
 
 ***Actions***
 
 - **Multiattack.** The champion makes four melee weapon attacks, four attacks with its longbow, or three thrown handaxe attacks.
-- **Greatsword.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage.
-- **Warhammer (Two-Handed).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 10 (1d10+5) bludgeoning damage.
-- **Warhammer (One-Handed).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 9 (1d8+5) bludgeoning damage.
-- **Handaxe (Melee).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage.
-- **Handaxe (Thrown).** Ranged Weapon Attack: +9, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage.
-- **Longbow.** Ranged Weapon Attack: +8, range 150/600 ft., one target. Hit: 8 (1d8+4) piercing damage.
+- **Greatsword.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage.
+- **Warhammer (Two-Handed).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 10 (1d10+5) bludgeoning damage.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 9 (1d8+5) bludgeoning damage.
+- **Handaxe (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage.
+- **Handaxe (Thrown).** Ranged Weapon Attack: +8, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage.
+- **Longbow.** Ranged Weapon Attack: +7, range 150/600 ft., one target. Hit: 8 (1d8+4) piercing damage.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
@@ -1346,21 +1349,21 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 15 (+2) | 10 (+0) | 16 (+3) | 13 (+1) | 20 (+5) | 15 (+2) |
+| 16 (+3) | 11 (+0) | 15 (+2) | 16 (+3) | 22 (+6) | 15 (+2) |
 
 - **Armor Class:** 20 (plate armor, shield).
-- **Hit Points:** 120 (16d8+48).
+- **Hit Points:** 149 (23d8+46).
 - **Speed:** 30 ft.
-- **Saving Throws:** CON +7, WIS +9, CHA +6.
-- **Skills:** Athletics +7, Insight +9, Medicine +9, Persuasion +6, Religion +5.
-- **Senses:** Passive Perception 15.
+- **Saving Throws:** CON +6, WIS +10, CHA +6.
+- **Skills:** Athletics +7, Insight +10, Medicine +10, Persuasion +6, Religion +7.
+- **Senses:** Passive Perception 16.
 - **Languages:** Any two languages.
-- **Challenge:** 9 (5000 XP).
+- **Challenge:** 11 (7200 XP).
 - **Proficiency Bonus:** +4.
 
 ***Traits***
 
-- **Spellcasting.** The war priest is a 14th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+- **Spellcasting.** The war priest is a 16th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
   - Cantrips (at-will): Light, Mending, Sacred Flame, Spare the Dying, Thaumaturgy, Word of Radiance.
   - 1st level (4 slots): Bless, Ceremony, Command, Cure Wounds, Detect Magic, Detect Poison and Disease, Guiding Bolt, Healing Word, Protection from Evil and Good.
   - 2nd level (3 slots): Augury, Gentle Repose, Hold Person, Lesser Restoration, Misty Step, Protection from Poison, Silence, Spiritual Weapon.
@@ -1369,6 +1372,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
   - 5th level (2 slots): Dawn, Flame Strike, Greater Restoration, Mass Cure Wounds, Raise Dead.
   - 6th level (1 slot): Heal, Sunbeam, True Seeing, Word of Recall.
   - 7th level (1 slot): Fire Storm, Regenerate, Resurrection.
+  - 8th level (1 slot): Holy Aura, Sunburst.
 
 ***Actions***
 
@@ -1376,6 +1380,133 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - **Warhammer (One-Handed).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 6 (1d8+2) bludgeoning damage.
 - **Light Hammer (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
 - **Light Hammer (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
-- **Turn Undead (1/Day).** Each undead that can see or hear the war priest within 30 feet of it must make a DC 17 Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from the war priest as it can, and it can't willingly move to a space within 30 feet of the war priest. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
+- **Turn Undead (1/Day).** Each undead that can see or hear the war priest within 30 feet of it must make a DC 18 Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from the war priest as it can, and it can't willingly move to a space within 30 feet of the war priest. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Warlord
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 22 (+6) | 20 (+5) | 16 (+3) | 11 (+0) | 13 (+1) | 15 (+2) |
+
+- **Armor Class:** 18 (plate armor).
+- **Hit Points:** 187 (25d8+75).
+- **Speed:** 30 ft.
+- **Saving Throws:** CON +7, WIS +5, CHA +6.
+- **Skills:** Acrobatics +9, Athletics +14, Perception +5, Persuasion +6.
+- **Senses:** Passive Perception 15.
+- **Languages:** Any two languages.
+- **Challenge:** 12 (8400 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Brave.** The warlord has advantage on saving throws against being frightened.
+- **Leadership.** While the warlord is not incapacitated, it can utter a special command or warning whenever a nonhostile creature that it can see within 30 feet of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the warlord. A creature can benefit from only one Leadership die at a time.
+
+***Bonus Actions***
+
+- **Command Allies.** As a bonus action, the warlord targets up to three allied creatures it can see within 30 feet of it. If a target can see or hear the warlord, the target can make one weapon attack as a reaction and gains advantage on the attack roll.
+
+***Reactions***
+
+- **Parry.** The warlord adds 4 to its AC against one melee attack that would hit it. To do so, the warlord must see the attacker and be wielding a melee weapon.
+
+***Actions***
+
+- **Multiattack.** The warlord makes four melee weapon attacks, four attacks with its longbow, or three thrown handaxe attacks.
+- **Greatsword.** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 13 (2d6+6) slashing damage.
+- **Warhammer (Two-Handed).** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 11 (1d10+6) bludgeoning damage.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 10 (1d8+6) bludgeoning damage.
+- **Handaxe (Melee).** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 9 (1d6+6) piercing damage.
+- **Handaxe (Thrown).** Ranged Weapon Attack: +10, range 30/120 ft., one target. Hit: 9 (1d6+6) piercing damage.
+- **Longbow.** Ranged Weapon Attack: +9, range 150/600 ft., one target. Hit: 9 (1d8+5) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Archdruid
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 10 (+0) | 15 (+2) | 18 (+4) | 19 (+4) | 20 (+5) | 18 (+4) |
+
+- **Armor Class:** 16 (hide armor, shield).
+- **Hit Points:** 195 (23d8+92).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** DEX +7, CON +9, INT +9, WIS +10.
+- **Skills:** Animal-Handling +10, Insight +10, Medicine +10, Nature +9, Perception +10, Survival +10.
+- **Senses:** Passive Perception 20.
+- **Languages:** Druidic plus any three languages.
+- **Challenge:** 13 (10000 XP).
+- **Proficiency Bonus:** +5.
+
+***Traits***
+
+- **Spellcasting.** The archdruid is a 20th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It can ignore the verbal and somatic components of its spells, as well as any material components that lack a cost and aren't consumed by a spell. It knows the following spells:
+  - Cantrips (at-will): Druidcraft, Gust, Mending, Poison Spray, Produce Flame, Thorn Whip.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Detect Poison and Disease, Entangle, Faerie Fire, Goodberry, Healing Word, Longstrider, Speak with Animals, Thunderwave.
+  - 2nd level (3 slots): Animal Messenger, Beast Sense, Gust of Wind, Heat Metal, Hold Person, Lesser Restoration, Locate Animals or Plants, Misty Step, Spike Growth.
+  - 3rd level (3 slots): Call Lightning, Conjure Animals, Daylight, Dispel Magic, Erupting Earth, Sleet Storm, Speak with Plants, Tidal Wave.
+  - 4th level (3 slots): Confusion, Conjure Woodland Beings, Dominate Beast, Freedom of Movement, Locate Creature, Polymorph, Wall of Fire.
+  - 5th level (3 slots): Commune with Nature, Greater Restoration, Mass Cure Wounds, Reincarnate, Scrying, Tree Stride.
+  - 6th level (2 slots): Conjure Fey, Heal, Sunbeam, Transport Via Plants, Wind Walk.
+  - 7th level (2 slots): Fire Storm, Plane Shift, Regenerate, Whirlwind.
+  - 8th level (1 slot): Animal Shapes, Sunburst.
+  - 9th level (1 slot): Foresight, Storm of Vengeance.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Change Shape.** The archdruid magically assumes the shape of a beast or elemental with a challenge rating of 6 or less. The archdruid's equipment merges with its new form and has no effect until the archdruid reverts back to its normal form. The archdruid can stay in its new form for up to 10 hours, after which it reverts to its normal form unless it uses this action again. The archdruid can also revert to its normal form by using a bonus action. The archdruid also reverts to its normal form if its new form falls unconscious, is reduced to 0 hit points, or dies.
+  - When it transforms, the archdruid's game statistics are replaced by the statistics of the new form, but it retains its alignment, personality, and Intelligence, Wisdom, and Charisma scores. It also retains all of its skill and saving throw proficiencies, in addition to gaining those of the new form. If the new form has the same proficiency as the archdruid and the bonus in its stat block is higher than the archdruid's, the creature's bonus is used. If the new form has any legendary or lair actions, the archdruid can't use them.
+  - When the archdruid transforms, it assumes the new form's hit points and Hit Dice. When it reverts to its normal form, it returns to the number of hit points it had before it transformed. However, if it reverts as a result of dropping to 0 hit points, any excess damage carries over to its normal form.
+  - While in its new form, the archdruid can cast spells that don't have any material components as well as spells that have material components that lack a cost and aren't consumed by a spell.
+  - While in its new form, the archdruid's ability to speak or take any action that requires hands is limited to the capabilities of its new form.
+  - While in its new form, the archdruid retains the benefit of any features from its class, race, or other source and can use them if its new form is physically capable of doing so. However, it can't use any of its special senses, such as darkvision, unless its new form also has that sense.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Archmage
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 18 (+4) | 16 (+3) | 20 (+5) | 17 (+3) | 19 (+4) |
+
+- **Armor Class:** 14 (17 with Mage Armor).
+- **Hit Points:** 150 (20d8+60).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +8, INT +10, WIS +8, CHA +9.
+- **Skills:** Arcana +15, History +10, Insight +8, Investigation +10, Perception +8.
+- **Senses:** Passive Perception 18.
+- **Languages:** Any six languages.
+- **Challenge:** 13 (10000 XP).
+- **Proficiency Bonus:** +5.
+
+***Traits***
+
+- **Spellcasting.** The archmage is an 20th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Fire Bolt, Light, Mage Hand, Mind Sliver, Minor Illusion, Prestidigitation, Shocking Grasp.
+  - 1st level (4 slots): Absorb Elements, Alarm, Detect Magic, Disguise Self, Feather Fall, Identify, Longstrider, Mage Armor, Magic Missile, Shield.
+  - 2nd level (3 slots): Gust of Wind, Hold Person, Invisibility, Mirror Image, Misty Step, Nystul's Magic Aura, Suggestion, , Tasha's Mind Whip, Vortex Warp.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Glyph of Warding, Hypnotic Pattern, Sending, Sleet Storm.
+  - 4th level (3 slots): Dimension Door, Divination, Greater Invisibility, Otiluke's Resilient Sphere, Raulathim's Psychic Lance, Sickening Radiance, Storm Sphere.
+  - 5th level (3 slots): Bigby's Hand, Cone of Cold, Scrying, Synaptic Static, Teleportation Circle, Wall of Force.
+  - 6th level (2 slots): Chain Lightning, Contingency, Disintegrate, Globe of Invulnerability, Mass Suggestion.
+  - 7th level (2 slots): Crown of Stars, Forcecage, Reverse Gravity, Teleport.
+  - 8th level (1 slot): Demiplane, Feeblemind, Mind Blank.
+  - 9th level (1 slot): Foresight, Psychic Scream.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +9, range 20/60 ft., one target. Hit: 6 (1d4+4) piercing damage.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
