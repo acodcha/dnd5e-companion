@@ -35,17 +35,17 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - [Bone Knight (CR 5)](#bone-knight)
 - [Mage (CR 5)](#mage)
 - [Master Thief (CR 5)](#master-thief)
-- [Abjurer (CR 7)](#abjurer)
+- [Abjurer (CR 6)](#abjurer)
+- [Diviner (CR 6)](#diviner)
 - [Assassin (CR 7)](#assassin)
 - [Blackguard (CR 7)](#blackguard)
-- [Diviner (CR 7)](#diviner)
+- [Conjurer (CR 7)](#conjurer)
 - [Illusionist (CR 7)](#illusionist)
 - [Champion (CR 8)](#champion)
-- [Conjurer (CR 9)](#conjurer)
 - [Enchanter (CR 9)](#enchanter)
-- [Evoker (CR 9)](#evoker)
 - [Necromancer (CR 9)](#necromancer)
 - [Transmuter (CR 9)](#transmuter)
+- [Evoker (CR 10)](#evoker)
 - [War Priest (CR 11)](#war-priest)
 - [Warlord (CR 12)](#warlord)
 - [Archdruid (CR 13)](#archdruid)
@@ -931,29 +931,65 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 09 (−1) | 14 (+2) | 14 (+2) | 20 (+5) | 13 (+1) | 15 (+2) |
+| 09 (−1) | 14 (+2) | 14 (+2) | 18 (+4) | 13 (+1) | 15 (+2) |
 
 - **Armor Class:** 12 (15 with Mage Armor).
-- **Hit Points:** 91 (14d8+28).
+- **Hit Points:** 52 (8d8+16).
 - **Speed:** 30 ft. (40 ft. with Longstrider).
-- **Saving Throws:** INT +8, WIS +4.
-- **Skills:** Arcana +8, History +8, Investigation +8, Perception +4.
+- **Saving Throws:** INT +7, WIS +4.
+- **Skills:** Arcana +7, History +7, Investigation +7, Perception +4.
 - **Senses:** Passive Perception 14.
 - **Languages:** Any four languages.
-- **Challenge:** 7 (2900 XP).
+- **Challenge:** 6 (2300 XP).
 - **Proficiency Bonus:** +3.
 
 ***Traits***
 
-- **Spellcasting.** The abjurer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+- **Spellcasting.** The abjurer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
   - Cantrips (at-will): Blade Ward, Light, Mage Hand, Mind Sliver, Prestidigitation.
   - 1st level (4 slots): Absorb Elements, Alarm, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Protection from Evil and Good, Shield.
   - 2nd level (3 slots): Arcane Lock, Mirror Image, Misty Step.
   - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Glyph of Warding, Intellect Fortress, Magic Circle, Nondetection, Protection from Energy, Remove Curse, Sending.
   - 4th level (3 slots): Banishment, Dimension Door, Mordenkainen's Private Sanctum, Stoneskin.
   - 5th level (2 slots): Planar Binding, Teleportation Circle.
-  - 6th level (1 slot): Globe of Invulnerability.
+  - 6th level (1 slot): Globe of Invulnerability, Guards and Wards.
   - 7th level (1 slot): Symbol.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Diviner
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 14 (+2) | 14 (+2) | 18 (+4) | 13 (+1) | 15 (+2) |
+
+- **Armor Class:** 12 (15 with Mage Armor).
+- **Hit Points:** 52 (8d8+16).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** INT +7, WIS +4.
+- **Skills:** Arcana +7, History +7, Investigation +7, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Any four languages.
+- **Challenge:** 6 (2300 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Spellcasting.** The diviner is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 15, +7 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Mage Hand, Message, Mind Sliver, Prestidigitation, True Strike.
+  - 1st level (4 slots): Absorb Elements, Comprehend Languages, Detect Magic, Feather Fall, Identify, Mage Armor, Magic Missile, Shield.
+  - 2nd level (3 slots): Augury, Detect Thoughts, Locate Object, Mind Spike, Mirror Image, Misty Step, See Invisibility.
+  - 3rd level (3 slots): Clairvoyance, Counterspell, Dispel Magic, Fireball, Fly, Sending, Tongues.
+  - 4th level (3 slots): Arcane Eye, Dimension Door, Divination, Locate Creature.
+  - 5th level (2 slots): Rary's Telepathic Bond, Scrying, Teleportation Circle.
+  - 6th level (1 slot): True Seeing.
 
 ***Actions***
 
@@ -1045,7 +1081,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
-### Diviner
+### Conjurer
 
 ***Medium humanoid (any race), any alignment***
 
@@ -1054,7 +1090,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 | 09 (−1) | 14 (+2) | 14 (+2) | 20 (+5) | 13 (+1) | 15 (+2) |
 
 - **Armor Class:** 12 (15 with Mage Armor).
-- **Hit Points:** 91 (14d8+28).
+- **Hit Points:** 65 (10d8+20).
 - **Speed:** 30 ft. (40 ft. with Longstrider).
 - **Saving Throws:** INT +8, WIS +4.
 - **Skills:** Arcana +8, History +8, Investigation +8, Perception +4.
@@ -1065,14 +1101,14 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ***Traits***
 
-- **Spellcasting.** The diviner is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
-  - Cantrips (at-will): Mage Hand, Message, Mind Sliver, Prestidigitation, True Strike.
-  - 1st level (4 slots): Absorb Elements, Comprehend Languages, Detect Magic, Feather Fall, Identify, Mage Armor, Magic Missile, Shield.
-  - 2nd level (3 slots): Augury, Detect Thoughts, Locate Object, Mind Spike, Mirror Image, Misty Step, See Invisibility.
-  - 3rd level (3 slots): Clairvoyance, Counterspell, Dispel Magic, Fireball, Fly, Sending, Tongues.
-  - 4th level (3 slots): Arcane Eye, Dimension Door, Divination, Locate Creature.
-  - 5th level (2 slots): Rary's Telepathic Bond, Scrying, Teleportation Circle.
-  - 6th level (1 slot): True Seeing.
+- **Spellcasting.** The conjurer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Acid Splash, Light, Mage Hand, Poison Spray, Prestidigitation, Sword Burst.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Ice Knife, Longstrider, Mage Armor, Shield, Tenser's Floating Disk.
+  - 2nd level (3 slots): Flaming Sphere, Mirror Image, Misty Step, Vortex Warp, Web.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fly, Sending, Sleet Storm, Stinking Cloud, Thunder Step, Tidal Wave.
+  - 4th level (3 slots): Conjure Minor Elementals, Dimension Door, Evard's Black Tentacles, Summon Greater Demon, Watery Sphere.
+  - 5th level (2 slots): Cloudkill, Conjure Elemental, Far Step, Teleportation Circle.
+  - 6th level (1 slot): Arcane Gate, Scatter.
   - 7th level (1 slot): Teleport.
 
 ***Actions***
@@ -1091,7 +1127,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 | 09 (−1) | 14 (+2) | 14 (+2) | 20 (+5) | 13 (+1) | 15 (+2) |
 
 - **Armor Class:** 12 (15 with Mage Armor).
-- **Hit Points:** 91 (14d8+28).
+- **Hit Points:** 65 (10d8+20).
 - **Speed:** 30 ft. (40 ft. with Longstrider).
 - **Saving Throws:** INT +8, WIS +4.
 - **Skills:** Arcana +8, History +8, Investigation +8, Perception +4.
@@ -1157,43 +1193,6 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
-### Conjurer
-
-***Medium humanoid (any race), any alignment***
-
-|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
-| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
-
-- **Armor Class:** 13 (16 with Mage Armor).
-- **Hit Points:** 78 (12d8+24).
-- **Speed:** 30 ft. (40 ft. with Longstrider).
-- **Saving Throws:** CON +6, INT +9, WIS +6.
-- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
-- **Senses:** Passive Perception 16.
-- **Languages:** Any four languages.
-- **Challenge:** 9 (5000 XP).
-- **Proficiency Bonus:** +4.
-
-***Traits***
-
-- **Spellcasting.** The conjurer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
-  - Cantrips (at-will): Acid Splash, Light, Mage Hand, Poison Spray, Prestidigitation, Sword Burst.
-  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Ice Knife, Longstrider, Mage Armor, Shield, Tenser's Floating Disk.
-  - 2nd level (3 slots): Flaming Sphere, Mirror Image, Misty Step, Vortex Warp, Web.
-  - 3rd level (3 slots): Counterspell, Dispel Magic, Fly, Sending, Sleet Storm, Stinking Cloud, Thunder Step, Tidal Wave.
-  - 4th level (3 slots): Dimension Door, Evard's Black Tentacles, Summon Greater Demon, Watery Sphere.
-  - 5th level (2 slots): Cloudkill, Conjure Elemental, Far Step, Steel Wind Strike, Teleportation Circle.
-  - 6th level (1 slot): Scatter.
-  - 7th level (1 slot): Teleport.
-
-***Actions***
-
-- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
-- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
-
-[(Back to Generic Humanoids)](#generic-humanoids)
-
 ### Enchanter
 
 ***Medium humanoid (any race), any alignment***
@@ -1231,43 +1230,6 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
-### Evoker
-
-***Medium humanoid (any race), any alignment***
-
-|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
-| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
-
-- **Armor Class:** 13 (16 with Mage Armor).
-- **Hit Points:** 78 (12d8+24).
-- **Speed:** 30 ft. (40 ft. with Longstrider).
-- **Saving Throws:** CON +6, INT +9, WIS +6.
-- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
-- **Senses:** Passive Perception 16.
-- **Languages:** Any four languages.
-- **Challenge:** 9 (5000 XP).
-- **Proficiency Bonus:** +4.
-
-***Traits***
-
-- **Spellcasting.** The evoker is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
-  - Cantrips (at-will): Fire Bolt, Light, Mage Hand, Prestidigitation, Ray of Frost, Shocking Grasp.
-  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Shield, Thunderwave.
-  - 2nd level (3 slots): Continual Flame, Gust of Wind, Mirror Image, Misty Step, Rime's Binding Ice, Shatter, Warding Wind.
-  - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Lightning Bolt, Sending.
-  - 4th level (3 slots): Dimension Door, Otiluke's Resilient Sphere, Sickening Radiance, Storm Sphere, Wall of Fire.
-  - 5th level (2 slots): Bigby's Hand, Cone of Cold, Teleportation Circle, Wall of Force.
-  - 6th level (1 slot): Chain Lightning, Sunbeam, Wall of Ice.
-  - 7th level (1 slot): Crown of Stars, Prismatic Spray.
-
-***Actions***
-
-- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
-- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
-
-[(Back to Generic Humanoids)](#generic-humanoids)
-
 ### Necromancer
 
 ***Medium humanoid (any race), any alignment***
@@ -1289,7 +1251,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ***Traits***
 
-- **Spellcasting.** The necromancer is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+- **Spellcasting.** The necromancer is a 16th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
   - Cantrips (at-will): Chill Touch, Light, Mage Hand, Poison Spray, Prestidigitation, Toll the Dead.
   - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Ray of Sickness, Shield.
   - 2nd level (3 slots): Blindness/Deafness, Gentle Repose, Misty Step, Ray of Enfeeblement.
@@ -1298,6 +1260,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
   - 5th level (2 slots): Cloudkill, Danse Macabre, Enervation, Negative Energy Flood, Teleportation Circle.
   - 6th level (1 slot): Circle of Death, Create Undead, Eyebite.
   - 7th level (1 slot): Finger of Death.
+  - 8th level (1 slot): Abi-Dalzim's Horrid Wilting.
 
 ***Actions***
 
@@ -1335,6 +1298,43 @@ The monsters presented in the official Dungeons and Dragons publications are oft
   - 5th level (2 slots): Animate Objects, Control Winds, Telekinesis, Teleportation Circle.
   - 6th level (1 slot): Disintegrate, Mold Earth.
   - 7th level (1 slot): Reverse Gravity.
+
+***Actions***
+
+- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Evoker
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 17 (+3) |
+
+- **Armor Class:** 13 (16 with Mage Armor).
+- **Hit Points:** 91 (14d8+28).
+- **Speed:** 30 ft. (40 ft. with Longstrider).
+- **Saving Throws:** CON +6, INT +9, WIS +6.
+- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any four languages.
+- **Challenge:** 10 (5900 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Spellcasting.** The evoker is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Fire Bolt, Light, Mage Hand, Prestidigitation, Ray of Frost, Shocking Grasp.
+  - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Magic Missile, Shield, Thunderwave.
+  - 2nd level (3 slots): Continual Flame, Gust of Wind, Mirror Image, Misty Step, Rime's Binding Ice, Shatter, Warding Wind.
+  - 3rd level (3 slots): Counterspell, Dispel Magic, Fireball, Fly, Lightning Bolt, Sending.
+  - 4th level (3 slots): Dimension Door, Otiluke's Resilient Sphere, Sickening Radiance, Storm Sphere, Wall of Fire.
+  - 5th level (2 slots): Bigby's Hand, Cone of Cold, Teleportation Circle, Wall of Force.
+  - 6th level (1 slot): Chain Lightning, Sunbeam, Wall of Ice.
+  - 7th level (1 slot): Crown of Stars, Prismatic Spray.
 
 ***Actions***
 
@@ -1405,7 +1405,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 ***Traits***
 
 - **Brave.** The warlord has advantage on saving throws against being frightened.
-- **Leadership.** While the warlord is not incapacitated, it can utter a special command or warning whenever a nonhostile creature that it can see within 30 feet of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the warlord. A creature can benefit from only one Leadership die at a time.
+- **Leadership.** While the warlord is not incapacitated, it can utter a special command or warning whenever a non-hostile creature that it can see within 30 feet of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the warlord. A creature can benefit from only one Leadership die at a time.
 
 ***Bonus Actions***
 
@@ -1433,21 +1433,21 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 10 (+0) | 15 (+2) | 18 (+4) | 19 (+4) | 20 (+5) | 18 (+4) |
+| 11 (+0) | 15 (+2) | 17 (+3) | 18 (+4) | 22 (+6) | 16 (+3) |
 
 - **Armor Class:** 16 (hide armor, shield).
-- **Hit Points:** 195 (23d8+92).
+- **Hit Points:** 165 (22d8+66).
 - **Speed:** 30 ft. (40 ft. with Longstrider).
-- **Saving Throws:** DEX +7, CON +9, INT +9, WIS +10.
-- **Skills:** Animal-Handling +10, Insight +10, Medicine +10, Nature +9, Perception +10, Survival +10.
-- **Senses:** Passive Perception 20.
+- **Saving Throws:** DEX +7, CON +8, INT +9, WIS +11.
+- **Skills:** Animal-Handling +11, Insight +11, Medicine +11, Nature +9, Perception +11, Survival +11.
+- **Senses:** Passive Perception 21.
 - **Languages:** Druidic plus any three languages.
 - **Challenge:** 13 (10000 XP).
 - **Proficiency Bonus:** +5.
 
 ***Traits***
 
-- **Spellcasting.** The archdruid is a 20th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It can ignore the verbal and somatic components of its spells, as well as any material components that lack a cost and aren't consumed by a spell. It knows the following spells:
+- **Spellcasting.** The archdruid is a 20th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 19, +11 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It can ignore the verbal and somatic components of its spells, as well as any material components that lack a cost and aren't consumed by a spell. It knows the following spells:
   - Cantrips (at-will): Druidcraft, Gust, Mending, Poison Spray, Produce Flame, Thorn Whip.
   - 1st level (4 slots): Absorb Elements, Detect Magic, Detect Poison and Disease, Entangle, Faerie Fire, Goodberry, Healing Word, Longstrider, Speak with Animals, Thunderwave.
   - 2nd level (3 slots): Animal Messenger, Beast Sense, Gust of Wind, Heat Metal, Hold Person, Lesser Restoration, Locate Animals or Plants, Misty Step, Spike Growth.
@@ -1456,7 +1456,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
   - 5th level (3 slots): Commune with Nature, Greater Restoration, Mass Cure Wounds, Reincarnate, Scrying, Tree Stride.
   - 6th level (2 slots): Conjure Fey, Heal, Sunbeam, Transport Via Plants, Wind Walk.
   - 7th level (2 slots): Fire Storm, Plane Shift, Regenerate, Whirlwind.
-  - 8th level (1 slot): Animal Shapes, Sunburst.
+  - 8th level (1 slot): Earthquake, Feeblemind, Sunburst.
   - 9th level (1 slot): Foresight, Storm of Vengeance.
 
 ***Actions***
@@ -1478,13 +1478,14 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 09 (−1) | 18 (+4) | 16 (+3) | 20 (+5) | 17 (+3) | 19 (+4) |
+| 09 (−1) | 18 (+4) | 16 (+3) | 22 (+6) | 17 (+3) | 17 (+3) |
 
 - **Armor Class:** 14 (17 with Mage Armor).
 - **Hit Points:** 150 (20d8+60).
 - **Speed:** 30 ft. (40 ft. with Longstrider).
-- **Saving Throws:** CON +8, INT +10, WIS +8, CHA +9.
-- **Skills:** Arcana +15, History +10, Insight +8, Investigation +10, Perception +8.
+- **Saving Throws:** CON +8, INT +11, WIS +8, CHA +8.
+- **Skills:** Arcana +16, History +11, Insight +8, Investigation +11, Perception +8.
+- **Damage Immunities:** None (Psychic with Mind Blank).
 - **Senses:** Passive Perception 18.
 - **Languages:** Any six languages.
 - **Challenge:** 13 (10000 XP).
@@ -1492,7 +1493,7 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ***Traits***
 
-- **Spellcasting.** The archmage is an 20th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 18, +10 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+- **Spellcasting.** The archmage is an 20th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 19, +11 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
   - Cantrips (at-will): Fire Bolt, Light, Mage Hand, Mind Sliver, Minor Illusion, Prestidigitation, Shocking Grasp.
   - 1st level (4 slots): Absorb Elements, Alarm, Detect Magic, Disguise Self, Feather Fall, Identify, Longstrider, Mage Armor, Magic Missile, Shield.
   - 2nd level (3 slots): Gust of Wind, Hold Person, Invisibility, Mirror Image, Misty Step, Nystul's Magic Aura, Suggestion, , Tasha's Mind Whip, Vortex Warp.
