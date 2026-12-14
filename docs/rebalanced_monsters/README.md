@@ -1,6 +1,6 @@
 # Rebalanced Monsters
 
-The monsters presented in the official Dungeons and Dragons publications are often improperly balanced for their listed challenge ratings. This page lists monsters that have been reworked and rebalanced for their listed challenge ratings. Some monsters have also had their challenge ratings adjusted.
+This page lists monsters from Dungeons and Dragons publications that have been reworked and rebalanced for their listed challenge ratings. Some monsters have also had their challenge ratings adjusted up or down.
 
 - [Generic Humanoids](#generic-humanoids)
 
@@ -38,13 +38,13 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - [Abjurer (CR 6)](#abjurer)
 - [Diviner (CR 6)](#diviner)
 - [Assassin (CR 7)](#assassin)
-- [Blackguard (CR 7)](#blackguard)
 - [Conjurer (CR 7)](#conjurer)
 - [Illusionist (CR 7)](#illusionist)
 - [Champion (CR 8)](#champion)
-- [Enchanter (CR 9)](#enchanter)
+- [Enchanter (CR 8)](#enchanter)
 - [Necromancer (CR 9)](#necromancer)
 - [Transmuter (CR 9)](#transmuter)
+- [Blackguard (CR 10)](#blackguard)
 - [Evoker (CR 10)](#evoker)
 - [War Priest (CR 11)](#war-priest)
 - [Warlord (CR 12)](#warlord)
@@ -1041,46 +1041,6 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
-### Blackguard
-
-***Medium humanoid (any race), any non-good alignment***
-
-|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
-| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 20 (+5) | 11 (+0) | 14 (+2) | 11 (+0) | 12 (+1) | 17 (+3) |
-
-- **Armor Class:** 18 (plate armor).
-- **Hit Points:** 143 (22d8+44).
-- **Speed:** 30 ft.
-- **Saving Throws:** WIS +4, CHA +6.
-- **Skills:** Athletics +8, Deception +6, Intimidation +6, Perception +4.
-- **Senses:** Passive Perception 14.
-- **Languages:** Any one language (usually Common).
-- **Challenge:** 7 (2900 XP).
-- **Proficiency Bonus:** +3.
-
-***Traits***
-
-- **Spellcasting.** The blackguard is a 6th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It knows the following spells:
-  - 1st level (4 slots): Command, Compelled Duel, Detect Evil and Good, Protection from Evil and Good, Thunderous Smite, Wrathful Smite.
-  - 2nd level (3 slots): Branding Smite, Find Steed, Lesser Restoration, Magic Weapon, Protection from Poison.
-  - 3rd level (3 slots): Blinding Smite, Dispel Magic, Remove Curse, Spirit Shroud.
-
-***Reactions***
-
-- **Parry.** The blackguard adds 3 to its AC against one melee attack that would hit it. To do so, the blackguard must see the attacker and be wielding a melee weapon.
-
-***Actions***
-
-- **Multiattack.** The blackguard makes three melee weapon attacks or two thrown javelin attacks.
-- **Greatsword.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage.
-- **Warhammer (Two-Handed).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 10 (1d10+5) bludgeoning damage.
-- **Warhammer (One-Handed).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 9 (1d8+5) bludgeoning damage.
-- **Javelin (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage.
-- **Javelin (Thrown).** Ranged Weapon Attack: +8, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage.
-
-[(Back to Generic Humanoids)](#generic-humanoids)
-
 ### Conjurer
 
 ***Medium humanoid (any race), any alignment***
@@ -1166,8 +1126,8 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 - **Armor Class:** 18 (plate armor).
 - **Hit Points:** 156 (24d8+48).
 - **Speed:** 30 ft.
-- **Saving Throws:** CON +5, WIS +4.
-- **Skills:** Acrobatics +7, Athletics +8, Intimidation +3, Perception +4.
+- **Saving Throws:** STR +8, DEX +7.
+- **Skills:** Acrobatics +7, Athletics +8, Insight +4, Perception +4.
 - **Senses:** Passive Perception 14.
 - **Languages:** Any one language (usually Common).
 - **Challenge:** 8 (3900 XP).
@@ -1199,21 +1159,21 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 15 (+2) |
+| 09 (−1) | 16 (+3) | 14 (+2) | 20 (+5) | 15 (+2) | 13 (+1) |
 
 - **Armor Class:** 13 (16 with Mage Armor).
-- **Hit Points:** 78 (12d8+24).
+- **Hit Points:** 71 (11d8+22).
 - **Speed:** 30 ft. (40 ft. with Longstrider).
-- **Saving Throws:** CON +6, INT +9, WIS +6.
-- **Skills:** Arcana +9, History +9, Insight +6, Investigation +9, Perception +6.
-- **Senses:** Passive Perception 16.
+- **Saving Throws:** INT +8, WIS +5.
+- **Skills:** Arcana +8, History +8, Investigation +8, Perception +5.
+- **Senses:** Passive Perception 15.
 - **Languages:** Any four languages.
-- **Challenge:** 9 (5000 XP).
-- **Proficiency Bonus:** +4.
+- **Challenge:** 8 (3900 XP).
+- **Proficiency Bonus:** +3.
 
 ***Traits***
 
-- **Spellcasting.** The enchanter is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+- **Spellcasting.** The enchanter is a 14th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
   - Cantrips (at-will): Friends, Light, Mage Hand, Mind Sliver, Message, Prestidigitation.
   - 1st level (4 slots): Absorb Elements, Detect Magic, Feather Fall, Longstrider, Mage Armor, Shield, Sleep, Tasha's Hideous Laughter.
   - 2nd level (3 slots): Hold Person, Mirror Image, Misty Step, Suggestion, Tasha's Mind Whip.
@@ -1225,8 +1185,8 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 ***Actions***
 
-- **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
-- **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
@@ -1303,6 +1263,48 @@ The monsters presented in the official Dungeons and Dragons publications are oft
 
 - **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
+
+### Blackguard
+
+***Medium humanoid (any race), any non-good alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 20 (+5) | 11 (+0) | 16 (+3) | 11 (+0) | 15 (+2) | 18 (+4) |
+
+- **Armor Class:** 18 (plate armor).
+- **Hit Points:** 157 (21d8+63).
+- **Speed:** 30 ft.
+- **Saving Throws:** CON +7, WIS +6, CHA +8.
+- **Skills:** Athletics +9, Deception +8, Intimidation +8, Perception +6, Persuasion +8.
+- **Senses:** Passive Perception 16.
+- **Languages:** Any two languages.
+- **Challenge:** 10 (5900 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Baleful Strikes.** When the blackguard hits with any weapon, the weapon deals an extra 6 (1d12) necrotic damage (included in the attacks).
+- **Spellcasting.** The blackguard is an 8th-level spellcaster. Its spellcasting ability is Charisma (spell save DC 16, +8 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It knows the following spells:
+  - 1st level (4 slots): Command, Compelled Duel, Detect Evil and Good, Protection from Evil and Good, Thunderous Smite, Wrathful Smite.
+  - 2nd level (3 slots): Branding Smite, Find Steed, Lesser Restoration, Misty Step, Protection from Poison.
+  - 3rd level (3 slots): Blinding Smite, Dispel Magic, Remove Curse, Spirit Shroud.
+  - 4th level (2 slots): Banishment, Find Greater Steed, Staggering Smite.
+
+***Reactions***
+
+- **Parry.** The blackguard adds 4 to its AC against one melee attack that would hit it. To do so, the blackguard must see the attacker and be wielding a melee weapon.
+
+***Actions***
+
+- **Multiattack.** The blackguard makes three melee weapon attacks or two thrown javelin attacks.
+- **Greatsword.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 12 (2d6+5) slashing damage plus 6 (1d12) necrotic damage.
+- **Warhammer (Two-Handed).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 10 (1d10+5) bludgeoning damage plus 6 (1d12) necrotic damage.
+- **Warhammer (One-Handed).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 9 (1d8+5) bludgeoning damage plus 6 (1d12) necrotic damage.
+- **Javelin (Melee).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage plus 6 (1d12) necrotic damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +9, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage plus 6 (1d12) necrotic damage.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
