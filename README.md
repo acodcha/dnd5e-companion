@@ -36,6 +36,8 @@
 
 - **[Rebalanced Monsters](docs/rebalanced_monsters):** [Generic Humanoids](docs/rebalanced_monsters#generic_humanoids)
 
+- **[New Monsters](docs/new_monsters):** [Generic Humanoids](docs/new_monsters#generic_humanoids)
+
 [(Back to Top)](#)
 
 ## Tokens
