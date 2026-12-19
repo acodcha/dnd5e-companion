@@ -3,6 +3,7 @@
 This page lists new custom-made monsters to complement those from the official Dungeons and Dragons publications.
 
 - [Generic Humanoids](#generic-humanoids)
+- [Land Beasts](#land-beasts)
 
 [(Back to Main Page)](../../#)
 
@@ -86,3 +87,34 @@ This page lists new custom-made monsters to complement those from the official D
 - **Handaxe (Thrown).** Ranged Weapon Attack: +8, range 20/60 ft., one target. Hit: 8 (1d6+5) slashing damage.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
+
+## Land Beasts
+
+- [Juvenile Tyrannosaurus Rex (CR 6)](#juvenile-tyrannosaurus-rex)
+
+[(Back to Top)](#)
+
+### Juvenile Tyrannosaurus Rex
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 23 (+6) | 18 (+4) | 19 (+4) | 02 (−4) | 12 (+1) | 09 (−1) |
+
+- **Armor Class:** 16 (natural armor).
+- **Hit Points:** 126 (12d12+48).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +9, DEX +7.
+- **Skills:** Intimidation +2, Perception +4, Stealth +7.
+- **Senses:** Passive Perception 14.
+- **Challenge:** 6 (2300 XP).
+- **Proficiency Bonus:** +3.
+
+***Actions***
+
+- **Multiattack.** The tyrannosaurus rex makes two attacks: one with its tail and one with its bite. It can't make a tail attack against a target it's grappling in its bite.
+- **Tail.** Melee Weapon Attack: +9, reach 15 ft., one target. Hit: 16 (3d6+6) bludgeoning damage. On a hit, if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage. On a hit, if the target is Large or smaller, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
+
+[(Back to Land Beasts)](#land-beasts)
