@@ -3,6 +3,7 @@
 This page lists monsters from Dungeons and Dragons publications that have been reworked and rebalanced for their listed challenge ratings. Some monsters have also had their challenge ratings adjusted up or down.
 
 - [Generic Humanoids](#generic-humanoids)
+- [Land Beasts](#land-beasts)
 
 [(Back to Main Page)](../../#)
 
@@ -1513,3 +1514,228 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Thrown).** Ranged Weapon Attack: +9, range 20/60 ft., one target. Hit: 6 (1d4+4) piercing damage.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
+
+## Land Beasts
+
+- [Ankylosaurus (CR 3)](#ankylosaurus)
+- [Giant Scorpion (CR 3)](#giant-scorpion)
+- [Elephant (CR 4)](#elephant)
+- [Stegosaurus (CR 4)](#stegosaurus)
+- [Brontosaurus (CR 5)](#brontosaurus)
+- [Triceratops (CR 5)](#triceratops)
+- [Mammoth (CR 6)](#mammoth)
+- [Tyrannosaurus Rex (CR 8)](#tyrannosaurus-rex)
+
+[(Back to Top)](#)
+
+### Ankylosaurus
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 21 (+5) | 11 (+0) | 15 (+2) | 02 (−4) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 16 (natural armor).
+- **Hit Points:** 51 (6d12+12).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +7.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Multiattack.** The ankylosaurus makes two attacks: one with its tail and one with its stomp.
+- **Tail.** Melee Weapon Attack: +7, reach 15 ft., one target. Hit: 24 (3d12+5) bludgeoning damage. On a hit, if the target is Large or smaller, it must succeed on a DC 15 Strength saving throw or be knocked prone.
+- **Stomp.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 12 (3d4+5) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Giant Scorpion
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 13 (+1) | 16 (+3) | 01 (−5) | 09 (−1) | 03 (−4) |
+
+- **Armor Class:** 16 (natural armor).
+- **Hit Points:** 42 (5d10+15).
+- **Speed:** 40 ft.
+- **Saving Throws:** CON +5.
+- **Skills:** Perception +1, Stealth +3.
+- **Senses:** Blindsight 60 ft., Passive Perception 11.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Multiattack.** The giant scorpion makes two attacks: one with its tail stinger and one with its pincer.
+- **Tail Stinger.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 17 (2d12+4) piercing damage. On a hit, the target must make a DC 13 Constitution saving throw, taking 13 (2d12) poison damage on a failed save, or half as much damage on a successful one.
+- **Pincer.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 13 (2d8+4) slashing damage. On a hit, if the target is Medium or smaller, it is grappled (escape DC 14) and the giant scorpion can pull the target up to 5 feet. The giant scorpion has two pincers, each of which can grapple only one target.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Elephant
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 22 (+6) | 10 (+0) | 18 (+4) | 03 (−4) | 11 (+0) | 08 (−1) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 84 (8d12+32).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +8.
+- **Skills:** Intimidation +1, Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** 4 (1100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Charge.** If the elephant moves at least 15 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 13 (3d8) piercing damage.
+
+***Actions***
+
+- **Multiattack.** The elephant makes two attacks: one with its gore and one with its stomp.
+- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone.
+- **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Stegosaurus
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 22 (+6) | 10 (+0) | 17 (+3) | 02 (−4) | 11 (+0) | 07 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 85 (9d12+27).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +8.
+- **Skills:** Intimidation +0, Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** 4 (1100 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Multiattack.** The stegosaurus makes two attacks: one with its spiked tail and one with its stomp.
+- **Spiked Tail.** Melee Weapon Attack: +8, reach 15 ft., one target. Hit: 25 (3d12+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone.
+- **Stomp.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Brontosaurus
+
+***Gargantuan beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 25 (+7) | 10 (+0) | 19 (+4) | 02 (−4) | 10 (+0) | 07 (−2) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 101 (7d20+28).
+- **Speed:** 60 ft.
+- **Saving Throws:** STR +10, CON +7.
+- **Skills:** Intimidation +1, Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Actions***
+
+- **Multiattack.** The brontosaurus makes two attacks: one with its tail and one with its stomp.
+- **Tail.** Melee Weapon Attack: +10, reach 20 ft., one target. Hit: 21 (4d6+7) bludgeoning damage. On a hit, if the target is Huge or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone.
+- **Stomp.** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 17 (4d4+7) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Triceratops
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 23 (+6) | 10 (+0) | 18 (+4) | 02 (−4) | 11 (+0) | 07 (−2) |
+
+- **Armor Class:** 15 (natural armor).
+- **Hit Points:** 94 (9d12+36).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +9, CON +7.
+- **Skills:** Intimidation +1, Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Charge.** If the triceratops moves at least 15 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 13 (3d8) piercing damage.
+
+***Actions***
+
+- **Multiattack.** The triceratops makes two attacks: one with its gore and one with its stomp.
+- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Mammoth
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 23 (+6) | 10 (+0) | 20 (+5) | 03 (−4) | 11 (+0) | 08 (−1) |
+
+- **Armor Class:** 13 (natural armor).
+- **Hit Points:** 149 (13d12+65).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +9, CON +8.
+- **Skills:** Intimidation +2, Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 6 (2300 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Charge.** If the mammoth moves at least 15 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 13 (3d8) piercing damage.
+
+***Actions***
+
+- **Multiattack.** The mammoth makes two attacks: one with its gore and one with its stomp.
+- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Tyrannosaurus Rex
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 25 (+7) | 20 (+5) | 19 (+4) | 02 (−4) | 12 (+1) | 09 (−1) |
+
+- **Armor Class:** 17 (natural armor).
+- **Hit Points:** 157 (15d12+60).
+- **Speed:** 50 ft.
+- **Saving Throws:** STR +10, DEX +8.
+- **Skills:** Intimidation +2, Perception +4, Stealth +8.
+- **Senses:** Passive Perception 14.
+- **Challenge:** 8 (3900 XP).
+- **Proficiency Bonus:** +3.
+
+***Actions***
+
+- **Multiattack.** The tyrannosaurus rex makes two attacks: one with its tail and one with its bite. It can't make a tail attack against a target it's grappling in its bite.
+- **Tail.** Melee Weapon Attack: +10, reach 15 ft., one target. Hit: 17 (3d6+7) bludgeoning damage. On a hit, if the target is Large or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone.
+- **Bite.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 23 (3d10+7) piercing damage. On a hit, if the target is Large or smaller, it is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
+
+[(Back to Land Beasts)](#land-beasts)
