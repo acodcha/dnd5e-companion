@@ -1517,6 +1517,12 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 ## Land Beasts
 
+- [Clawfoot (CR 1)](#clawfoot)
+- [Deinonychus (CR 1)](#deinonychus)
+- [Dire Wolf (CR 1)](#dire-wolf)
+- [Giant Hyena (CR 1)](#giant-hyena)
+- [Lion (CR 1)](#lion)
+- [Tiger (CR 1)](#tiger)
 - [Allosaurus (CR 2)](#allosaurus)
 - [Aurochs (CR 2)](#aurochs)
 - [Giant Boar (CR 2)](#giant-boar)
@@ -1533,6 +1539,180 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - [Tyrannosaurus Rex (CR 8)](#tyrannosaurus-rex)
 
 [(Back to Top)](#)
+
+### Clawfoot
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 14 (+2) | 14 (+2) | 13 (+1) | 03 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 27 (5d8+5).
+- **Speed:** 40 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Pack Tactics.** The clawfoot has advantage on an attack roll against a creature if at least one of the clawfoot's allies is within 5 feet of the creature and the ally isn't incapacitated.
+- **Pounce.** If the clawfoot moves at least 5 feet straight toward a Medium or smaller creature and then immediately hits it with a claw attack, the creature must make a DC 12 Strength saving throw. On a failed save, the creature is knocked prone, and the clawfoot can immediately make a bite attack against it as a bonus action.
+
+***Actions***
+
+- **Multiattack.** The clawfoot makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+- **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Deinonychus
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 15 (+2) | 14 (+2) | 02 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 32 (5d8+10).
+- **Speed:** 40 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Pounce.** If the deinonychus moves at least 5 feet straight toward a Medium or smaller creature and then immediately hits it with a claw attack, the creature must make a DC 12 Strength saving throw. On a failed save, the creature is knocked prone, and the deinonychus can immediately make a bite attack against it as a bonus action.
+
+***Actions***
+
+- **Multiattack.** The deinonychus makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+- **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Dire Wolf
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 15 (+2) | 15 (+2) | 03 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 30 (4d10+8).
+- **Speed:** 50 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Hearing and Smell.** The dire wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+- **Pack Tactics.** The dire wolf has advantage on an attack roll against a creature if at least one of the dire wolf's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Giant Hyena
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 14 (+2) | 14 (+2) | 03 (−4) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 30 (4d10+8).
+- **Speed:** 50 ft.
+- **Saving Throws:** CON +4.
+- **Skills:** Intimidation +1, Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Pack Tactics.** The giant hyena has advantage on an attack roll against a creature if at least one of the giant hyena's allies is within 5 feet of the creature and the ally isn't incapacitated.
+- **Rampage.** When the giant hyena reduces a hostile creature to 0 hit points with a melee attack on its turn, the giant hyena can take a bonus action to move up to half its speed and make a bite attack.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Lion
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 15 (+2) | 13 (+1) | 03 (−4) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 26 (4d10+4).
+- **Speed:** 50 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The lion has advantage on Wisdom (Perception) checks that rely on smell.
+- **Pack Tactics.** The lion has advantage on an attack roll against a creature if at least one of the lion's allies is within 5 feet of the creature and the ally isn't incapacitated.
+- **Pounce.** If the lion moves at least 10 feet straight toward a Large or smaller creature and then immediately hits it with a claw attack, the creature must make a DC 13 Strength saving throw. On a failed save, the creature is knocked prone, and the lion can immediately make a bite attack against it as a bonus action.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+- **Claw.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Tiger
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 15 (+2) | 14 (+2) | 03 (−4) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 37 (5d10+10).
+- **Speed:** 40 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The tiger has advantage on Wisdom (Perception) checks that rely on smell.
+- **Pounce.** If the tiger moves at least 10 feet straight toward a Large or smaller creature and then immediately hits it with a claw attack, the creature must make a DC 13 Strength saving throw. On a failed save, the creature is knocked prone, and the tiger can immediately make a bite attack against it as a bonus action.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+- **Claw.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
 
 ### Allosaurus
 
@@ -1684,7 +1864,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Speed:** 40 ft.
 - **Saving Throws:** DEX +4.
 - **Skills:** Perception +3, Stealth +4.
-- **Senses:** Passive Perception 13.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
 
