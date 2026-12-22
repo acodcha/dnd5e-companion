@@ -622,7 +622,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The martial arts adept makes three attacks.
-- **Unarmed Strike.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 6 (1d6+3) bludgeoning damage. On a hit, if the target is a creature, the martial arts adept can choose one of the following additional effects:
+- **Unarmed Strike.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 6 (1d6+3) bludgeoning damage, and if the target is a creature, the martial arts adept can choose one of the following additional effects:
   - The target must succeed on a DC 13 Strength saving throw or be knocked prone.
   - The target must succeed on a DC 13 Strength saving throw or be moved 5 feet in a direction of the adept's choice.
   - The target must succeed on a DC 13 Strength saving throw or drop one item of the adept's choice that it is holding.
@@ -1035,10 +1035,10 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The assassin makes two melee weapon attacks.
-- **Heavy Crossbow.** Ranged Weapon Attack: +8, range 100/400 ft., one target. Hit: 10 (1d10+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
-- **Rapier.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 9 (1d8+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
-- **Dagger (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 7 (1d4+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
-- **Dagger (Thrown).** Ranged Weapon Attack: +8, range 20/60 ft., one target. Hit: 7 (1d4+5) piercing damage. On a hit, if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Heavy Crossbow.** Ranged Weapon Attack: +8, range 100/400 ft., one target. Hit: 10 (1d10+5) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Rapier.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 9 (1d8+5) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Dagger (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 7 (1d4+5) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
+- **Dagger (Thrown).** Ranged Weapon Attack: +8, range 20/60 ft., one target. Hit: 7 (1d4+5) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
 
 [(Back to Generic Humanoids)](#generic-humanoids)
 
@@ -1517,6 +1517,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 ## Land Beasts
 
+- [Giant Elk (CR 2)](#giant-elk)
+- [Rhinoceros (CR 2)](#rhinoceros)
+- [Saber-Toothed Tiger (CR 2)](#saber-toothed-tiger)
 - [Ankylosaurus (CR 3)](#ankylosaurus)
 - [Giant Scorpion (CR 3)](#giant-scorpion)
 - [Elephant (CR 4)](#elephant)
@@ -1527,6 +1530,89 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - [Tyrannosaurus Rex (CR 8)](#tyrannosaurus-rex)
 
 [(Back to Top)](#)
+
+### Giant Elk
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 21 (+5) | 15 (+2) | 14 (+2) | 07 (−2) | 14 (+2) | 10 (+0) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 59 (5d12+10).
+- **Speed:** 60 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +4.
+- **Senses:** Passive Perception 14.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Charge.** If the giant elk moves at least 15 feet straight toward a target and then hits it with a hooves attack on the same turn, the target takes an extra 7 (3d4) bludgeoning damage.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 12 (3d4+5) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Rhinoceros
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 10 (+0) | 15 (+2) | 02 (−4) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 67 (9d10+18).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Charge.** If the rhinoceros moves at least 10 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage.
+
+***Actions***
+
+- **Gore.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) bludgeoning damage, and if the target is Medium or smaller, it must succeed on a DC 14 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Saber-Toothed Tiger
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 18 (+4) | 15 (+2) | 15 (+2) | 03 (−4) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 60 (8d10+16).
+- **Speed:** 40 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The saber-toothed tiger has advantage on Wisdom (Perception) checks that rely on smell.
+- **Pounce.** If the saber-toothed tiger moves at least 10 feet straight toward a Large or smaller creature and then immediately hits it with a claw attack, the creature must make a DC 14 Strength saving throw. On a failed save, the creature is knocked prone, and the saber-toothed tiger can immediately make a bite attack against it as a bonus action.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
+- **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
 
 ### Ankylosaurus
 
@@ -1548,7 +1634,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The ankylosaurus makes two attacks: one with its tail and one with its stomp.
-- **Tail.** Melee Weapon Attack: +7, reach 15 ft., one target. Hit: 24 (3d12+5) bludgeoning damage. On a hit, if the target is Large or smaller, it must succeed on a DC 15 Strength saving throw or be knocked prone.
+- **Tail.** Melee Weapon Attack: +7, reach 15 ft., one target. Hit: 24 (3d12+5) bludgeoning damage, and if the target is Large or smaller, it must succeed on a DC 15 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 12 (3d4+5) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)
@@ -1573,8 +1659,8 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The giant scorpion makes two attacks: one with its tail stinger and one with its pincer.
-- **Tail Stinger.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 17 (2d12+4) piercing damage. On a hit, the target must make a DC 13 Constitution saving throw, taking 13 (2d12) poison damage on a failed save, or half as much damage on a successful one.
-- **Pincer.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 13 (2d8+4) slashing damage. On a hit, if the target is Medium or smaller, it is grappled (escape DC 14) and the giant scorpion can pull the target up to 5 feet. The giant scorpion has two pincers, each of which can grapple only one target.
+- **Tail Stinger.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 17 (2d12+4) piercing damage, and the target must make a DC 13 Constitution saving throw, taking 13 (2d12) poison damage on a failed save, or half as much damage on a successful one.
+- **Pincer.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 13 (2d8+4) slashing damage, and if the target is Medium or smaller, it is grappled (escape DC 14) and the giant scorpion can pull the target up to 5 feet. The giant scorpion has two pincers, each of which can grapple only one target.
 
 [(Back to Land Beasts)](#land-beasts)
 
@@ -1602,7 +1688,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The elephant makes two attacks: one with its gore and one with its stomp.
-- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone.
+- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage, and if the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)
@@ -1627,7 +1713,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The stegosaurus makes two attacks: one with its spiked tail and one with its stomp.
-- **Spiked Tail.** Melee Weapon Attack: +8, reach 15 ft., one target. Hit: 25 (3d12+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone.
+- **Spiked Tail.** Melee Weapon Attack: +8, reach 15 ft., one target. Hit: 25 (3d12+6) piercing damage, and if the target is Large or smaller, it must succeed on a DC 16 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)
@@ -1652,7 +1738,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The brontosaurus makes two attacks: one with its tail and one with its stomp.
-- **Tail.** Melee Weapon Attack: +10, reach 20 ft., one target. Hit: 21 (4d6+7) bludgeoning damage. On a hit, if the target is Huge or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone.
+- **Tail.** Melee Weapon Attack: +10, reach 20 ft., one target. Hit: 21 (4d6+7) bludgeoning damage, and if the target is Huge or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 17 (4d4+7) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)
@@ -1681,7 +1767,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The triceratops makes two attacks: one with its gore and one with its stomp.
-- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage, and if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)
@@ -1710,7 +1796,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The mammoth makes two attacks: one with its gore and one with its stomp.
-- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage. On a hit, if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage, and if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)
@@ -1735,7 +1821,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The tyrannosaurus rex makes two attacks: one with its tail and one with its bite. It can't make a tail attack against a target it's grappling in its bite.
-- **Tail.** Melee Weapon Attack: +10, reach 15 ft., one target. Hit: 17 (3d6+7) bludgeoning damage. On a hit, if the target is Large or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone.
-- **Bite.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 23 (3d10+7) piercing damage. On a hit, if the target is Large or smaller, it is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
+- **Tail.** Melee Weapon Attack: +10, reach 15 ft., one target. Hit: 17 (3d6+7) bludgeoning damage, and if the target is Large or smaller, it must succeed on a DC 18 Strength saving throw or be knocked prone.
+- **Bite.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 23 (3d10+7) piercing damage, and if the target is Large or smaller, it is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
 
 [(Back to Land Beasts)](#land-beasts)
