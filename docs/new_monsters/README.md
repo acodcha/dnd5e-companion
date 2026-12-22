@@ -9,10 +9,46 @@ This page lists new custom-made monsters to complement those from the official D
 
 ## Generic Humanoids
 
+- [Tracker (CR 4)](#tracker)
 - [Prelate (CR 6)](#prelate)
 - [Reaver (CR 7)](#reaver)
 
 [(Back to Top)](#)
+
+### Tracker
+
+***Medium humanoid (any race), any alignment***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+1) | 18 (+4) | 12 (+1) | 11 (+0) | 16 (+3) | 11 (+0) |
+
+- **Armor Class:** 16 (studded leather armor).
+- **Hit Points:** 77 (14d8+14).
+- **Speed:** 30 ft (40 ft. with Longstrider).
+- **Saving Throws:** DEX +6.
+- **Skills:** Acrobatics +6, Athletics +2, Nature +2, Perception +7, Stealth +8, Survival +5.
+- **Senses:** Passive Perception 17.
+- **Languages:** Any two languages.
+- **Challenge:** 4 (1100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Marksmanship.** When the tracker hits with a ranged weapon attack, it rolls the weapon's damage dice twice, instead of once (included in the attacks).
+- **Spellcasting.** The tracker is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It knows the following spells:
+  - 1st level (4 slots): Cure Wounds, Hunter's Mark, Jump, Longstrider, Zephyr Strike.
+  - 2nd level (3 slots): Lesser Restoration, Locate Animals or Plants, Misty Step, Pass Without Trace.
+
+***Actions***
+
+- **Multiattack.** The tracker makes two attacks with its longbow or two melee weapon attacks.
+- **Longbow.** Ranged Weapon Attack: +6, range 150/600 ft., one target. Hit: 13 (2d8+4) piercing damage.
+- **Rapier.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 8 (1d8+4) piercing damage.
+- **Dagger (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
+- **Dagger (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 9 (2d4+4) piercing damage.
+
+[(Back to Generic Humanoids)](#generic-humanoids)
 
 ### Prelate
 
@@ -114,7 +150,7 @@ This page lists new custom-made monsters to complement those from the official D
 ***Actions***
 
 - **Multiattack.** The tyrannosaurus rex makes two attacks: one with its tail and one with its bite. It can't make a tail attack against a target it's grappling in its bite.
-- **Tail.** Melee Weapon Attack: +9, reach 15 ft., one target. Hit: 16 (3d6+6) bludgeoning damage. On a hit, if the target is Large or smaller, it must succeed on a DC 17 Strength saving throw or be knocked prone.
-- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage. On a hit, if the target is Large or smaller, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
+- **Tail.** Melee Weapon Attack: +9, reach 15 ft., one target. Hit: 16 (3d6+6) bludgeoning damage. On a hit, if the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage. On a hit, if the target is a Large or smaller creature, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
 
 [(Back to Land Beasts)](#land-beasts)
