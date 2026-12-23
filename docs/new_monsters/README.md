@@ -142,7 +142,7 @@ This page lists new custom-made monsters to complement those from the official D
 - **Hit Points:** 126 (12d12+48).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +9, DEX +7.
-- **Skills:** Intimidation +2, Perception +4, Stealth +7.
+- **Skills:** Athletics +9, Intimidation +2, Perception +4, Stealth +7.
 - **Senses:** Passive Perception 14.
 - **Challenge:** 6 (2300 XP).
 - **Proficiency Bonus:** +3.

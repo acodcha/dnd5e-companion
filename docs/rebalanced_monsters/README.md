@@ -5,6 +5,10 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - [Generic Humanoids](#generic-humanoids)
 - [Land Beasts](#land-beasts)
 - [Climbing Beasts](#climbing-beasts)
+- [Burrowing Beasts](#burrowing-beasts)
+- [Flying Beasts](#flying-beasts)
+- [Coastal Beasts](#coastal-beasts)
+- [Sea Beasts](#sea-beasts)
 
 [(Back to Main Page)](../../#)
 
@@ -1687,8 +1691,8 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Armor Class:** 11.
 - **Hit Points:** 3 (1d6).
 - **Speed:** 40 ft.
-- **Skills:** Perception +3.
-- **Senses:** Passive Perception 13.
+- **Skills:** Stealth +3.
+- **Senses:** Passive Perception 11.
 - **Challenge:** 0 (10 XP).
 - **Proficiency Bonus:** +2.
 
@@ -1862,7 +1866,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Armor Class:** 10.
 - **Hit Points:** 5 (1d8+1).
 - **Speed:** 40 ft.
-- **Skills:** Perception +3.
+- **Skills:** Perception +3, Stealth +2.
 - **Senses:** Passive Perception 13.
 - **Challenge:** ⅛ (25 XP).
 - **Proficiency Bonus:** +2.
@@ -2107,7 +2111,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Armor Class:** 14 (natural armor).
 - **Hit Points:** 13 (3d8).
 - **Speed:** 50 ft.
-- **Skills:** Perception +2.
+- **Skills:** Perception +2, Stealth +4.
 - **Senses:** Passive Perception 12.
 - **Challenge:** ¼ (50 XP).
 - **Proficiency Bonus:** +2.
@@ -2248,7 +2252,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 12 (+1) | 15 (+2) | 12 (+1) | 03 (−4) | 12 (+1) | 06 (−2) |
+| 12 (+1) | 15 (+2) | 12 (+1) | 03 (−4) | 12 (+1) | 07 (−2) |
 
 - **Armor Class:** 12.
 - **Hit Points:** 11 (2d8+2).
@@ -2280,7 +2284,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Armor Class:** 10.
 - **Hit Points:** 19 (3d10+3).
 - **Speed:** 40 ft.
-- **Skills:** Perception +3.
+- **Skills:** Intimidation +0, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** ½ (100 XP).
 - **Proficiency Bonus:** +2.
@@ -2306,7 +2310,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Armor Class:** 11.
 - **Hit Points:** 32 (5d10+5).
 - **Speed:** 60 ft.
-- **Skills:** Perception +3.
+- **Skills:** Intimidation +0, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** ½ (100 XP).
 - **Proficiency Bonus:** +2.
@@ -2333,7 +2337,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 27 (5d8+5).
 - **Speed:** 40 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Athletics +4, Perception +3, Stealth +4.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 1 (200 XP).
 - **Proficiency Bonus:** +2.
@@ -2363,7 +2367,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 32 (5d8+10).
 - **Speed:** 40 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Athletics +4, Perception +3, Stealth +4.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 1 (200 XP).
 - **Proficiency Bonus:** +2.
@@ -2386,13 +2390,13 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 17 (+3) | 15 (+2) | 15 (+2) | 03 (−4) | 12 (+1) | 07 (−2) |
+| 17 (+3) | 15 (+2) | 15 (+2) | 03 (−4) | 12 (+1) | 08 (−1) |
 
 - **Armor Class:** 12.
 - **Hit Points:** 30 (4d10+8).
 - **Speed:** 50 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Intimidation +1, Perception +3, Stealth +4.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 1 (200 XP).
 - **Proficiency Bonus:** +2.
@@ -2420,7 +2424,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 30 (4d10+8).
 - **Speed:** 50 ft.
 - **Saving Throws:** CON +4.
-- **Skills:** Intimidation +1, Perception +3.
+- **Skills:** Intimidation +1, Perception +3, Stealth +4.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 1 (200 XP).
 - **Proficiency Bonus:** +2.
@@ -2448,7 +2452,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 26 (4d10+4).
 - **Speed:** 50 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Intimidation +1, Perception +3, Stealth +4.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 1 (200 XP).
 - **Proficiency Bonus:** +2.
@@ -2478,7 +2482,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 37 (5d10+10).
 - **Speed:** 40 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Intimidation +1, Perception +3, Stealth +4.
 - **Senses:** Darkvision 60 ft., Passive Perception 13.
 - **Challenge:** 1 (200 XP).
 - **Proficiency Bonus:** +2.
@@ -2507,7 +2511,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 34 (4d10+12).
 - **Speed:** 60 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Athletics +6, Perception +3, Stealth +4.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
@@ -2536,7 +2540,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 66 (7d10+28).
 - **Speed:** 40 ft.
 - **Saving Throws:** STR +6.
-- **Skills:** Perception +3.
+- **Skills:** Intimidation +1, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
@@ -2563,7 +2567,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 68 (8d10+24).
 - **Speed:** 40 ft.
 - **Saving Throws:** CON +5.
-- **Skills:** Perception +1.
+- **Skills:** Intimidation +1, Perception +1.
 - **Senses:** Passive Perception 11.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
@@ -2590,7 +2594,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 59 (5d12+10).
 - **Speed:** 60 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +4.
+- **Skills:** Intimidation +2, Perception +4, Stealth +4.
 - **Senses:** Passive Perception 14.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
@@ -2611,14 +2615,14 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 19 (+4) | 10 (+0) | 15 (+2) | 02 (−4) | 12 (+1) | 08 (−1) |
+| 19 (+4) | 10 (+0) | 15 (+2) | 02 (−4) | 11 (+0) | 08 (−1) |
 
 - **Armor Class:** 14 (natural armor).
 - **Hit Points:** 67 (9d10+18).
 - **Speed:** 40 ft.
 - **Saving Throws:** STR +6.
-- **Skills:** Intimidation +1.
-- **Senses:** Passive Perception 11.
+- **Skills:** Intimidation +3, Perception +2.
+- **Senses:** Passive Perception 12.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
 
@@ -2644,7 +2648,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 60 (8d10+16).
 - **Speed:** 40 ft.
 - **Saving Throws:** DEX +4.
-- **Skills:** Perception +3, Stealth +4.
+- **Skills:** Intimidation +1, Perception +3, Stealth +4.
 - **Senses:** Darkvision 60 ft., Passive Perception 13.
 - **Challenge:** 2 (450 XP).
 - **Proficiency Bonus:** +2.
@@ -2673,7 +2677,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 51 (6d12+12).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +7.
-- **Skills:** Perception +3.
+- **Skills:** Intimidation +1, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 3 (700 XP).
 - **Proficiency Bonus:** +2.
@@ -2698,7 +2702,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 42 (5d10+15).
 - **Speed:** 40 ft.
 - **Saving Throws:** CON +5.
-- **Skills:** Perception +1, Stealth +3.
+- **Skills:** Perception +3, Stealth +3.
 - **Senses:** Blindsight 60 ft., Passive Perception 11.
 - **Challenge:** 3 (700 XP).
 - **Proficiency Bonus:** +2.
@@ -2723,7 +2727,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 84 (8d12+32).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +8.
-- **Skills:** Intimidation +1, Perception +2.
+- **Skills:** Intimidation +3, Perception +2.
 - **Senses:** Passive Perception 12.
 - **Challenge:** 4 (1100 XP).
 - **Proficiency Bonus:** +2.
@@ -2752,7 +2756,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 85 (9d12+27).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +8.
-- **Skills:** Intimidation +0, Perception +2.
+- **Skills:** Intimidation +2, Perception +2.
 - **Senses:** Passive Perception 12.
 - **Challenge:** 4 (1100 XP).
 - **Proficiency Bonus:** +2.
@@ -2777,7 +2781,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 101 (7d20+28).
 - **Speed:** 60 ft.
 - **Saving Throws:** STR +10, CON +7.
-- **Skills:** Intimidation +1, Perception +3.
+- **Skills:** Intimidation +4, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 5 (1800 XP).
 - **Proficiency Bonus:** +3.
@@ -2802,7 +2806,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 94 (9d12+36).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +9, CON +7.
-- **Skills:** Intimidation +1, Perception +3.
+- **Skills:** Intimidation +4, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 5 (1800 XP).
 - **Proficiency Bonus:** +3.
@@ -2831,7 +2835,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 149 (13d12+65).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +9, CON +8.
-- **Skills:** Intimidation +2, Perception +3.
+- **Skills:** Intimidation +5, Perception +3.
 - **Senses:** Passive Perception 13.
 - **Challenge:** 6 (2300 XP).
 - **Proficiency Bonus:** +3.
@@ -2860,7 +2864,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 157 (15d12+60).
 - **Speed:** 50 ft.
 - **Saving Throws:** STR +10, DEX +8.
-- **Skills:** Intimidation +2, Perception +4, Stealth +8.
+- **Skills:** Athletics +10, Intimidation +2, Perception +4, Stealth +8.
 - **Senses:** Passive Perception 14.
 - **Challenge:** 8 (3900 XP).
 - **Proficiency Bonus:** +3.
@@ -2875,9 +2879,338 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 ## Climbing Beasts
 
+- [Cat (CR 0)](#cat)
+- [Lizard (CR 0)](#lizard)
+- [Spider (CR 0)](#spider)
+- [Baboon (CR ⅛)](#baboon)
+- [Giant Lizard (CR ¼)](#giant-lizard)
+- [Giant Wolf Spider (CR ¼)](#giant-wolf-spider)
+- [Panther (CR ¼)](#panther)
+- [Ape (CR ½)](#ape)
+- [Black Bear (CR ½)](#black-bear)
+- [Brown Bear (CR 1)](#brown-bear)
+- [Giant Spider (CR 1)](#giant-spider)
 - [Giant Ape (CR 7)](#giant-ape)
 
 [(Back to Top)](#)
+
+### Cat
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 03 (−4) | 13 (+1) | 10 (+0) | 03 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 2 (1d4).
+- **Speed:** 40 ft., climb 30 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Darkvision 30 ft., Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The cat has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Claws.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 slashing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Lizard
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 12 (+1) | 11 (+0) | 01 (−5) | 08 (−1) | 03 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 5 (2d4).
+- **Speed:** 20 ft., climb 20 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Darkvision 30 ft., Passive Perception 09.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Spider
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 13 (+1) | 08 (−1) | 01 (−5) | 10 (+0) | 02 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 20 ft., climb 20 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Darkvision 30 ft., Passive Perception 10.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Spider Climb.** The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+- **Web Sense.** While in contact with a web, the spider knows the exact location of any other creature in contact with the same web.
+- **Web Walker.** The spider ignores movement restrictions caused by webbing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage, and if the target is a creature, it must make a DC 9 Constitution saving throw, taking 1 poison damage on a failed save.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Baboon
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 08 (−1) | 13 (+1) | 11 (+0) | 04 (−3) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 10 (3d6).
+- **Speed:** 30 ft., climb 30 ft.
+- **Skills:** Acrobatics +3, Athletics +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Pack Tactics.** The baboon has advantage on an attack roll against a creature if at least one of the baboon's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Giant Centipede
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 05 (−3) | 14 (+2) | 14 (+2) | 01 (−5) | 07 (−2) | 03 (−4) |
+
+- **Armor Class:** 13 (natural armor).
+- **Hit Points:** 16 (3d6+6).
+- **Speed:** 30 ft., climb 30 ft.
+- **Skills:** Perception +0, Stealth +4.
+- **Senses:** Darkvision 30 ft., Passive Perception 10.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 5 (1d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Giant Lizard
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 12 (+1) | 13 (+1) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 13 (2d10+2).
+- **Speed:** 30 ft., climb 30 ft.
+- **Skills:** Perception +2, Stealth +3.
+- **Senses:** Darkvision 30 ft., Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Hold Breath.** The giant lizard can hold its breath for 15 minutes.
+- **Spider Climb.** The giant lizard can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Giant Wolf Spider
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 12 (+1) | 14 (+2) | 14 (+2) | 02 (−4) | 11 (+0) | 04 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 13 (2d8+4).
+- **Speed:** 30 ft., climb 30 ft.
+- **Skills:** Stealth +6.
+- **Senses:** Blindsight 10 ft., Darkvision 60 ft., Passive Perception 10.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Spider Climb.** The giant spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+- **Web Sense.** While in contact with a web, the giant spider knows the exact location of any other creature in contact with the same web.
+- **Web Walker.** The giant spider ignores movement restrictions caused by webbing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 5 (1d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Panther
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 14 (+2) | 15 (+2) | 10 (+0) | 03 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 18 (4d8).
+- **Speed:** 50 ft., climb 40 ft.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The panther has advantage on Wisdom (Perception) checks that rely on smell.
+- **Pounce.** If the panther moves at least 5 feet straight toward a Medium or smaller creature and then immediately hits it with a claw attack, the creature must make a DC 12 Strength saving throw. On a failed save, the creature is knocked prone, and the panther can immediately make a bite attack against it as a bonus action.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+- **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Ape
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 14 (+2) | 13 (+1) | 06 (−2) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 55 (10d8+10).
+- **Speed:** 30 ft., climb 30 ft.
+- **Skills:** Acrobatics +4, Athletics +4.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Multiattack.** The ape makes two fist attacks.
+- **Fist.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
+- **Rock.** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Black Bear
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 10 (+0) | 14 (+2) | 02 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 11 (natural armor).
+- **Hit Points:** 39 (6d8+12).
+- **Speed:** 30 ft., climb 20 ft.
+- **Skills:** Stealth +2, Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The black bear has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Multiattack.** The black bear makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+- **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Brown Bear
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 10 (+0) | 16 (+3) | 02 (−4) | 13 (+1) | 07 (−2) |
+
+- **Armor Class:** 11 (natural armor).
+- **Hit Points:** 42 (5d10+15).
+- **Speed:** 40 ft., climb 30 ft.
+- **Saving Throws:** STR +5.
+- **Skills:** Intimidation +0, Perception +3, Stealth +2.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The brown bear has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Multiattack.** The brown bear makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+- **Claw.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) slashing damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
+
+### Giant Spider
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 15 (+2) | 14 (+2) | 02 (−4) | 11 (+0) | 04 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 37 (5d10+10).
+- **Speed:** 40 ft., climb 40 ft.
+- **Saving Throws:** CON +4.
+- **Skills:** Perception +2, Stealth +6.
+- **Senses:** Blindsight 10 ft., Darkvision 60 ft., Passive Perception 12.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Spider Climb.** The giant spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+- **Web Sense.** While in contact with a web, the giant spider knows the exact location of any other creature in contact with the same web.
+- **Web Walker.** The giant spider ignores movement restrictions caused by webbing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 13 (2d10+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 11 (2d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
+- **Web (Recharge 5–6).** The giant spider spews sticky webbing at a creature within 30 feet of it. The creature must succeed on a DC 12 Dexterity saving throw or be restrained by the webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed. It has AC 10, 5 hit points, vulnerability to fire damage, and immunity to bludgeoning, poison, and psychic damage.
+
+[(Back to Climbing Beasts)](#climbing-beasts)
 
 ### Giant Ape
 
@@ -2899,8 +3232,1222 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 ***Actions***
 
 - **Multiattack.** The giant ape makes three attacks: one with its bite and two with its fists.
-- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage.
-- **Fist.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
-- **Rock.** Ranged Weapon Attack: +9, range 60/180 ft., one target. Hit: 25 (3d12+6) bludgeoning damage.
+- **Bite.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 23 (3d10+7) piercing damage.
+- **Fist.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 14 (3d4+7) bludgeoning damage.
+- **Rock.** Ranged Weapon Attack: +10, range 60/180 ft., one target. Hit: 26 (3d12+7) bludgeoning damage.
 
 [(Back to Climbing Beasts)](#climbing-beasts)
+
+## Burrowing Beasts
+
+- [Badger (CR 0)](#badger)
+- [Giant Badger (CR ¼)](#giant-badger)
+
+[(Back to Top)](#)
+
+### Badger
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 04 (−3) | 11 (+0) | 12 (+1) | 02 (−4) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 3 (1d4+1).
+- **Speed:** 20 ft., burrow 5 ft.
+- **Skills:** Stealth +2.
+- **Senses:** Darkvision 30 ft., Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The badger has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Burrowing Beasts)](#burrowing-beasts)
+
+### Giant Badger
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 14 (+2) | 12 (+1) | 14 (+2) | 02 (−4) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 19 (3d8+6).
+- **Speed:** 30 ft., burrow 10 ft.
+- **Skills:** Perception +3, Stealth +3.
+- **Senses:** Darkvision 30 ft., Passive Perception 13.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The badger has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+
+[(Back to Burrowing Beasts)](#burrowing-beasts)
+
+## Flying Beasts
+
+- [Bat (CR 0)](#bat)
+- [Hawk (CR 0)](#hawk)
+- [Owl (CR 0)](#owl)
+- [Raven (CR 0)](#raven)
+- [Blood Hawk (CR ⅛)](#blood-hawk)
+- [Eagle (CR ⅛)](#eagle)
+- [Flying Snake (CR ⅛)](#flying-snake)
+- [Stirge (CR ⅛)](#stirge)
+- [Vulture (CR ⅛)](#vulture)
+- [Pteranodon (CR ¼)](#pteranodon)
+- [Giant Bat (CR ½)](#giant-bat)
+- [Giant Wasp (CR ½)](#giant-wasp)
+- [Giant Eagle (CR 1)](#giant-eagle)
+- [Giant Owl (CR 1)](#giant-owl)
+- [Giant Vulture (CR 1)](#giant-vulture)
+- [Quetzalcoatlus (CR 2)](#quetzalcoatlus)
+
+[(Back to Top)](#)
+
+### Bat
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 12 (+1) | 08 (−1) | 02 (−4) | 11 (+0) | 04 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 5 ft., fly 30 ft.
+- **Skills:** Perception +2.
+- **Senses:** Blindsight 60 ft., Passive Perception 12.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Echolocation.** The bat can't use its blindsight while deafened.
+- **Keen Hearing.** The bat has advantage on Wisdom (Perception) checks that rely on hearing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Hawk
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 05 (−3) | 13 (+1) | 10 (+0) | 02 (−4) | 13 (+1) | 06 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 2 (1d4).
+- **Speed:** 10 ft., fly 60 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight.** The hawk has advantage on Wisdom (Perception) checks that rely on sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 slashing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Owl
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 03 (−4) | 13 (+1) | 08 (−1) | 02 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 10 ft., fly 50 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Darkvision 120 ft., Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Flyby.** The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach.
+- **Keen Hearing and Sight.** The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 slashing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Raven
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 13 (+1) | 08 (−1) | 02 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 10 ft., fly 50 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Mimicry.** The raven can mimic simple sounds it has heard, such as a person whispering, a baby crying, or an animal chittering. A creature that hears the sounds can tell they are imitations with a successful DC 10 Wisdom (Insight) check.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Blood Hawk
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 06 (−2) | 13 (+1) | 10 (+0) | 03 (−4) | 13 (+1) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 10 (3d6).
+- **Speed:** 10 ft., fly 60 ft.
+- **Skills:** Perception +3, Stealth +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight.** The blood hawk has advantage on Wisdom (Perception) checks that rely on sight.
+- **Pack Tactics.** The blood hawk has advantage on an attack roll against a creature if at least one of the blood hawk's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Eagle
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 06 (−2) | 13 (+1) | 10 (+0) | 02 (−4) | 13 (+1) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 14 (4d6).
+- **Speed:** 10 ft., fly 60 ft.
+- **Skills:** Perception +3, Stealth +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight.** The eagle has advantage on Wisdom (Perception) checks that rely on sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 5 (1d8+1) slashing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Flying Snake
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 04 (−3) | 12 (+1) | 11 (+0) | 02 (−4) | 11 (+0) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 5 (2d4).
+- **Speed:** 30 ft., fly 60 ft., swim 30 ft.
+- **Skills:** Perception +2, Stealth +3.
+- **Senses:** Blindsight 10 ft., Passive Perception 12.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Flyby.** The flying snake doesn’t provoke an opportunity attack when it flies out of an enemy’s reach.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage, and if the target is a creature, it must make a DC 10 Constitution saving throw, taking 2 (1d4) poison damage on a failed save, or half as much damage on a successful one.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Stirge
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 04 (−3) | 13 (+1) | 11 (+0) | 02 (−4) | 08 (−1) | 06 (−2) |
+
+- **Armor Class:** 13 (natural armor).
+- **Hit Points:** 5 (2d4).
+- **Speed:** 10 ft., fly 40 ft.
+- **Skills:** Perception +1, Stealth +3.
+- **Senses:** Darkvision 60 ft., Passive Perception 11.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Proboscis.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 5 (1d8+1) piercing damage, and if the target is a creature, the stirge attaches itself to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d8+1) hit points due to blood loss. The stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Vulture
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 07 (−2) | 12 (+1) | 13 (+1) | 02 (−4) | 11 (+0) | 04 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 16 (3d8+3).
+- **Speed:** 10 ft., fly 50 ft.
+- **Skills:** Perception +2, Stealth +3.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight and Smell.** The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Pteranodon
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 14 (+2) | 15 (+2) | 10 (+0) | 02 (−4) | 09 (−1) | 05 (−3) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 18 (4d8).
+- **Speed:** 10 ft., fly 60 ft.
+- **Skills:** Perception +1, Stealth +4.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Flyby.** The pteranodon doesn’t provoke an opportunity attack when it flies out of an enemy’s reach.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 5 (1d6+2) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Giant Bat
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 15 (+2) | 11 (+0) | 02 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 22 (4d10).
+- **Speed:** 20 ft., fly 60 ft.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Echolocation.** The giant bat can't use its blindsight while deafened..
+- **Keen Hearing.** The giant bat has advantage on Wisdom (Perception) checks that rely on hearing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Giant Wasp
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 10 (+0) | 14 (+2) | 15 (+2) | 01 (−5) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 26 (4d8+8).
+- **Speed:** 10 ft., fly 50 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Stinger.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 8 (1d12+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 6 (1d12) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Giant Eagle
+
+***Large beast, neutral good***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 15 (+2) | 13 (+1) | 08 (−1) | 14 (+2) | 10 (+0) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 26 (4d10+4).
+- **Speed:** 20 ft., fly 80 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +4, Stealth +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Giant Eagle; understands Common and Auran but can't speak them.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight.** The giant eagle has advantage on Wisdom (Perception) checks that rely on sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 16 (2d12+3) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant eagle can't use its talons on another target. The giant eagle can only attack with its talons while flying.
+- **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Giant Owl
+
+***Large beast, neutral***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 15 (+2) | 11 (+0) | 08 (−1) | 14 (+2) | 10 (+0) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 22 (4d10).
+- **Speed:** 20 ft., fly 60 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +4, Stealth +4.
+- **Senses:** Passive Perception 14.
+- **Languages:** Giant Owl; understands Common, Elvish, and Sylvan but can't speak them.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Flyby.** The giant owl doesn’t provoke an opportunity attack when it flies out of an enemy’s reach.
+- **Keen Hearing and Sight.** The giant owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 16 (2d12+3) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant owl can't use its talons on another target. The giant owl can only attack with its talons while flying.
+- **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Giant Vulture
+
+***Large beast, neutral evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 12 (+1) | 15 (+2) | 06 (−2) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 45 (6d10+12).
+- **Speed:** 20 ft., fly 60 ft.
+- **Saving Throws:** DEX +3.
+- **Skills:** Perception +3, Stealth +3.
+- **Senses:** Passive Perception 13.
+- **Languages:** Understands Common but can't speak.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight and Smell.** The giant vulture has advantage on Wisdom (Perception) checks that rely on sight or smell.
+- **Pack Tactics.** The giant vulture has advantage on an attack roll against a creature if at least one of the giant vulture's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+### Quetzalcoatlus
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 20 (+5) | 14 (+2) | 13 (+1) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 60 (8d12+8).
+- **Speed:** 40 ft., fly 80 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +2, Stealth +4.
+- **Senses:** Passive Perception 12.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Dive.** If the quetzalcoatlus is flying and dives at least 30 feet toward a target and then hits with a beak attack, the attack deals an extra 10 (3d6) piercing damage to the target.
+- **Flyby.** The quetzalcoatlus doesn’t provoke an opportunity attack when it flies out of an enemy’s reach.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 15 (3d6+5) piercing damage.
+
+[(Back to Flying Beasts)](#flying-beasts)
+
+## Coastal Beasts
+
+- [Crab (CR 0)](#crab)
+- [Frog (CR 0)](#frog)
+- [Giant Crab (CR ⅛)](#giant-crab)
+- [Venomous Snake (CR ⅛)](#venomous-snake)
+- [Constrictor Snake (CR ¼)](#constrictor-snake)
+- [Dimetrodon (CR ¼)](#dimetrodon)
+- [Giant Frog (CR ¼)](#giant-frog)
+- [Giant Venomous Snake (CR ¼)](#giant-venomous-snake)
+- [Crocodile (CR ½)](#crocodile)
+- [Giant Toad (CR 1)](#giant-toad)
+- [Cave Bear (CR 2)](#cave-bear)
+- [Giant Constrictor Snake (CR 2)](#giant-constrictor-snake)
+- [Polar Bear (CR 2)](#polar-bear)
+- [Giant Crocodile (CR 5)](#giant-crocodile)
+
+[(Back to Top)](#)
+
+### Crab
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 10 (+0) | 10 (+0) | 01 (−5) | 08 (−1) | 02 (−4) |
+
+- **Armor Class:** 15 (natural armor).
+- **Hit Points:** 9 (2d8).
+- **Speed:** 20 ft., swim 20 ft.
+- **Skills:** Stealth +2.
+- **Senses:** Blindsight 10 ft., Passive Perception 9.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Amphibious.** The crab can breathe air and water.
+
+***Actions***
+
+- **Pincer.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 slashing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Frog
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 01 (−5) | 12 (+1) | 08 (−1) | 01 (−5) | 08 (−1) | 03 (−4) |
+
+- **Armor Class:** 11 (natural armor).
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 20 ft., swim 20 ft.
+- **Skills:** Perception +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Amphibious.** The frog can breathe air and water.
+- **Standing Leap.** The frog's long jump is up to 10 feet and its high jump is up to 5 feet, with or without a running start.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Giant Crab
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 13 (+1) | 11 (+0) | 11 (+0) | 01 (−5) | 09 (−1) | 03 (−4) |
+
+- **Armor Class:** 15 (natural armor).
+- **Hit Points:** 9 (2d8).
+- **Speed:** 30 ft., swim 30 ft.
+- **Skills:** Perception +1, Stealth +2.
+- **Senses:** Blindsight 30 ft., Passive Perception 11.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Amphibious.** The giant crab can breathe air and water.
+
+***Actions***
+
+- **Pincer.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 5 (1d8+1) slashing damage, and if the target is a Small or smaller creature, the target is grappled (escape DC 11). The giant crab has two pincers, each of which can grapple only one target.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Venomous Snake
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 13 (+1) | 11 (+0) | 01 (−5) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 5 (2d4).
+- **Speed:** 30 ft., swim 30 ft.
+- **Skills:** Perception +2, Stealth +3.
+- **Senses:** Blindsight 10 ft., Passive Perception 12.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage, and if the target is a creature, it must make a DC 10 Constitution saving throw, taking 2 (1d4) poison damage on a failed save, or half as much damage on a successful one.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Constrictor Snake
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 13 (+1) | 12 (+1) | 01 (−5) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 13 (2d10+2).
+- **Speed:** 40 ft., swim 40 ft.
+- **Skills:** Perception +2, Stealth +3.
+- **Senses:** Blindsight 10 ft., Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Constrict.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) bludgeoning damage, and if the target is a Large or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant constrictor snake can't constrict another target.
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Dimetrodon
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 14 (+2) | 10 (+0) | 15 (+2) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 19 (3d8+6).
+- **Speed:** 30 ft., swim 20 ft.
+- **Skills:** Perception +2, Stealth +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Giant Frog
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 12 (+1) | 11 (+0) | 02 (−4) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 13 (3d8).
+- **Speed:** 30 ft., swim 30 ft.
+- **Skills:** Perception +2, Stealth +3.
+- **Senses:** Darkvision 30 ft., Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Amphibious.** The giant frog can breathe air and water.
+- **Standing Leap.** The giant frog's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a Small or smaller creature, it is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the giant frog can't bite another target.
+- **Swallow.** The giant frog makes one bite attack against a Small or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the giant frog, and it takes 6 (1d12) acid damage at the start of each of the giant frog's turns. The giant frog can have only one target swallowed at a time. If the giant frog dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Giant Venomous Snake
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 10 (+0) | 14 (+2) | 13 (+1) | 02 (−4) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 11 (2d8+2).
+- **Speed:** 30 ft., swim 30 ft.
+- **Skills:** Perception +2, Stealth +6.
+- **Senses:** Blindsight 10 ft., Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 5 (1d10) poison damage on a failed save, or half as much damage on a successful one.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Crocodile
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 10 (+0) | 13 (+1) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 19 (3d10+3).
+- **Speed:** 30 ft., swim 40 ft.
+- **Skills:** Perception +2, Stealth +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Hold Breath.** The crocodile can hold its breath for 15 minutes.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the crocodile can't bite another target.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Giant Toad
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 13 (+1) | 13 (+1) | 02 (−4) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 39 (6d10+6).
+- **Speed:** 40 ft., swim 40 ft.
+- **Saving Throws:** CON +3.
+- **Skills:** Perception +2, Stealth +5.
+- **Senses:** Darkvision 60 ft., Passive Perception 12.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Amphibious.** The giant toad can breathe air and water.
+- **Standing Leap.** The giant toad's long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant toad can't bite another target.
+- **Swallow.** The giant toad makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the giant toad, and it takes 13 (2d12) acid damage at the start of each of the giant toad's turns. The giant toad can have only one target swallowed at a time. If the giant toad dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Cave Bear
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 10 (+0) | 16 (+3) | 02 (−4) | 13 (+1) | 07 (−2) |
+
+- **Armor Class:** 11 (natural armor).
+- **Hit Points:** 68 (8d10+24).
+- **Speed:** 40 ft., swim 30 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +0, Perception +3, Stealth +2.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The polar bear has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Multiattack.** The polar bear makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
+- **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Giant Constrictor Snake
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 21 (+5) | 14 (+2) | 12 (+1) | 01 (−5) | 10 (+0) | 03 (−4) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 52 (7d12+7).
+- **Speed:** 50 ft., swim 50 ft.
+- **Saving Throws:** STR +7.
+- **Skills:** Perception +2, Stealth +6.
+- **Senses:** Blindsight 10 ft., Passive Perception 12.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Constrict.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 15 (3d6+5) bludgeoning damage, and if the target is a Huge or smaller creature, it is grappled (escape DC 15) and pulled up to 5 feet toward the giant constrictor snake. Until this grapple ends, the target is restrained, and the giant constrictor snake can't constrict another target.
+- **Bite.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 21 (3d10+5) piercing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Polar Bear
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 10 (+0) | 16 (+3) | 02 (−4) | 13 (+1) | 07 (−2) |
+
+- **Armor Class:** 11 (natural armor).
+- **Hit Points:** 68 (8d10+24).
+- **Speed:** 40 ft., swim 30 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +0, Perception +3, Stealth +2.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The polar bear has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Multiattack.** The polar bear makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
+- **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+### Giant Crocodile
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 23 (+6) | 10 (+0) | 18 (+4) | 02 (−4) | 10 (+0) | 07 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 105 (10d12+40).
+- **Speed:** 40 ft., swim 50 ft.
+- **Saving Throws:** STR +9, CON +7.
+- **Skills:** Intimidation +1, Perception +3, Stealth +6.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Hold Breath.** The giant crocodile can hold its breath for 30 minutes.
+
+***Actions***
+
+- **Multiattack.** The giant crocodile makes two attacks: one with its tail and one with its bite. It can't make both attacks against the same target.
+- **Tail.** Melee Weapon Attack: +9, reach 15 ft., one target. Hit: 16 (3d6+6) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.
+- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the giant crocodile can't bite another target.
+
+[(Back to Coastal Beasts)](#coastal-beasts)
+
+## Sea Beasts
+
+- [Octopus (CR 0)](#octopus)
+- [Quipper (CR 0)](#quipper)
+- [Sea Horse (CR 0)](#sea-horse)
+- [Dolphin (CR ⅛)](#dolphin)
+- [Giant Sea Horse (CR ½)](#giant-sea-horse)
+- [Reef Shark (CR ½)](#reef-shark)
+- [Giant Octopus (CR 1)](#giant-octopus)
+- [Hunter Shark (CR 2)](#hunter-shark)
+- [Plesiosaurus (CR 2)](#plesiosaurus)
+- [Killer Whale (CR 3)](#killer-whale)
+- [Giant Shark (CR 5)](#giant-shark)
+
+[(Back to Top)](#)
+
+### Octopus
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 04 (−3) | 11 (+0) | 11 (+0) | 03 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 3 (1d6).
+- **Speed:** 5 ft., swim 30 ft.
+- **Skills:** Stealth +2.
+- **Senses:** Darkviison 30 ft., Passive Perception 10.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Hold Breath.** While out of water, the octopus can hold its breath for 30 minutes.
+- **Underwater Camouflage.** The octopus has advantage on Dexterity (Stealth) checks made while underwater.
+- **Water Breathing.** The octopus can breathe only underwater.
+
+***Bonus Actions***
+
+- **Ink Cloud (Recharge 5–6).** As a bonus action while underwater, the octopus releases a 5-foot-radius cloud of ink that extends all around it. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can move up to half its speed.
+
+***Actions***
+
+- **Tentacles.** Melee Weapon Attack: +2, reach 15 ft., one target. Hit: 1 bludgeoning damage, and if the target is a Small or smaller creature, it is grappled (escape DC 10). Until this grapple ends, the target is restrained, and the octopus can't use its tentacles on another target.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Quipper
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 12 (+1) | 10 (+0) | 01 (−5) | 07 (−2) | 02 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 2 (1d4).
+- **Speed:** 0 ft., swim 40 ft.
+- **Skills:** Perception +0.
+- **Senses:** Darkvision 60 ft., Passive Perception 10.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Blood Frenzy.** The quipper has advantage on melee attack rolls against any creature that doesn't have all its hit points.
+- **Water Breathing.** The quipper can breathe only underwater.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Sea Horse
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 01 (−5) | 12 (+1) | 08 (−1) | 01 (−5) | 10 (+0) | 02 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 0 ft., swim 20 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Passive Perception 10.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Water Breathing.** The sea horse can breathe only underwater.
+
+***Actions***
+
+- **Ram.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 bludgeoning damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Dolphin
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 13 (+1) | 13 (+1) | 12 (+1) | 06 (−2) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 13 (natural armor).
+- **Hit Points:** 16 (3d8+3).
+- **Speed:** 0 ft., swim 60 ft.
+- **Skills:** Perception +3, Stealth +3.
+- **Senses:** Blindsight 60 ft., Passive Perception 13.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Echolocation.** The dolphin can't use its blindsight while deafened.
+- **Hold Breath.** The dolphin can hold its breath for 20 minutes.
+- **Keen Hearing.** The dolphin has advantage on Wisdom (Perception) checks that rely on hearing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 4 (1d6+1) piercing damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Giant Sea Horse
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 15 (+2) | 11 (+0) | 02 (−4) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 38 (7d10).
+- **Speed:** 0 ft., swim 40 ft.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Water Breathing.** The giant sea horse can breathe only underwater.
+
+***Actions***
+
+- **Ram.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Reef Shark
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 14 (+2) | 13 (+1) | 01 (−5) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 22 (4d8+4).
+- **Speed:** 0 ft., swim 40 ft.
+- **Skills:** Perception +2, Stealth +4.
+- **Senses:** Blindsight 30 ft., Passive Perception 12.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Blood Frenzy.** The reef shark has advantage on melee attack rolls against any creature that doesn't have all its hit points.
+- **Water Breathing.** The reef shark can breathe only underwater.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Giant Octopus
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 14 (+2) | 13 (+1) | 04 (−3) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 39 (6d10+6).
+- **Speed:** 20 ft., swim 60 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +2, Stealth +6.
+- **Senses:** Darkvision 60 ft., Passive Perception 12.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Hold Breath.** While out of water, the giant octopus can hold its breath for 1 hour.
+- **Underwater Camouflage.** The giant octopus has advantage on Dexterity (Stealth) checks made while underwater.
+- **Water Breathing.** The giant octopus can breathe only underwater.
+
+***Bonus Actions***
+
+- **Ink Cloud (Recharge 5–6).** As a bonus action while underwater, the giant octopus releases a 20-foot-radius cloud of ink that extends all around it. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the giant octopus can move up to half its speed.
+
+***Actions***
+
+- **Tentacles.** Melee Weapon Attack: +5, reach 15 ft., one target. Hit: 10 (2d6+3) bludgeoning damage, and if the target is a Large or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant octopus can't use its tentacles on another target.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Hunter Shark
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 14 (+2) | 15 (+2) | 01 (−5) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 45 (6d10+12).
+- **Speed:** 0 ft., swim 50 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Perception +2, Stealth +6.
+- **Senses:** Blindsight 30 ft., Passive Perception 12.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Blood Frenzy.** The hunter shark has advantage on melee attack rolls against any creature that doesn't have all its hit points.
+- **Water Breathing.** The hunter shark can breathe only underwater.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the hunter shark can't bite another target.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Plesiosaurus
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 15 (+2) | 16 (+3) | 02 (−4) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 16 (natural armor).
+- **Hit Points:** 42 (5d10+15).
+- **Speed:** 20 ft., swim 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Perception +3, Stealth +6.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Hold Breath.** The plesiosaurus can hold its breath for 1 hour.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 15 (2d10+4) piercing damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Killer Whale
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 21 (+5) | 15 (+2) | 16 (+3) | 03 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 76 (8d12+24).
+- **Speed:** 0 ft., swim 50 ft.
+- **Saving Throws:** STR +7.
+- **Skills:** Perception +3, Stealth +6.
+- **Senses:** Blindsight 120 ft., Passive Perception 13.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Echolocation.** The killer whale can't use its blindsight while deafened.
+- **Hold Breath.** The killer whale can hold its breath for 30 minutes.
+- **Keen Hearing.** The killer whale has advantage on Wisdom (Perception) checks that rely on hearing.
+
+***Actions***
+
+- **Multiattack.** The killer whale makes two attacks: one with its tail and one with its bite.
+- **Tail.** Melee Weapon Attack: +7, reach 15 ft., one target. Hit: 15 (3d6+5) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.
+- **Bite.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 21 (3d10+5) piercing damage.
+
+[(Back to Sea Beasts)](#sea-beasts)
+
+### Giant Shark
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 23 (+6) | 14 (+2) | 18 (+4) | 01 (−5) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 115 (11d12+44).
+- **Speed:** 0 ft., swim 60 ft.
+- **Saving Throws:** STR +9, CON +7.
+- **Skills:** Perception +6, Stealth +8.
+- **Senses:** Blindsight 60 ft., Passive Perception 16.
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Blood Frenzy.** The giant shark has advantage on melee attack rolls against any creature that doesn't have all its hit points.
+- **Water Breathing.** The giant shark can breathe only underwater.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 17) and pulled up to 5 feet toward the giant shark. Until this grapple ends, the target is restrained, and the giant shark can't bite another target.
+
+[(Back to Sea Beasts)](#sea-beasts)
