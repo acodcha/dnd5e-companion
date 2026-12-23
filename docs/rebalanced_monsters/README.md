@@ -2903,4 +2903,4 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Fist.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 - **Rock.** Ranged Weapon Attack: +9, range 60/180 ft., one target. Hit: 25 (3d12+6) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Climbing Beasts)](#climbing-beasts)
