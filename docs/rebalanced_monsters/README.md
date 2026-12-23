@@ -4,6 +4,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - [Generic Humanoids](#generic-humanoids)
 - [Land Beasts](#land-beasts)
+- [Climbing Beasts](#climbing-beasts)
 
 [(Back to Main Page)](../../#)
 
@@ -1517,6 +1518,36 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 ## Land Beasts
 
+- [Cranium Rat (CR 0)](#cranium-rat)
+- [Deer (CR 0)](#deer)
+- [Giant Fire Beetle (CR 0)](#giant-fire-beetle)
+- [Goat (CR 0)](#goat)
+- [Jackal (CR 0)](#jackal)
+- [Rat (CR 0)](#rat)
+- [Scorpion (CR 0)](#scorpion)
+- [Weasel (CR 0)](#weasel)
+- [Camel (CR ⅛)](#camel)
+- [Giant Rat (CR ⅛)](#giant-rat)
+- [Giant Weasel (CR ⅛)](#giant-weasel)
+- [Hyena (CR ⅛)](#hyena)
+- [Mastiff (CR ⅛)](#mastiff)
+- [Mule (CR ⅛)](#mule)
+- [Pony (CR ⅛)](#pony)
+- [Axe Beak (CR ¼)](#axe-beak)
+- [Boar (CR ¼)](#boar)
+- [Cow (CR ¼)](#cow)
+- [Deep Rothé (CR ¼)](#deep-rothé)
+- [Draft Horse (CR ¼)](#draft-horse)
+- [Elk (CR ¼)](#elk)
+- [Fastieth (CR ¼)](#fastieth)
+- [Hadrosaurus (CR ¼)](#hadrosaurus)
+- [Ox (CR ¼)](#ox)
+- [Riding Horse (CR ¼)](#riding-horse)
+- [Rothé (CR ¼)](#rothé)
+- [Velociraptor (CR ¼)](#velociraptor)
+- [Wolf (CR ¼)](#wolf)
+- [Giant Goat (CR ½)](#giant-goat)
+- [Warhorse (CR ½)](#warhorse)
 - [Clawfoot (CR 1)](#clawfoot)
 - [Deinonychus (CR 1)](#deinonychus)
 - [Dire Wolf (CR 1)](#dire-wolf)
@@ -1539,6 +1570,756 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - [Tyrannosaurus Rex (CR 8)](#tyrannosaurus-rex)
 
 [(Back to Top)](#)
+
+### Cranium Rat
+
+***Tiny beast, lawful evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 11 (+0) | 09 (−1) | 04 (−3) | 10 (+0) | 08 (−1) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 20 ft.
+- **Skills:** Stealth +2.
+- **Senses:** Passive Perception 10.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The cranium rat has advantage on Wisdom (Perception) checks that rely on smell.
+- **Telepathic Shroud.** The cranium rat is immune to any effect that would sense its emotions or read its thoughts, as well as to all divination spells.
+
+***Bonus Actions***
+
+- **Illumination.** As a bonus action, the cranium rat can shed dim light from its brain in a 5-foot radius or extinguish the light.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Deer
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+0) | 11 (+0) | 11 (+0) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 4 (1d8).
+- **Speed:** 40 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Giant Fire Beetle
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+0) | 10 (+0) | 12 (+1) | 01 (−5) | 08 (−1) | 03 (−4) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 4 (1d6+1).
+- **Speed:** 30 ft.
+- **Skills:** Perception +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Illumination.** The giant fire beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft..
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Goat
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+0) | 10 (+0) | 11 (+0) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 4 (1d8).
+- **Speed:** 30 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Sure-Footed.** The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.
+
+***Actions***
+
+- **Ram.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 4 (1d8) bludgeoning damage, and if the target is a Small or smaller creature, it must succeed on a DC 10 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Jackal
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 08 (−1) | 13 (+1) | 11 (+0) | 03 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 3 (1d6).
+- **Speed:** 40 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Hearing and Smell.** The jackal has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Rat
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 11 (+0) | 09 (−1) | 02 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 20 ft.
+- **Skills:** Stealth +2.
+- **Senses:** Passive Perception 10.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The rat has advantage on Wisdom (Perception) checks that rely on smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Scorpion
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 02 (−4) | 11 (+0) | 09 (−1) | 01 (−5) | 08 (−1) | 02 (−4) |
+
+- **Armor Class:** 13 (natural armor).
+- **Hit Points:** 1 (1d4−1).
+- **Speed:** 20 ft.
+- **Skills:** Perception +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Tail Stinger.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage, and if the target is a creature, it must make a DC 9 Constitution saving throw, taking 2 (1d4) poison damage on a failed save, or half as much damage on a successful one.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Weasel
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 03 (−4) | 12 (+1) | 10 (+0) | 02 (−4) | 12 (+1) | 03 (−4) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 2 (1d4).
+- **Speed:** 30 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Passive Perception 11.
+- **Challenge:** 0 (10 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Hearing and Smell.** The weasel has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Camel
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 10 (+0) | 13 (+1) | 02 (−4) | 08 (−1) | 05 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 13 (2d10+2).
+- **Speed:** 50 ft.
+- **Skills:** Perception +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 7 (2d4+2) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Giant Rat
+
+***Small beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 07 (−2) | 13 (+1) | 11 (+0) | 02 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 7 (2d6).
+- **Speed:** 30 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Passive Perception 10.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Smell.** The giant rat has advantage on Wisdom (Perception) checks that rely on smell.
+- **Pack Tactics.** The giant rat has advantage on an attack roll against a creature if at least one of the giant rat’s allies is within 5 feet of the creature and the ally isn’t incapacitated.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 4 (1d6+1) piercing damage, and if the target is a creature, it must succeed on a DC 10 Constitution saving throw or contract a disease. Until the disease is cured, the target can’t regain hit points except by magical means, and the target’s hit point maximum decreases by 3 (1d6), every 24 hours. If the target’s hit point maximum drops to 0 as a result of this disease, the target dies.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Giant Weasel
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 11 (+0) | 13 (+1) | 10 (+0) | 04 (−3) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 9 (2d8).
+- **Speed:** 40 ft.
+- **Skills:** Stealth +3.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Hearing and Smell.** The giant weasel has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 6 (1d10+1) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Hyena
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 12 (+1) | 11 (+0) | 12 (+1) | 02 (−4) | 12 (+1) | 05 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 5 (1d8+1).
+- **Speed:** 40 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Pack Tactics.** The hyena has advantage on an attack roll against a creature if at least one of the hyena's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 6 (1d10+1) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Mastiff
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 13 (+1) | 13 (+1) | 12 (+1) | 03 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 5 (1d8+1).
+- **Speed:** 40 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Hearing and Smell.** The mastiff has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 6 (1d10+1) piercing damage, and if the target is a Small or smaller creature, it must succeed on a DC 11 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Mule
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 13 (+1) | 12 (+1) | 13 (+1) | 02 (−4) | 09 (−1) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 16 (3d8+3).
+- **Speed:** 40 ft.
+- **Skills:** Perception +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Beast of Burden.** The mule is considered to be a Large animal for the purpose of determining its carrying capacity.
+- **Sure-Footed.** The mule has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Pony
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 13 (+1) | 12 (+1) | 13 (+1) | 02 (−4) | 11 (+0) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 16 (3d8+3).
+- **Speed:** 40 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ⅛ (25 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Axe Beak
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 12 (+1) | 12 (+1) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 19 (3d10+3).
+- **Speed:** 50 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Boar
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 14 (+2) | 10 (+0) | 14 (+2) | 02 (−4) | 09 (−1) | 05 (−3) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 26 (4d8+8).
+- **Speed:** 30 ft.
+- **Skills:** Perception +1.
+- **Senses:** Passive Perception 11.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Charge.** If the boar moves at least 5 feet straight toward a target and then hits it with a tusks attack on the same turn, the target takes an extra 4 (1d8) piercing damage.
+
+***Actions***
+
+- **Tusks.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) piercing damage, and if the target is a Small or smaller creature, it must succeed on a DC 12 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Cow
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 10 (+0) | 14 (+2) | 02 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 15 (2d10+4).
+- **Speed:** 30 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Gore.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Deep Rothé
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 15 (+2) | 10 (+0) | 14 (+2) | 02 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 13 (2d8+4).
+- **Speed:** 30 ft.
+- **Skills:** Perception +2.
+- **Senses:** Darkvision 30 ft., Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Innate Spellcasting.** The deep rothé’s spellcasting ability is Charisma. It can innately cast the Dancing Lights cantrip at will, requiring no components.
+
+***Actions***
+
+- **Gore.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) piercing damage, and if the target is a Small or smaller creature, it must succeed on a DC 12 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Draft Horse
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 12 (+1) | 14 (+2) | 02 (−4) | 11 (+0) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 22 (3d10+6).
+- **Speed:** 40 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Elk
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 10 (+0) | 12 (+1) | 02 (−4) | 10 (+0) | 06 (−2) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 13 (2d10+2).
+- **Speed:** 50 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Charge.** If the elk moves at least 10 feet straight toward a target and then hits it with a hooves attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Fastieth
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 12 (+1) | 15 (+2) | 10 (+0) | 04 (−3) | 11 (+0) | 04 (−3) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 13 (3d8).
+- **Speed:** 50 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Bonus Actions***
+
+- **Quick-Footed.** The fastieth can take the Disengage action as a bonus action.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Hadrosaurus
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 10 (+0) | 13 (+1) | 02 (−4) | 10 (+0) | 05 (−3) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 13 (2d10+2).
+- **Speed:** 40 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Tail.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) bludgeoning damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Ox
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 10 (+0) | 14 (+2) | 02 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 15 (2d10+4).
+- **Speed:** 30 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Beast of Burden.** The ox is considered to be a Huge animal for the purpose of determining its carrying capacity.
+
+***Actions***
+
+- **Gore.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Riding Horse
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 16 (+3) | 12 (+1) | 12 (+1) | 02 (−4) | 11 (+0) | 07 (−2) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 15 (2d10+4).
+- **Speed:** 60 ft.
+- **Skills:** Perception +2.
+- **Senses:** Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Rothé
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 10 (+0) | 14 (+2) | 02 (−4) | 10 (+0) | 04 (−3) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 15 (2d10+4).
+- **Speed:** 30 ft.
+- **Skills:** Perception +2.
+- **Senses:** Darkvision 30 ft., Passive Perception 12.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Gore.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Velociraptor
+
+***Tiny beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 06 (−2) | 14 (+2) | 11 (+0) | 04 (−3) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 10 (4d4).
+- **Speed:** 30 ft.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Pack Tactics.** The velociraptor has advantage on an attack roll against a creature if at least one of the velociraptor’s allies is within 5 feet of the creature and the ally isn’t incapacitated.
+
+***Actions***
+
+- **Multiattack.** The velociraptor makes two attacks: one with its bite and one with its claw.
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
+- **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) slashing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Wolf
+
+***Medium beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 12 (+1) | 15 (+2) | 12 (+1) | 03 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 11 (2d8+2).
+- **Speed:** 40 ft.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ¼ (50 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Hearing and Smell.** The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.
+- **Pack Tactics.** The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 feet of the creature and the ally isn't incapacitated.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Giant Goat
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 11 (+0) | 12 (+1) | 03 (−4) | 12 (+1) | 06 (−2) |
+
+- **Armor Class:** 10.
+- **Hit Points:** 19 (3d10+3).
+- **Speed:** 40 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Sure-Footed.** The giant goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.
+
+***Actions***
+
+- **Ram.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) bludgeoning damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
+
+[(Back to Land Beasts)](#land-beasts)
+
+### Warhorse
+
+***Large beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 12 (+1) | 13 (+1) | 02 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 11.
+- **Hit Points:** 32 (5d10+5).
+- **Speed:** 60 ft.
+- **Skills:** Perception +3.
+- **Senses:** Passive Perception 13.
+- **Challenge:** ½ (100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Charge.** If the warhorse moves at least 10 feet straight toward a target and then hits it with a hooves attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage.
+
+***Actions***
+
+- **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
+
+[(Back to Land Beasts)](#land-beasts)
 
 ### Clawfoot
 
@@ -2089,5 +2870,37 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Multiattack.** The tyrannosaurus rex makes two attacks: one with its tail and one with its bite. It can't make a tail attack against a target it's grappling in its bite.
 - **Tail.** Melee Weapon Attack: +10, reach 15 ft., one target. Hit: 17 (3d6+7) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 18 Strength saving throw or be knocked prone.
 - **Bite.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 23 (3d10+7) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
+
+[(Back to Land Beasts)](#land-beasts)
+
+## Climbing Beasts
+
+- [Giant Ape (CR 7)](#giant-ape)
+
+[(Back to Top)](#)
+
+### Giant Ape
+
+***Huge beast, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 24 (+7) | 20 (+5) | 19 (+4) | 07 (−2) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 15.
+- **Hit Points:** 136 (13d12+52).
+- **Speed:** 50 ft., climb 50 ft.
+- **Saving Throws:** STR +10, DEX +8.
+- **Skills:** Acrobatics +8, Athletics +10, Intimidation +1, Perception +4.
+- **Senses:** Passive Perception 14.
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Actions***
+
+- **Multiattack.** The giant ape makes three attacks: one with its bite and two with its fists.
+- **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage.
+- **Fist.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
+- **Rock.** Ranged Weapon Attack: +9, range 60/180 ft., one target. Hit: 25 (3d12+6) bludgeoning damage.
 
 [(Back to Land Beasts)](#land-beasts)

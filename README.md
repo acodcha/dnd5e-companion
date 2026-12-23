@@ -34,7 +34,7 @@
 
 - **[Monster Customization](docs/monster_customization):** [Challenge Rating Examples](docs/monster_customization#challenge-rating-examples), [Typical Monster Statistics](docs/monster_customization#typical-monster-statistics)
 
-- **[Rebalanced Monsters](docs/rebalanced_monsters):** [Generic Humanoids](docs/rebalanced_monsters#generic-humanoids), [Land Beasts](docs/rebalanced_monsters#land-beasts)
+- **[Rebalanced Monsters](docs/rebalanced_monsters):** [Generic Humanoids](docs/rebalanced_monsters#generic-humanoids), [Land Beasts](docs/rebalanced_monsters#land-beasts), [Climbing Beasts](docs/rebalanced_monsters#climbing-beasts)
 
 - **[New Monsters](docs/new_monsters):** [Generic Humanoids](docs/new_monsters#generic-humanoids), [Land Beasts](docs/new_monsters#land-beasts)
 
