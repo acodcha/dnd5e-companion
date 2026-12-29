@@ -2,17 +2,17 @@
 
 This page lists monsters from Dungeons and Dragons publications that have been reworked and rebalanced for their listed challenge ratings. Some monsters have also had their challenge ratings adjusted up or down.
 
-- [Generic Humanoids](#generic-humanoids)
-- [Land Beasts](#land-beasts)
-- [Climbing Beasts](#climbing-beasts)
-- [Burrowing Beasts](#burrowing-beasts)
-- [Flying Beasts](#flying-beasts)
-- [Coastal Beasts](#coastal-beasts)
-- [Sea Beasts](#sea-beasts)
+- [Humanoids (Non-Player Characters)](#humanoids-non-player-characters)
+- [Beasts (Land)](#beasts-land)
+- [Beasts (Climbing)](#beasts-climbing)
+- [Beasts (Burrowing)](#beasts-burrowing)
+- [Beasts (Flying)](#beasts-flying)
+- [Beasts (Coastal)](#beasts-coastal)
+- [Beasts (Sea)](#beasts-sea)
 
 [(Back to Main Page)](../../#)
 
-## Generic Humanoids
+## Humanoids (Non-Player Characters)
 
 - [Commoner (CR 0)](#commoner)
 - [Bandit (CR ⅛)](#bandit)
@@ -80,7 +80,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Improvised Weapon.** Melee Weapon Attack: +0, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.
 - **Unarmed Strike.** Melee Weapon Attack: +2, reach 5 ft, one target. Hit: 1 bludgeoning damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Bandit
 
@@ -105,7 +105,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +3, range 20/60 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Cultist
 
@@ -134,7 +134,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +3, range 20/60 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Tribal Warrior
 
@@ -160,7 +160,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Spear (Thrown).** Ranged Weapon Attack: +3, range 20/60 ft., one target. Hit: 4 (1d6+1) piercing damage.
 - **Club.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) bludgeoning damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Acolyte
 
@@ -190,7 +190,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +3, range 20/60 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Guard
 
@@ -215,7 +215,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Javelin (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 5 (1d6+2) piercing damage.
 - **Javelin (Thrown).** Ranged Weapon Attack: +4, range 30/120 ft., one target. Hit: 5 (1d6+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Noble
 
@@ -240,7 +240,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Scout
 
@@ -266,7 +266,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Thug
 
@@ -293,7 +293,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Handaxe (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 5 (1d6+2) slashing damage.
 - **Light Crossbow.** Ranged Weapon Attack: +3, range 80/320 ft., one target. Hit: 5 (1d8+1) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Spy
 
@@ -328,7 +328,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Apprentice Mage
 
@@ -360,7 +360,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +3, range 20/60 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Bard
 
@@ -392,7 +392,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Berserker
 
@@ -422,7 +422,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Handaxe (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 6 (1d6+3) slashing damage.
 - **Handaxe (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 6 (1d6+3) slashing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Cult Fanatic
 
@@ -455,7 +455,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Swashbuckler
 
@@ -491,7 +491,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Light Crossbow.** Ranged Weapon Attack: +5, range 80/320 ft., one target. Hit: 7 (1d8+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Archer
 
@@ -519,7 +519,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 6 (1d4+4) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Bandit Captain
 
@@ -559,7 +559,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Heavy Crossbow.** Ranged Weapon Attack: +5, range 100/400 ft., one target. Hit: 8 (1d10+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Druid
 
@@ -592,7 +592,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Martial Arts Adept
 
@@ -633,7 +633,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
   - The target must succeed on a DC 13 Strength saving throw or drop one item of the adept's choice that it is holding.
 - **Dart.** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Priest
 
@@ -666,7 +666,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +3, range 20/60 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Veteran
 
@@ -698,7 +698,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Handaxe (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 6 (1d6+3) slashing damage.
 - **Longbow.** Ranged Weapon Attack: +4, range 150/600 ft., one target. Hit: 6 (1d8+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Gladiator
 
@@ -734,7 +734,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Handaxe (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 7 (1d6+4) slashing damage.
 - **Shield Bash.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 6 (1d4+4) bludgeoning damage. If the target is a Medium or smaller creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Knight
 
@@ -772,7 +772,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Javelin (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 7 (1d6+4) piercing damage.
 - **Javelin (Thrown).** Ranged Weapon Attack: +6, range 30/120 ft., one target. Hit: 7 (1d6+4) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Kraken Priest
 
@@ -809,7 +809,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Thrown).** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Voice of the Kraken (Recharge 5–6).** A kraken speaks through the priest with a thunderous voice audible within 300 feet. Creatures of the priest's choice that can hear the kraken's words (which are spoken in Primordial) must succeed on a DC 14 Charisma saving throw or be frightened for 1 minute. A frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Bone Knight
 
@@ -854,7 +854,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Javelin (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 7 (1d6+4) piercing damage.
 - **Javelin (Thrown).** Ranged Weapon Attack: +7, range 30/120 ft., one target. Hit: 7 (1d6+4) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Mage
 
@@ -888,7 +888,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Master Thief
 
@@ -929,7 +929,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 6 (1d4+4) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Abjurer
 
@@ -966,7 +966,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Diviner
 
@@ -1002,7 +1002,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Assassin
 
@@ -1045,7 +1045,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 7 (1d4+5) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
 - **Dagger (Thrown).** Ranged Weapon Attack: +8, range 20/60 ft., one target. Hit: 7 (1d4+5) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Conjurer
 
@@ -1082,7 +1082,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Illusionist
 
@@ -1119,7 +1119,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Champion
 
@@ -1157,7 +1157,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Handaxe (Thrown).** Ranged Weapon Attack: +8, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage.
 - **Longbow.** Ranged Weapon Attack: +7, range 150/600 ft., one target. Hit: 8 (1d8+4) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Enchanter
 
@@ -1194,7 +1194,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Necromancer
 
@@ -1233,7 +1233,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Transmuter
 
@@ -1270,7 +1270,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Blackguard
 
@@ -1312,7 +1312,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Javelin (Melee).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 8 (1d6+5) piercing damage plus 6 (1d12) necrotic damage.
 - **Javelin (Thrown).** Ranged Weapon Attack: +9, range 30/120 ft., one target. Hit: 8 (1d6+5) piercing damage plus 6 (1d12) necrotic damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Evoker
 
@@ -1349,7 +1349,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 5 (1d4+3) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +7, range 20/60 ft., one target. Hit: 5 (1d4+3) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### War Priest
 
@@ -1390,7 +1390,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Light Hammer (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
 - **Turn Undead (1/Day).** Each undead that can see or hear the war priest within 30 feet of it must make a DC 18 Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from the war priest as it can, and it can't willingly move to a space within 30 feet of the war priest. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Warlord
 
@@ -1433,7 +1433,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Handaxe (Thrown).** Ranged Weapon Attack: +10, range 30/120 ft., one target. Hit: 9 (1d6+6) piercing damage.
 - **Longbow.** Ranged Weapon Attack: +9, range 150/600 ft., one target. Hit: 9 (1d8+5) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Archdruid
 
@@ -1478,7 +1478,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
   - While in its new form, the archdruid's ability to speak or take any action that requires hands is limited to the capabilities of its new form.
   - While in its new form, the archdruid retains the benefit of any features from its class, race, or other source and can use them if its new form is physically capable of doing so. However, it can't use any of its special senses, such as darkvision, unless its new form also has that sense.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
 ### Archmage
 
@@ -1518,9 +1518,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Dagger (Melee).** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +9, range 20/60 ft., one target. Hit: 6 (1d4+4) piercing damage.
 
-[(Back to Generic Humanoids)](#generic-humanoids)
+[(Back to Humanoids (Non-Player Characters))](#humanoids-non-player-characters)
 
-## Land Beasts
+## Beasts (Land)
 
 - [Cranium Rat (CR 0)](#cranium-rat)
 - [Deer (CR 0)](#deer)
@@ -1604,7 +1604,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Deer
 
@@ -1626,7 +1626,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Fire Beetle
 
@@ -1652,7 +1652,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Goat
 
@@ -1678,7 +1678,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Ram.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 4 (1d8) bludgeoning damage, and if the target is a Small or smaller creature, it must succeed on a DC 10 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Jackal
 
@@ -1704,7 +1704,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Rat
 
@@ -1730,7 +1730,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Scorpion
 
@@ -1752,7 +1752,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Tail Stinger.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage, and if the target is a creature, it must make a DC 9 Constitution saving throw, taking 2 (1d4) poison damage on a failed save, or half as much damage on a successful one.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Weasel
 
@@ -1778,7 +1778,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Camel
 
@@ -1800,7 +1800,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 7 (2d4+2) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Rat
 
@@ -1827,7 +1827,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 4 (1d6+1) piercing damage, and if the target is a creature, it must succeed on a DC 10 Constitution saving throw or contract a disease. Until the disease is cured, the target can’t regain hit points except by magical means, and the target’s hit point maximum decreases by 3 (1d6), every 24 hours. If the target’s hit point maximum drops to 0 as a result of this disease, the target dies.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Weasel
 
@@ -1853,7 +1853,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 6 (1d10+1) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Hyena
 
@@ -1879,7 +1879,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 6 (1d10+1) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Mastiff
 
@@ -1905,7 +1905,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 6 (1d10+1) piercing damage, and if the target is a Small or smaller creature, it must succeed on a DC 11 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Mule
 
@@ -1932,7 +1932,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Pony
 
@@ -1954,7 +1954,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Axe Beak
 
@@ -1976,7 +1976,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Boar
 
@@ -2002,7 +2002,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Tusks.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) piercing damage, and if the target is a Small or smaller creature, it must succeed on a DC 12 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Cow
 
@@ -2024,7 +2024,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Gore.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Deep Rothé
 
@@ -2050,7 +2050,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Gore.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) piercing damage, and if the target is a Small or smaller creature, it must succeed on a DC 12 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Draft Horse
 
@@ -2072,7 +2072,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Elk
 
@@ -2098,7 +2098,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Fastieth
 
@@ -2124,7 +2124,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Hadrosaurus
 
@@ -2146,7 +2146,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Tail.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) bludgeoning damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Ox
 
@@ -2172,7 +2172,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Gore.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Riding Horse
 
@@ -2194,7 +2194,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Rothé
 
@@ -2216,7 +2216,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Gore.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Velociraptor
 
@@ -2244,7 +2244,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Wolf
 
@@ -2271,7 +2271,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Goat
 
@@ -2297,7 +2297,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Ram.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) bludgeoning damage, and if the target is a Medium or smaller creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Warhorse
 
@@ -2323,7 +2323,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Clawfoot
 
@@ -2353,7 +2353,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 - **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Deinonychus
 
@@ -2382,7 +2382,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 - **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Dire Wolf
 
@@ -2410,7 +2410,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Hyena
 
@@ -2438,7 +2438,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Lion
 
@@ -2468,7 +2468,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 - **Claw.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Tiger
 
@@ -2497,7 +2497,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 - **Claw.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Allosaurus
 
@@ -2526,7 +2526,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
 - **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) piercing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Aurochs
 
@@ -2553,7 +2553,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Gore.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Boar
 
@@ -2580,7 +2580,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Tusks.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) piercing damage, and if the target is a Medium or smaller creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Elk
 
@@ -2607,7 +2607,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Hooves.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 12 (3d4+5) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Rhinoceros
 
@@ -2634,7 +2634,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Gore.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) bludgeoning damage, and if the target is a Medium or smaller creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Saber-Toothed Tiger
 
@@ -2663,7 +2663,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
 - **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Ankylosaurus
 
@@ -2688,7 +2688,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Tail.** Melee Weapon Attack: +7, reach 15 ft., one target. Hit: 24 (3d12+5) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +7, reach 5 ft., one target. Hit: 12 (3d4+5) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Giant Scorpion
 
@@ -2713,7 +2713,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Tail Stinger.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 17 (2d12+4) piercing damage, and the target must make a DC 13 Constitution saving throw, taking 13 (2d12) poison damage on a failed save, or half as much damage on a successful one.
 - **Pincer.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 13 (2d8+4) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 14) and the giant scorpion can pull the target up to 5 feet. The giant scorpion has two pincers, each of which can grapple only one target.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Elephant
 
@@ -2742,7 +2742,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage, and if the target is a Large or smaller creature, it must succeed on a DC 16 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Stegosaurus
 
@@ -2767,7 +2767,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Spiked Tail.** Melee Weapon Attack: +8, reach 15 ft., one target. Hit: 25 (3d12+6) piercing damage, and if the target is a Large or smaller creature, it must succeed on a DC 16 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Brontosaurus
 
@@ -2792,7 +2792,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Tail.** Melee Weapon Attack: +10, reach 20 ft., one target. Hit: 21 (4d6+7) bludgeoning damage, and if the target is a Huge or smaller creature, it must succeed on a DC 18 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 17 (4d4+7) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Triceratops
 
@@ -2821,7 +2821,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage, and if the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Mammoth
 
@@ -2850,7 +2850,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Gore.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 19 (3d8+6) piercing damage, and if the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.
 - **Stomp.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 13 (3d4+6) bludgeoning damage.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
 ### Tyrannosaurus Rex
 
@@ -2875,9 +2875,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Tail.** Melee Weapon Attack: +10, reach 15 ft., one target. Hit: 17 (3d6+7) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 18 Strength saving throw or be knocked prone.
 - **Bite.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 23 (3d10+7) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 18). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
 
-[(Back to Land Beasts)](#land-beasts)
+[(Back to Beasts (Land))](#beasts-land)
 
-## Climbing Beasts
+## Beasts (Climbing)
 
 - [Cat (CR 0)](#cat)
 - [Lizard (CR 0)](#lizard)
@@ -2918,7 +2918,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Claws.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 slashing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Lizard
 
@@ -2940,7 +2940,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Spider
 
@@ -2968,7 +2968,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage, and if the target is a creature, it must make a DC 9 Constitution saving throw, taking 1 poison damage on a failed save.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Baboon
 
@@ -2994,7 +2994,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Giant Centipede
 
@@ -3016,7 +3016,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 5 (1d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Giant Lizard
 
@@ -3043,7 +3043,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Giant Wolf Spider
 
@@ -3071,7 +3071,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 5 (1d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Panther
 
@@ -3099,7 +3099,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 - **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Ape
 
@@ -3123,7 +3123,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Fist.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
 - **Rock.** Ranged Weapon Attack: +4, range 20/60 ft., one target. Hit: 4 (1d4+2) bludgeoning damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Black Bear
 
@@ -3151,7 +3151,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 - **Claw.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 6 (1d8+2) slashing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Brown Bear
 
@@ -3180,7 +3180,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 - **Claw.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 12 (2d8+3) slashing damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Giant Spider
 
@@ -3210,7 +3210,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 13 (2d10+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 11 (2d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
 - **Web (Recharge 5–6).** The giant spider spews sticky webbing at a creature within 30 feet of it. The creature must succeed on a DC 12 Dexterity saving throw or be restrained by the webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed. It has AC 10, 5 hit points, vulnerability to fire damage, and immunity to bludgeoning, poison, and psychic damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
 ### Giant Ape
 
@@ -3236,9 +3236,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Fist.** Melee Weapon Attack: +10, reach 10 ft., one target. Hit: 14 (3d4+7) bludgeoning damage.
 - **Rock.** Ranged Weapon Attack: +10, range 60/180 ft., one target. Hit: 26 (3d12+7) bludgeoning damage.
 
-[(Back to Climbing Beasts)](#climbing-beasts)
+[(Back to Beasts (Climbing))](#beasts-climbing)
 
-## Burrowing Beasts
+## Beasts (Burrowing)
 
 - [Badger (CR 0)](#badger)
 - [Giant Badger (CR ¼)](#giant-badger)
@@ -3269,7 +3269,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Burrowing Beasts)](#burrowing-beasts)
+[(Back to Beasts (Burrowing))](#beasts-burrowing)
 
 ### Giant Badger
 
@@ -3295,9 +3295,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 
-[(Back to Burrowing Beasts)](#burrowing-beasts)
+[(Back to Beasts (Burrowing))](#beasts-burrowing)
 
-## Flying Beasts
+## Beasts (Flying)
 
 - [Bat (CR 0)](#bat)
 - [Hawk (CR 0)](#hawk)
@@ -3343,7 +3343,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Hawk
 
@@ -3369,7 +3369,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Talons.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 slashing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Owl
 
@@ -3396,7 +3396,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Talons.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 slashing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Raven
 
@@ -3422,7 +3422,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Blood Hawk
 
@@ -3449,7 +3449,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Eagle
 
@@ -3475,7 +3475,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Talons.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 5 (1d8+1) slashing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Flying Snake
 
@@ -3501,7 +3501,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage, and if the target is a creature, it must make a DC 10 Constitution saving throw, taking 2 (1d4) poison damage on a failed save, or half as much damage on a successful one.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Stirge
 
@@ -3523,7 +3523,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Proboscis.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 5 (1d8+1) piercing damage, and if the target is a creature, the stirge attaches itself to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d8+1) hit points due to blood loss. The stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Vulture
 
@@ -3549,7 +3549,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Pteranodon
 
@@ -3575,7 +3575,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 5 (1d6+2) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Giant Bat
 
@@ -3602,7 +3602,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Giant Wasp
 
@@ -3624,7 +3624,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Stinger.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 8 (1d12+2) piercing damage, and if the target is a creature, it must make a DC 12 Constitution saving throw, taking 6 (1d12) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Giant Eagle
 
@@ -3653,7 +3653,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Talons.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 16 (2d12+3) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant eagle can't use its talons on another target. The giant eagle can only attack with its talons while flying.
 - **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Giant Owl
 
@@ -3683,7 +3683,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Talons.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 16 (2d12+3) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant owl can't use its talons on another target. The giant owl can only attack with its talons while flying.
 - **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Giant Vulture
 
@@ -3712,7 +3712,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
 ### Quetzalcoatlus
 
@@ -3740,9 +3740,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Beak.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 15 (3d6+5) piercing damage.
 
-[(Back to Flying Beasts)](#flying-beasts)
+[(Back to Beasts (Flying))](#beasts-flying)
 
-## Coastal Beasts
+## Beasts (Coastal)
 
 - [Crab (CR 0)](#crab)
 - [Frog (CR 0)](#frog)
@@ -3785,7 +3785,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Pincer.** Melee Weapon Attack: +2, reach 5 ft., one target. Hit: 1 slashing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Frog
 
@@ -3812,7 +3812,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Giant Crab
 
@@ -3838,7 +3838,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Pincer.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 5 (1d8+1) slashing damage, and if the target is a Small or smaller creature, the target is grappled (escape DC 11). The giant crab has two pincers, each of which can grapple only one target.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Venomous Snake
 
@@ -3860,7 +3860,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 3 (1d4+1) piercing damage, and if the target is a creature, it must make a DC 10 Constitution saving throw, taking 2 (1d4) poison damage on a failed save, or half as much damage on a successful one.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Constrictor Snake
 
@@ -3883,7 +3883,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Constrict.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) bludgeoning damage, and if the target is a Large or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant constrictor snake can't constrict another target.
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Dimetrodon
 
@@ -3905,7 +3905,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Giant Frog
 
@@ -3933,7 +3933,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a Small or smaller creature, it is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the giant frog can't bite another target.
 - **Swallow.** The giant frog makes one bite attack against a Small or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the giant frog, and it takes 6 (1d12) acid damage at the start of each of the giant frog's turns. The giant frog can have only one target swallowed at a time. If the giant frog dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Giant Venomous Snake
 
@@ -3955,7 +3955,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage, and if the target is a creature, it must make a DC 11 Constitution saving throw, taking 5 (1d10) poison damage on a failed save, or half as much damage on a successful one.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Crocodile
 
@@ -3981,7 +3981,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the crocodile can't bite another target.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Giant Toad
 
@@ -4010,7 +4010,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 14 (2d10+3) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant toad can't bite another target.
 - **Swallow.** The giant toad makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the giant toad, and it takes 13 (2d12) acid damage at the start of each of the giant toad's turns. The giant toad can have only one target swallowed at a time. If the giant toad dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Cave Bear
 
@@ -4039,7 +4039,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
 - **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Giant Constrictor Snake
 
@@ -4063,7 +4063,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Constrict.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 15 (3d6+5) bludgeoning damage, and if the target is a Huge or smaller creature, it is grappled (escape DC 15) and pulled up to 5 feet toward the giant constrictor snake. Until this grapple ends, the target is restrained, and the giant constrictor snake can't constrict another target.
 - **Bite.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 21 (3d10+5) piercing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Polar Bear
 
@@ -4092,7 +4092,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
 - **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
 ### Giant Crocodile
 
@@ -4121,9 +4121,9 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Tail.** Melee Weapon Attack: +9, reach 15 ft., one target. Hit: 16 (3d6+6) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.
 - **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the giant crocodile can't bite another target.
 
-[(Back to Coastal Beasts)](#coastal-beasts)
+[(Back to Beasts (Coastal))](#beasts-coastal)
 
-## Sea Beasts
+## Beasts (Sea)
 
 - [Octopus (CR 0)](#octopus)
 - [Quipper (CR 0)](#quipper)
@@ -4169,7 +4169,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Tentacles.** Melee Weapon Attack: +2, reach 15 ft., one target. Hit: 1 bludgeoning damage, and if the target is a Small or smaller creature, it is grappled (escape DC 10). Until this grapple ends, the target is restrained, and the octopus can't use its tentacles on another target.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Quipper
 
@@ -4196,7 +4196,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 piercing damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Sea Horse
 
@@ -4222,7 +4222,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Ram.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 1 bludgeoning damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Dolphin
 
@@ -4250,7 +4250,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +3, reach 5 ft., one target. Hit: 4 (1d6+1) piercing damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Giant Sea Horse
 
@@ -4276,7 +4276,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Ram.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 8 (2d4+3) bludgeoning damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Reef Shark
 
@@ -4303,7 +4303,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +4, reach 5 ft., one target. Hit: 7 (1d10+2) piercing damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Giant Octopus
 
@@ -4336,7 +4336,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Tentacles.** Melee Weapon Attack: +5, reach 15 ft., one target. Hit: 10 (2d6+3) bludgeoning damage, and if the target is a Large or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the giant octopus can't use its tentacles on another target.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Hunter Shark
 
@@ -4364,7 +4364,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the hunter shark can't bite another target.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Plesiosaurus
 
@@ -4391,7 +4391,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 15 (2d10+4) piercing damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Killer Whale
 
@@ -4422,7 +4422,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Tail.** Melee Weapon Attack: +7, reach 15 ft., one target. Hit: 15 (3d6+5) bludgeoning damage, and if the target is a Large or smaller creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.
 - **Bite.** Melee Weapon Attack: +7, reach 10 ft., one target. Hit: 21 (3d10+5) piercing damage.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
 
 ### Giant Shark
 
@@ -4450,4 +4450,4 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 - **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 17) and pulled up to 5 feet toward the giant shark. Until this grapple ends, the target is restrained, and the giant shark can't bite another target.
 
-[(Back to Sea Beasts)](#sea-beasts)
+[(Back to Beasts (Sea))](#beasts-sea)
