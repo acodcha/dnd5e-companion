@@ -9,6 +9,8 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - [Beasts (Flying)](#beasts-flying)
 - [Beasts (Coastal)](#beasts-coastal)
 - [Beasts (Sea)](#beasts-sea)
+- [Monstrosities](#monstrosities)
+- [Giants](#giants)
 
 [(Back to Main Page)](../../#)
 
@@ -4151,7 +4153,7 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Hit Points:** 3 (1d6).
 - **Speed:** 5 ft., swim 30 ft.
 - **Skills:** Stealth +2.
-- **Senses:** Darkviison 30 ft., Passive Perception 10.
+- **Senses:** Darkvision 30 ft., Passive Perception 10.
 - **Challenge:** 0 (10 XP).
 - **Proficiency Bonus:** +2.
 
@@ -4451,3 +4453,551 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 - **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage, and if the target is a Large or smaller creature, it is grappled (escape DC 17) and pulled up to 5 feet toward the giant shark. Until this grapple ends, the target is restrained, and the giant shark can't bite another target.
 
 [(Back to Beasts (Sea))](#beasts-sea)
+
+## Monstrosities
+
+- [Hippogriff (CR 1)](#hippogriff)
+- [Ankheg (CR 2)](#ankheg)
+- [Griffon (CR 2)](#griffon)
+- [Mimic (CR 2)](#mimic)
+- [Displacer Beast (CR 3)](#displacer-beast)
+- [Owlbear (CR 3)](#owlbear)
+- [Phase Spider (CR 3)](#phase-spider)
+- [Guardian Naga (CR 10)](#guardian-naga)
+- [Roc (CR 11)](#roc)
+- [Purple Worm (CR 15)](#purple-worm)
+
+[(Back to Top)](#)
+
+### Hippogriff
+
+***Large monstrosity, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 14 (+2) | 15 (+2) | 02 (−4) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 30 (4d10+8).
+- **Speed:** 40 ft., fly 60 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 1 (200 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight.** The hippogriff has advantage on Wisdom (Perception) checks that rely on sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 16 (2d12+3) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the hippogriff can't use its talons on another target. The hippogriff can only attack with its talons while flying.
+- **Beak.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 10 (2d6+3) piercing damage.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Ankheg
+
+***Large monstrosity, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 11 (+0) | 17 (+3) | 01 (−5) | 13 (+1) | 06 (−2) |
+
+- **Armor Class:** 14 (natural armor; 12 while prone).
+- **Hit Points:** 68 (8d10+24).
+- **Speed:** 40 ft., burrow 10 ft.
+- **Saving Throws:** CON +5.
+- **Skills:** Perception +3, Stealth +2.
+- **Senses:** Darkvision 60 ft., Tremorsense 60 ft., Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Mandibles.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage plus 9 (2d8) acid damage, and if the target is a Large or smaller creature, it is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the ankheg can't use its mandibles on another target.
+- **Acid Spray (Recharge 5–6).** The ankheg spits acid in a line that is 30 feet long and 5 feet wide, provided that it has no creature grappled. Each creature in that line must make a DC 13 Dexterity saving throw, taking 19 (3d12) acid damage on a failed save, or half as much damage on a successful one. Non-magical objects that aren't being word or carried also take the damage if they are in the line.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Griffon
+
+***Large monstrosity, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 18 (+4) | 15 (+2) | 16 (+3) | 02 (−4) | 13 (+1) | 08 (−1) |
+
+- **Armor Class:** 12.
+- **Hit Points:** 59 (7d10+21).
+- **Speed:** 40 ft., fly 80 ft.
+- **Saving Throws:** DEX +4.
+- **Skills:** Perception +3, Stealth +4.
+- **Senses:** Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight.** The griffon has advantage on Wisdom (Perception) checks that rely on sight.
+
+***Actions***
+
+- **Talons.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 17 (2d12+4) slashing damage, and if the target is a Medium or smaller creature, it is grappled (escape DC 14). Until this grapple ends, the target is restrained, and the griffon can't use its talons on another target. The griffon can only attack with its talons while flying.
+- **Beak.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Mimic
+
+***Medium monstrosity (shapechanger), neutral***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 12 (+1) | 15 (+2) | 05 (−3) | 13 (+1) | 08 (−1) |
+
+- **Armor Class:** 12 (natural armor).
+- **Hit Points:** 58 (9d8+18).
+- **Speed:** 15 ft.
+- **Saving Throws:** CON +4.
+- **Skills:** Perception +3, Stealth +5.
+- **Damage Immunities:** Acid.
+- **Condition Immunities:** Prone.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Shapechanger.** The mimic can use its action to polymorph into an object or back into its true, amorphous form. Its statistics are the same in each form. Any equipment it is wearing or carrying isn 't transformed. It reverts to its true form if it dies.
+- **Adhesive.** The mimic adheres to anything that touches it. A Huge or smaller creature adhered to the mimic is also grappled by it (escape DC 13). Ability checks made to escape this grapple have disadvantage.
+- **False Appearance (Object Form Only).** While the mimic remains motionless, it is indistinguishable from an ordinary object.
+- **Grappler.** The mimic has advantage on attack rolls against any creature grappled by it.
+
+***Actions***
+
+- **Multiattack.** The mimic makes two attacks: one with its pseudopod and one with its bite.
+- **Pseudopod.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 7 (1d8+3) bludgeoning damage, and the target is subjected to the mimic's Adhesive trait.
+- **Bite.** Melee Weapon Attack: +5, reach 5 ft., one target. Hit: 7 (1d8+3) piercing damage plus 4 (1d8) acid damage.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Displacer Beast
+
+***Large monstrosity, lawful evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 18 (+4) | 19 (+4) | 16 (+3) | 06 (−2) | 12 (+1) | 08 (−1) |
+
+- **Armor Class:** 14.
+- **Hit Points:** 42 (5d10+15).
+- **Speed:** 40 ft.
+- **Saving Throws:** DEX +6.
+- **Skills:** Perception +3, Stealth +6.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Avoidance.** If the displacer beast is subjected to an effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.
+- **Displacement.** The displacer beast projects a magical illusion that makes it appear to be standing near its actual location, causing attack rolls against it to have disadvantage. If it is hit by an attack, this trait is disrupted until the end of its next turn. This trait is also disrupted while the displacer beast is incapacitated or has a speed of 0.
+
+***Actions***
+
+- **Multiattack.** The displacer beast makes three attacks: one with its bite and two with its tentacles.
+- **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage.
+- **Tentacle.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Owlbear
+
+***Large monstrosity, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 12 (+1) | 17 (+3) | 03 (−4) | 12 (+1) | 07 (−2) |
+
+- **Armor Class:** 13 (natural armor).
+- **Hit Points:** 76 (9d10+27).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Perception +3, Stealth +3.
+- **Senses:** Darkvision 60 ft., Passive Perception 13.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Keen Sight and Smell.** The owlbear has advantage on Wisdom (Perception) checks that rely on sight or smell.
+
+***Actions***
+
+- **Multiattack.** The owlbear makes three attacks: one with its beak and two with its claws.
+- **Beak.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+- **Claw.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 13 (2d8+4) slashing damage.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Phase Spider
+
+***Large monstrosity, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 17 (+3) | 18 (+4) | 19 (+4) | 06 (−2) | 10 (+0) | 06 (−2) |
+
+- **Armor Class:** 16 (natural armor).
+- **Hit Points:** 47 (5d10+20).
+- **Speed:** 40 ft., climb 40 ft.
+- **Saving Throws:** CON +6.
+- **Skills:** Perception +2, Stealth +8.
+- **Senses:** Darkvision 60 ft., Passive Perception 12.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Spider Climb.** The phase spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.
+- **Web Walker.** The phase spider ignores movement restrictions caused by webbing.
+
+***Bonus Actions***
+
+- **Ethereal Jaunt.** As a bonus action, the phase spider can magically shift from the Material Plane to the Ethereal Plane, or vice versa.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 15 (2d10+4) piercing damage, and if the target is a creature, it must make a DC 14 Constitution saving throw, taking 11 (2d10) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Guardian Naga
+
+***Large monstrosity, lawful good***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 22 (+6) | 18 (+4) | 21 (+5) | 17 (+3) | 20 (+5) | 17 (+3) |
+
+- **Armor Class:** 18 (natural armor).
+- **Hit Points:** 157 (15d10+75).
+- **Speed:** 40 ft.
+- **Saving Throws:** CON +9, INT +7, WIS +9, CHA +7.
+- **Skills:** Arcana +7, History +7, Insight +9, Perception +9, Persuasion +7.
+- **Damage Immunities:** Poison.
+- **Condition Immunities:** Charmed, Poisoned.
+- **Senses:** Darkvision 60 ft., Passive Perception 19.
+- **Challenge:** 10 (5900 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Immortal Nature.** The guardian naga doesn’t require air, food, drink, or sleep.
+- **Rejuvenation.** If it dies, the guardian naga returns to life in 3 (1d6) days and regains all its hit points. Only a Wish spell can prevent this trait from functioning.
+- **Spellcasting.** The guardian naga is a 12th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 17, +9 to hit with spell attacks). It regains all expended spell slots when it finishes a long rest. It needs only verbal components to cast its spells. It can cast a known spell as a ritual if that spell has the ritual tag. It knows the following spells:
+  - Cantrips (at-will): Light, Mending, Sacred Flame, Thaumaturgy.
+  - 1st level (4 slots): Command, Cure Wounds, Shield of Faith.
+  - 2nd level (3 slots): Calm Emotions, Hold Person, Lesser Restoration, Misty Step.
+  - 3rd level (3 slots): Bestow Curse, Clairvoyance, Dispel Magic, Remove Curse.
+  - 4th level (3 slots): Banishment, Freedom of Movement.
+  - 5th level (2 slots): Dawn, Flame Strike, Geas.
+  - 6th level (1 slot): True Seeing.
+
+***Actions***
+
+- **Bite.** Melee Weapon Attack: +10, reach 5 ft., one target. Hit: 17 (2d10+6) piercing damage, and if the target is a creature, it must make a DC 17 Constitution saving throw, taking 44 (8d10) poison damage on a failed save, or half as much damage on a successful one.
+- **Spit.** Ranged Weapon Attack: +10, range 60/120 ft., one target. Hit: If the target is a creature, it must make a DC 17 Constitution saving throw, taking 44 (8d10) poison damage on a failed save, or half as much damage on a successful one.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Roc
+
+***Gargantuan monstrosity, unaligned***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 28 (+9) | 20 (+5) | 21 (+5) | 03 (−4) | 12 (+1) | 10 (+0) |
+
+- **Armor Class:** 15.
+- **Hit Points:** 124 (8d20+40).
+- **Speed:** 50 ft., fly 120 ft.
+- **Saving Throws:** DEX +9, CON +9, WIS +5, CHA +4.
+- **Skills:** Perception +9, Stealth +9.
+- **Senses:** Passive Perception 19.
+- **Challenge:** 11 (7200 XP).
+- **Proficiency Bonus:** +4.
+
+***Traits***
+
+- **Keen Sight.** The roc has advantage on Wisdom (Perception) checks that rely on sight.
+
+***Bonus Actions***
+
+- **Wings.** The roc beats its wings. Each creature within 15 feet of the roc must succeed on a DC 21 Strength saving throw or be pushed 15 feet.
+
+***Actions***
+
+- **Multiattack.** The roc makes two attacks: one with its talons and one with its beak.
+- **Talons.** Melee Weapon Attack: +13, reach 15 ft., one target. Hit: 35 (4d12+9) slashing damage, and if the target is a Huge or smaller creature, it is grappled (escape DC 21) and pulled up to 10 feet toward the roc. Until this grapple ends, the target is restrained, and the roc can't use its talons on another target. The roc can only attack with its talons while flying.
+- **Beak.** Melee Weapon Attack: +13, reach 15 ft., one target. Hit: 23 (4d6+9) piercing damage plus 14 (4d6) acid damage.
+
+[(Back to Monstrosities)](#monstrosities)
+
+### Purple Worm
+
+***Gargantuan monstrosity, unaligned***
+
+|   STR    |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :------: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 30 (+10) | 07 (−2) | 24 (+7) | 01 (−5) | 08 (−1) | 04 (−3) |
+
+- **Armor Class:** 18 (natural armor).
+- **Hit Points:** 175 (10d20+70).
+- **Speed:** 60 ft., burrow 30 ft.
+- **Saving Throws:** STR +15, CON +12, WIS +4, CHA +2.
+- **Skills:** Perception +9.
+- **Damage Resistances:** Poison.
+- **Condition Immunities:** Prone.
+- **Senses:** Blindsight 30 ft., Tremorsense 60 ft., Passive Perception 19.
+- **Challenge:** 15 (13000 XP).
+- **Proficiency Bonus:** +5.
+
+***Traits***
+
+- **Tunneler.** The purple worm can burrow through solid rock at half its burrow speed and leaves a 10-foot-diameter tunnel in its wake.
+
+***Bonus Actions***
+
+- **Tremors.** As a bonus action, if the purple worm is in contact with the ground, it generates violent tremors. Creatures within 40 feet of the purple worm that are also in contact with the ground must succeed on a DC 23 Strength saving throw or be knocked prone.
+
+***Actions***
+
+- **Multiattack.** The purple worm makes two attacks: one with its tail stinger and one with its bite.
+- **Tail Stinger.** Melee Weapon Attack: +15, reach 15 ft., one target. Hit: 36 (4d12+10) piercing damage, and if the target is a creature, it must make a DC 20 Constitution saving throw, taking 26 (4d12) poison damage on a failed save, or half as much damage on a successful one.
+- **Bite.** Melee Weapon Attack: +15, reach 15 ft., one target. Hit: 32 (4d10+10) piercing damage, and if the target is a Large or smaller creature, it must succeed on a DC 23 Dexterity saving throw or be swallowed by the purple worm. A swallowed creature is blinded and restrained, has total cover against attacks and other effects outside the purple worm, and takes 22 (4d10) acid damage at the start of each of the purple worm's turns. If the purple worm takes damage from a creature inside it, the purple worm must succeed on a Constitution saving throw with a DC of 10 or half the damage taken, whichever is higher, or regurgitate the swallowed creature, which falls prone in an unoccupied space within 5 feet of the purple worm. If the purple worm dies, a swallowed creature is no longer restrained by it and can escape from the corpse by using 20 feet of movement, exiting prone in an unoccupied space within 5 feet of the purple worm.
+
+[(Back to Monstrosities)](#monstrosities)
+
+## Giants
+
+- [Ogre (CR 2)](#ogre)
+- [Ogre Bolt Launcher (CR 2)](#ogre-bolt-launcher)
+- [Ogre Howdah (CR 2)](#ogre-howdah)
+- [Ogre Chain Brute (CR 3)](#ogre-chain-brute)
+- [Ogre Battering Ram (CR 4)](#ogre-battering-ram)
+- [Troll (CR 5)](#troll)
+- [Venom Troll (CR 7)](#venom-troll)
+
+[(Back to Top)](#)
+
+### Ogre
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 08 (−1) | 16 (+3) | 05 (−3) | 07 (−2) | 07 (−2) |
+
+- **Armor Class:** 11 (hide armor).
+- **Hit Points:** 93 (11d10+33).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +2, Survival +0.
+- **Senses:** Darkvision 60 ft., Passive Perception 8.
+- **Languages:** Common, Giant.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Greatclub.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 13 (2d8+4) bludgeoning damage.
+- **Javelin (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +6, range 60/240 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Giants)](#giants)
+
+### Ogre Bolt Launcher
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 08 (−1) | 16 (+3) | 05 (−3) | 07 (−2) | 07 (−2) |
+
+- **Armor Class:** 11 (hide armor).
+- **Hit Points:** 93 (11d10+33).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +2, Survival +0.
+- **Senses:** Darkvision 60 ft., Passive Perception 8.
+- **Languages:** Common, Giant.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Bolt Launcher.** The ogre fires a bolt from its bolt launcher. The bolt flies in a straight line up to 300 feet in a direction of the ogre's choice before falling to the ground, stopping early if it impacts against a solid surface. If the bolt would strike a creature, that creature must make a DC 9 Dexterity saving throw. On a failed save, the bolt strikes the creature and stops moving. A target struck by the bolt takes 16 (3d10) piercing damage.
+- **Javelin (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +6, range 60/240 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Giants)](#giants)
+
+### Ogre Howdah
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 08 (−1) | 16 (+3) | 05 (−3) | 07 (−2) | 07 (−2) |
+
+- **Armor Class:** 13 (breastplate armor).
+- **Hit Points:** 93 (11d10+33).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +2, Survival +0.
+- **Senses:** Darkvision 60 ft., Passive Perception 8.
+- **Languages:** Common, Giant.
+- **Challenge:** 2 (450 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Howdah.** The ogre carries a compact fort on its back. Up to four Small creatures can ride in the fort without squeezing. To make a melee attack against a target within 5 feet of the ogre, they must use spears or weapons with reach. Creatures in the fort have three-quarters cover against attacks and effects from outside it. If the ogre dies, creatures in the fort are placed in unoccupied spaces within 5 feet of the ogre.
+
+***Actions***
+
+- **Javelin (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +6, range 60/240 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Giants)](#giants)
+
+### Ogre Chain Brute
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 08 (−1) | 16 (+3) | 05 (−3) | 07 (−2) | 07 (−2) |
+
+- **Armor Class:** 11 (hide armor).
+- **Hit Points:** 93 (11d10+33).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +2, Survival +0.
+- **Senses:** Darkvision 60 ft., Passive Perception 8.
+- **Languages:** Common, Giant.
+- **Challenge:** 3 (700 XP).
+- **Proficiency Bonus:** +2.
+
+***Actions***
+
+- **Chain Smash.** The ogre swings its spiked chain in a crushing overhead smash at a creature within 15 feet of it. The creature must succeed on a DC 14 Dexterity saving throw or take 13 (2d12) piercing damage and be knocked unconscious for 1 minute. The unconscious⁠ creature repeats the saving throw if it takes damage and at the end of each of its turns, ending the effect on itself on a success.
+- **Chain Sweep.** The ogre swings its spiked chain in a wide circle around itself. Every creature within 10 feet of it must make a DC 14 Dexterity saving throw. On a failed save, a creature takes 13 (2d12) piercing damage and is knocked prone. On a successful save, the creature takes half as much damage and isn't knocked prone.
+- **Javelin (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +6, range 60/240 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Giants)](#giants)
+
+### Ogre Battering Ram
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 19 (+4) | 08 (−1) | 16 (+3) | 05 (−3) | 07 (−2) | 07 (−2) |
+
+- **Armor Class:** 11 (hide armor).
+- **Hit Points:** 93 (11d10+33).
+- **Speed:** 40 ft.
+- **Saving Throws:** STR +6.
+- **Skills:** Intimidation +2, Survival +0.
+- **Senses:** Darkvision 60 ft., Passive Perception 8.
+- **Languages:** Common, Giant.
+- **Challenge:** 4 (1100 XP).
+- **Proficiency Bonus:** +2.
+
+***Traits***
+
+- **Siege Monster.** The ogre's battering ram deals double damage to objects and structures.
+
+***Reactions***
+
+- **Block.** When a creature the ogre can see enters the ogre's reach without teleporting, the ogre can use its reaction to make an attack against it with its battering ram.
+
+***Actions***
+
+- **Multiattack.** The ogre makes two melee attacks.
+- **Battering Ram.** Melee Weapon Attack: +6, reach 10 ft., one target. Hit: 15 (2d12+4) bludgeoning damage, and if the target is Large or smaller, it must succeed on a DC 14 Strength saving throw or be pushed 10 feet away and knocked prone.
+- **Javelin (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 11 (2d6+4) piercing damage.
+- **Javelin (Thrown).** Ranged Weapon Attack: +6, range 60/240 ft., one target. Hit: 11 (2d6+4) piercing damage.
+
+[(Back to Giants)](#giants)
+
+### Troll
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 20 (+5) | 14 (+2) | 18 (+4) | 07 (−2) | 09 (−1) | 07 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 76 (8d10+32).
+- **Speed:** 40 ft., climb 20 ft.
+- **Saving Throws:** DEX +5, CON +7.
+- **Skills:** Athletics +8, Intimidation +1, Perception +2, Survival +2.
+- **Senses:** Darkvision 60 ft., Passive Perception 12.
+- **Languages:** Giant.
+- **Challenge:** 5 (1800 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Keen Smell.** The troll has advantage on Wisdom (Perception) checks that rely on smell.
+- **Regeneration.** The troll regains 10 hit points at the start of its turn. If the troll takes acid or fire damage, this trait doesn't function at the start of the troll's next turn. The troll dies only if it starts its turn with 0 hit points and doesn't regenerate.
+
+***Actions***
+
+- **Multiattack.** The troll makes three attacks: one with its bite and two with its claws.
+- **Bite.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 16 (2d10+5) piercing damage.
+- **Claw.** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 14 (2d8+5) slashing damage.
+
+[(Back to Giants)](#giants)
+
+### Venom Troll
+
+***Large giant, chaotic evil***
+
+|   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
+| :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 22 (+6) | 14 (+2) | 20 (+5) | 07 (−2) | 09 (−1) | 07 (−2) |
+
+- **Armor Class:** 14 (natural armor).
+- **Hit Points:** 84 (8d10+40).
+- **Speed:** 40 ft., climb 20 ft.
+- **Saving Throws:** DEX +5, CON +8.
+- **Skills:** Athletics +9, Intimidation +1, Perception +2, Survival +2.
+- **Damage Immunities:** Poison.
+- **Condition Immunities:** Poisoned.
+- **Senses:** Darkvision 60 ft., Passive Perception 12.
+- **Languages:** Giant.
+- **Challenge:** 7 (2900 XP).
+- **Proficiency Bonus:** +3.
+
+***Traits***
+
+- **Keen Smell.** The venom troll has advantage on Wisdom (Perception) checks that rely on smell.
+- **Poison Splash.** When the venom troll takes damage of any type but psychic, each creature within 5 feet of it takes 13 (2d12) poison damage.
+- **Regeneration.** The venom troll regains 10 hit points at the start of its turn. If the venom troll takes acid or fire damage, this trait doesn't function at the start of the venom troll's next turn. The venom troll dies only if it starts its turn with 0 hit points and doesn't regenerate.
+
+***Actions***
+
+- **Multiattack.** The venom troll makes three attacks: one with its bite and two with its claws.
+- **Bite.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 17 (2d10+6) piercing damage plus 11 (2d10) poison damage.
+- **Claw.** Melee Weapon Attack: +9, reach 5 ft., one target. Hit: 15 (2d8+6) slashing damage plus 9 (2d8) poison damage.
+- **Venom Spray (Recharge 5–6).** The troll slices itself with one of its claws, releasing a spray of poison in a 20-foot cube. The troll takes 9 (2d8) slashing damage (this damage can’t be reduced in any way). Each creature in the area must make a DC 16 Constitution saving throw. On a failed save, a creature takes 39 (6d12) poison damage and is poisoned for 1 minute. On a successful save, the creature takes half as much damage and isn’t poisoned. A poisoned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+
+[(Back to Giants)](#giants)

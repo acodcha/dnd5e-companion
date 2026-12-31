@@ -34,7 +34,7 @@
 
 - **[Monster Customization](docs/monster_customization):** [Challenge Rating Examples](docs/monster_customization#challenge-rating-examples), [Typical Monster Statistics](docs/monster_customization#typical-monster-statistics)
 
-- **[Rebalanced Monsters](docs/rebalanced_monsters):** [Humanoids (Non-Player Characters)](docs/rebalanced_monsters#humanoids-non-player-characters), [Beasts (Land)](docs/rebalanced_monsters#beasts-land), [Beasts (Climbing)](docs/rebalanced_monsters#beasts-climbing), [Beasts (Burrowing)](docs/rebalanced_monsters#beasts-burrowing), [Beasts (Flying)](docs/rebalanced_monsters#beasts-flying), [Beasts (Coastal)](docs/rebalanced_monsters#beasts-coastal), [Beasts (Sea)](docs/rebalanced_monsters#beasts-sea)
+- **[Rebalanced Monsters](docs/rebalanced_monsters):** [Humanoids (Non-Player Characters)](docs/rebalanced_monsters#humanoids-non-player-characters), [Beasts (Land)](docs/rebalanced_monsters#beasts-land), [Beasts (Climbing)](docs/rebalanced_monsters#beasts-climbing), [Beasts (Burrowing)](docs/rebalanced_monsters#beasts-burrowing), [Beasts (Flying)](docs/rebalanced_monsters#beasts-flying), [Beasts (Coastal)](docs/rebalanced_monsters#beasts-coastal), [Beasts (Sea)](docs/rebalanced_monsters#beasts-sea), [Monstrosities](docs/rebalanced_monsters#monstrosities), [Giants](docs/rebalanced_monsters#giants)
 
 - **[New Monsters](docs/new_monsters):** [Humanoids](docs/new_monsters#humanoids), [Beasts](docs/new_monsters#beasts)
 
