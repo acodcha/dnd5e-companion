@@ -5,7 +5,7 @@
 - **[Spellcasting Services](#spellcasting-services):** [Wellness](#spellcasting-services-wellness), [Healing](#spellcasting-services-healing), [Resurrection](#spellcasting-services-resurrection), [Security](#spellcasting-services-security), [Communication](#spellcasting-services-communication), [Transportation](#spellcasting-services-transportation), [Surveillance](#spellcasting-services-surveillance)
 - **[Hirelings](#hirelings)**
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 ## Lifestyle
 
@@ -19,7 +19,7 @@
 | Wealthy      | 2 gp per day | 8 sp per day |  12 sp per day |  4 gp per day |
 | Aristocratic | 4 gp per day | 2 gp per day |   4 gp per day | 10 gp per day |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Travel
 
@@ -31,7 +31,7 @@
 - [Land Vehicles](#travel-land-vehicles)
 - [Waterborne Vehicles](#travel-waterborne-vehicles)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Travel: Pace
 
@@ -73,7 +73,7 @@ Characters traveling using motorized vehicles, magic, or flying mounts travel at
 | 110 ft | 750 ft/min, 7½ mi/hr, 60 mi/day | 1,100 ft/min, 11 mi/hr, 88 mi/day | 1,500 ft/min, 15 mi/hr, 120 mi/day |
 | 120 ft | 800 ft/min,  8 mi/hr, 64 mi/day | 1,200 ft/min, 12 mi/hr, 96 mi/day | 1,600 ft/min, 16 mi/hr, 128 mi/day |
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ### Travel: Activities
 
@@ -84,7 +84,7 @@ While traveling, characters can perform the following activities:
 - **Draw a Map:** Chart the group's progress. Helps the group get back on track if it gets lost.
 - **Forage:** Keep an eye out for ready sources of food and water.
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ### Travel: Services
 
@@ -101,7 +101,7 @@ While traveling, characters can perform the following activities:
 | Ship's passage: lower class dormitory     | 5 sp per mile |
 | Ship's passage: upper class cabin         | 2 gp per mile |
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ### Travel: Mounts
 
@@ -122,7 +122,7 @@ Abbreviations:
 | Elephant     | Huge   | 200 gp | 1 gp, 100 lb |       5 gp       |   MM 322 |
 | Warhorse     | Large  | 400 gp | 5 cp,  10 lb |       5 sp       |   MM 340 |
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ### Travel: Tack
 
@@ -138,7 +138,7 @@ Barding is armor designed to protect an animal's head, neck, chest, and body. An
 | Exotic saddle   | 60 gp |  40 lb |
 | Barding         |    ×4 |     ×2 |
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ### Travel: Land Vehicles
 
@@ -152,7 +152,7 @@ Land vehicles must be drawn by a mount. Generally, a mount can draw a land vehic
 | Carriage     | Huge  | 100 gp | 600 lb |
 | Chariot      | Large | 250 gp | 100 lb |
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ### Travel: Waterborne Vehicles
 
@@ -168,7 +168,7 @@ The speed of a waterborne vehicle depends on the speed and direction of the wate
 | Warship            | 40 crew, 60 passengers, 400,000 lb cargo | Oars or sails | 2½ mph | 25,000 gp |
 | Galley             | 80 crew, 40 passengers, 300,000 lb cargo | Oars or sails | 4 mph  | 30,000 gp |
 
-[(Back to Travel)](#travel)
+[▲ Back to Travel](#travel)
 
 ## Spellcasting Services
 
@@ -180,7 +180,7 @@ The speed of a waterborne vehicle depends on the speed and direction of the wate
 - [Transportation](#spellcasting-services-transportation)
 - [Surveillance](#spellcasting-services-surveillance)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 Spellcasters may offer spellcasting services. The cost of spellcasting services in gold pieces is calculated as follows: 10 × (spell level)^2 + 2 × (consumed materials) + (non-consumed materials) / 10.
 
@@ -198,7 +198,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Dispel evil and good      |     5th      | 9th-level cleric; or 17th-level paladin                                                     | 250 gp |
 | Greater restoration       |     5th      | 9th-level bard, cleric, or druid; or 17th-level artificer or ranger                         | 450 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ### Spellcasting Services: Healing
 
@@ -211,7 +211,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Heal              |    6th     | 11th-level cleric or druid                                                  | 360 gp |
 | Mass heal         |    9th     | 17th-level cleric                                                           | 810 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ### Spellcasting Services: Resurrection
 
@@ -224,7 +224,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Clone             |    8th     | 15th-level wizard                                                     |  2,800 gp |
 | True resurrection |    9th     | 17th-level cleric or druid                                            | 51,000 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ### Spellcasting Services: Security
 
@@ -240,7 +240,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Forbiddance         | 6th (ritual) | 11th-level cleric                                          |   460 gp |
 | Guards and wards    |     6th      | 11th-level bard or wizard                                  |   360 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ### Spellcasting Services: Communication
 
@@ -254,7 +254,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Speak with plants |    3rd     | 5th-level bard or druid; or 9th-level ranger   |  90 gp |
 | Dream             |    5th     | 9th-level bard, warlock, or wizard             | 260 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ### Spellcasting Services: Transportation
 
@@ -267,7 +267,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Plane shift                      |    7th     | 13th-level cleric, druid, sorcerer, warlock, or wizard |     520 gp |
 | Gate                             |    9th     | 17th-level cleric, sorcerer, warlock, or wizard        |   1,300 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ### Spellcasting Services: Surveillance
 
@@ -284,7 +284,7 @@ Spellcasters may offer spellcasting services. The cost of spellcasting services 
 | Commune with nature      | 5th (ritual) | 9th-level druid; or 17th-level ranger                                                         | 250 gp |
 | Scrying                  |     5th      | 9th-level bard, cleric, druid, warlock, or wizard                                             | 350 gp |
 
-[(Back to Spellcasting Services)](#spellcasting-services)
+[▲ Back to Spellcasting Services](#spellcasting-services)
 
 ## Hirelings
 
@@ -312,4 +312,4 @@ Abbreviations:
 | Archdruid (Volo 210)                                                                                       | 1,200 gp per day |
 | Archmage (MM 342), warlord (Volo 220)                                                                      | 1,800 gp per day |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)

@@ -24,7 +24,7 @@
 - [Miscellaneous](#miscellaneous)
 - [All Permanent Magic Items by Cost](#all-permanent-magic-items-by-cost)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 Magic items with a listed cost can be purchased at that cost and sold at half that cost. Magic items without a listed cost cannot be purchased or sold. All costs are listed in gold pieces (gp). Always check with your Game Master before buying or selling magic items.
 
@@ -56,7 +56,7 @@ Abbreviations:
 | Studded leather armor of thunder resistance (attunement) | 6,000 gp | 13 lb | DMG 152 |
 | Studded leather armor +3 | 24,000 gp | 13 lb | DMG 152 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Medium Armor
 
@@ -120,7 +120,7 @@ Abbreviations:
 | Hide armor +3 | 24,000 gp | 12 lb | DMG 152 |
 | Half plate armor +3 | 25,000 gp | 40 lb | DMG 152 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Heavy Armor
 
@@ -152,7 +152,7 @@ Abbreviations:
 | Demon plate armor (cursed) (attunement) | – | 65 lb | DMG 165 |
 | Plate armor of vulnerability (cursed) (attunement) | – | 65 lb | DMG 152 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Shields
 
@@ -168,7 +168,7 @@ Abbreviations:
 | Spellguard shield (attunement) | 50,000 gp | 6 lb | DMG 201 |
 | Shield of missile attraction (cursed) (attunement) | – | 6 lb | DMG 200 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Clothes
 
@@ -181,7 +181,7 @@ Abbreviations:
 | Robe of stars (attunement) | 60,000 gp | 4 lb | DMG 194 |
 | Robe of the archmagi (attunement sorcerer/warlock/wizard) | – | 4 lb | DMG 194 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Coats
 
@@ -201,7 +201,7 @@ Abbreviations:
 | Wings of flying (attunement) | 140,000 gp | – | DMG 214 |
 | Cloak of invisibility (attunement) | – | – | DMG 158 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Belts
 
@@ -215,7 +215,7 @@ Abbreviations:
 | Belt of stone giant strength (attunement) | – | – | DMG 155 |
 | Belt of storm giant strength (attunement) | – | – | DMG 155 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Footwear
 
@@ -230,7 +230,7 @@ Abbreviations:
 | Boots of the winterlands (attunement) | 10,000 gp | – | DMG 156 |
 | Winged boots (attunement) | 160,000 gp | – | DMG 214 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Bracers
 
@@ -239,7 +239,7 @@ Abbreviations:
 | Bracers of archery (attunement) | 1,500 gp | – | DMG 156 |
 | Bracers of defense (attunement) | 6,000 gp | – | DMG 156 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Gloves
 
@@ -250,7 +250,7 @@ Abbreviations:
 | Gloves of thievery | 5,000 gp | – | DMG 172 |
 | Gauntlets of ogre power (attunement) | – | – | DMG 171 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Headwear
 
@@ -268,7 +268,7 @@ Abbreviations:
 | Helm of brilliance (attunement) | 350,000 gp | – | DMG 173 |
 | Headband of intellect (attunement) | – | – | DMG 173 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Eyewear
 
@@ -279,7 +279,7 @@ Abbreviations:
 | Eyes of the eagle (attunement) | 2,500 gp | – | DMG 168 |
 | Eyes of charming (attunement) | 3,000 gp | – | DMG 168 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Jewelry
 
@@ -339,7 +339,7 @@ Abbreviations:
 | Ring of regeneration (attunement) | – | – | DMG 191 |
 | Ring of telekinesis (attunement) | – | – | DMG 193 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Tattoos
 
@@ -358,7 +358,7 @@ Abbreviations:
 | Barrier tattoo rare (attunement) | – | – | TCoE 122 |
 | Barrier tattoo very rare (attunement) | – | – | TCoE 122 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Weapons
 
@@ -404,7 +404,7 @@ Abbreviations:
 | Sword of Kas (longsword) (artifact) (attunement) | – | 3 lb | DMG 226 |
 | Sword of vengeance (any sword) (cursed) (attunement) | – | (varies) | DMG 206 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Arcane Foci
 
@@ -487,7 +487,7 @@ Abbreviations:
 | Staff of the magi (attunement sorcerer/warlock/wizard) | – | 4 lb | DMG 203 |
 | Wand of Orcus (artifact) (attunement) | – | 1 lb | DMG 227 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Druidic Foci
 
@@ -499,7 +499,7 @@ Abbreviations:
 | Moon sickle +2 (attunement druid/ranger) | 8,000 gp | 2 lb | TCoE 133 |
 | Moon sickle +3 (attunement druid/ranger) | 32,000 gp | 2 lb | TCoE 133 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Holy Symbols
 
@@ -510,7 +510,7 @@ Abbreviations:
 | Amulet of the devout +2 (attunement cleric/paladin) | 12,000 gp | 1 lb | TCoE 119 |
 | Amulet of the devout +3 (attunement cleric/paladin) | 36,000 gp | 1 lb | TCoE 119 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Musical Instruments
 
@@ -533,7 +533,7 @@ Abbreviations:
 | Instrument of the bards, anstruth harp (attunement bard) | 110,000 gp | 2 lb | DMG 176 |
 | Instrument of the bards, ollamh harp (attunement bard) | 130,000 gp | 2 lb | DMG 176 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Artisan's Tools
 
@@ -543,7 +543,7 @@ Abbreviations:
 | All-purpose tool +2 (attunement artificer) | 12,000 gp | – | TCoE 119 |
 | All-purpose tool +3 (attunement artificer) | 36,000 gp | – | TCoE 119 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Summoning Items
 
@@ -572,7 +572,7 @@ Abbreviations:
 | Figurine of wondrous power, bronze griffon | 100,000 gp | – | DMG 169 |
 | Figurine of wondrous power, obsidian steed | 130,000 gp | – | DMG 170 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Miscellaneous
 
@@ -666,7 +666,7 @@ Abbreviations:
 | Tome of understanding | – | 5 lb | DMG 209 |
 | Well of many worlds | – | – | DMG 213 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## All Permanent Magic Items by Cost
 
@@ -1150,4 +1150,4 @@ Abbreviations:
 | Wand of Orcus (artifact) (attunement) | – | 1 lb | DMG 227 |
 | Well of many worlds | – | – | DMG 213 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)

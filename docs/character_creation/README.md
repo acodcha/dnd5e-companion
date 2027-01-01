@@ -11,7 +11,7 @@
 - **[Bonds](#bonds)**
 - **[Flaws](#flaws)**
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 Abbreviations:
 
@@ -48,7 +48,7 @@ The following table shows the total XP and incremental XP amounts at which a cha
 | 305,000 XP |  + 40,000 XP | 19th  |
 | 355,000 XP |  + 50,000 XP | 20th  |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Ability Scores
 
@@ -79,14 +79,14 @@ The following table lists all 65 possible ability score arrays at 1st level usin
 | 15, 14, 13, 12,  9,  9 | 14, 14, 14, 12,  9,  9 | 13, 13, 13, 12, 12, 12 |
 | 15, 14, 13, 11, 11,  8 | 14, 14, 14, 11, 11,  8 |                        |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Wealth
 
 - [Starting Wealth](#starting-wealth)
 - [Accumulated Wealth](#accumulated-wealth)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Starting Wealth
 
@@ -133,7 +133,7 @@ In addition, when creating a replacement character at 2nd level or higher after 
 | 19th  |     + 30,000 gp |
 | 20th  |     + 33,000 gp |
 
-[(Back to Wealth)](#wealth)
+[▲ Back to Wealth](#wealth)
 
 ### Accumulated Wealth
 
@@ -164,7 +164,7 @@ This table may also be used when creating characters for a campaign that begins 
 | 19th  |       + 100,000 gp |
 | 20th  |       + 140,000 gp |
 
-[(Back to Wealth)](#wealth)
+[▲ Back to Wealth](#wealth)
 
 ## Height and Weight
 
@@ -229,7 +229,7 @@ The following table lists the range of possible heights and weights for each rac
 | Warforged | Med. | 6 ft 0 in , 278 lb | 6 ft 5 in , 298 lb | 6 ft 10 in , 318 lb | 5 ft 10 in | 270 lb | 2d6 | H.M. × 4 |
 | Yuan-ti | Med. | 4 ft 10 in , 114 lb | 5 ft 7 in , 165 lb | 6 ft 4 in , 270 lb | 4 ft 8 in | 110 lb | 2d10 | H.M. × 2d4 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Alignment
 
@@ -251,7 +251,7 @@ Neutral evil (NE) is the alignment of those who do whatever they can get away wi
 
 Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed, hatred, or bloodlust. Demons, red dragons, and orcs are chaotic evil.
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Languages
 
@@ -277,7 +277,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Sylvan | Centaurs, dryads, satyrs, pixies, sprites | Elvish |
 | Undercommon | Drow, duergar | Elvish |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Personality Traits
 
@@ -423,7 +423,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | When I set my mind to something, I follow through no matter what gets in my way. | Folk Hero | PHB 131 |
 | Whenever I come to a new place, I collect local rumors and spread gossip. | Entertainer | PHB 130 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Ideals
 
@@ -434,7 +434,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 - [Chaotic Alignment](#ideals-chaotic-alignment)
 - [Evil Alignment](#ideals-evil-alignment)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Ideals: Any Alignment
 
@@ -458,7 +458,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Self-Knowledge. If you know yourself, there's nothing left to know. | Hermit | PHB 134 |
 | Suspicious. I must be careful, for I have no way of telling friend from foe here. | Far Traveler | SCAG 148 |
 
-[(Back to Ideals)](#ideals)
+[▲ Back to Ideals](#ideals)
 
 ### Ideals: Good Alignment
 
@@ -486,7 +486,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Respect. Respect is due to me because of my position, but all people regardless of station deserve to be treated with dignity. | Noble | PHB 135 |
 | Respect. The thing that keeps a ship together is mutual respect between captain and crew. | Sailor | PHB 139 |
 
-[(Back to Ideals)](#ideals)
+[▲ Back to Ideals](#ideals)
 
 ### Ideals: Lawful Alignment
 
@@ -514,7 +514,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Tradition. The stories, legends, and songs of the past must never be forgotten, for they teach us who we are. | Entertainer | PHB 130 |
 | True Loyalty. The Cerberus Assembly is greater than any power, even the crown. | Volstrucker Agent | Wild 202 |
 
-[(Back to Ideals)](#ideals)
+[▲ Back to Ideals](#ideals)
 
 ### Ideals: Neutral Alignment
 
@@ -535,7 +535,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Sincerity. There's no good in pretending to be something I'm not. | Folk Hero | PHB 131 |
 | Vigilance. A free people must be carefully taught, lest they be misled. | Grinner | Wild 200 |
 
-[(Back to Ideals)](#ideals)
+[▲ Back to Ideals](#ideals)
 
 ### Ideals: Chaotic Alignment
 
@@ -561,7 +561,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Revolution. Tyrants must fall, no matter the cost. | Grinner | Wild 200 |
 | Self-Determination. People should be free to do as they please. | Grinner | Wild 200 |
 
-[(Back to Ideals)](#ideals)
+[▲ Back to Ideals](#ideals)
 
 ### Ideals: Evil Alignment
 
@@ -584,7 +584,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Retribution. The rich need to be shown what life and death are like in the gutters. | Urchin | PHB 141 |
 | Triumph. The best part of winning is seeing my rivals brought low. | Athlete | Ther 31 |
 
-[(Back to Ideals)](#ideals)
+[▲ Back to Ideals](#ideals)
 
 ## Bonds
 
@@ -697,7 +697,7 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | Those who fight beside me are those worth dying for. | Soldier | PHB 140 |
 | Though I had no choice, I lament having to leave my loved one(s) behind. I hope to see them again one day. | Far Traveler | SCAG 148 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Flaws
 
@@ -810,4 +810,4 @@ Chaotic evil (CE) creatures act with arbitrary violence, spurred by their greed,
 | When I see something valuable, I can't think about anything but how to steal it. | Criminal | PHB 129 |
 | Yeah, that's my name. Yeah, I'm a Grinner spy. Who cares about staying undercover? | Grinner | Wild 200 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)

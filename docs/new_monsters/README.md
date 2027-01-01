@@ -5,7 +5,7 @@ This page lists new custom-made monsters to complement those from the official D
 - [Humanoids](#humanoids)
 - [Beasts](#beasts)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 ## Humanoids
 
@@ -13,7 +13,7 @@ This page lists new custom-made monsters to complement those from the official D
 - [Prelate (CR 6)](#prelate)
 - [Reaver (CR 7)](#reaver)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Tracker
 
@@ -48,7 +48,7 @@ This page lists new custom-made monsters to complement those from the official D
 - **Dagger (Melee).** Melee Weapon Attack: +6, reach 5 ft., one target. Hit: 6 (1d4+4) piercing damage.
 - **Dagger (Thrown).** Ranged Weapon Attack: +6, range 20/60 ft., one target. Hit: 9 (2d4+4) piercing damage.
 
-[(Back to Humanoids)](#humanoids)
+[▲ Back to Humanoids](#humanoids)
 
 ### Prelate
 
@@ -84,7 +84,7 @@ This page lists new custom-made monsters to complement those from the official D
 - **Dagger (Thrown).** Ranged Weapon Attack: +5, range 20/60 ft., one target. Hit: 4 (1d4+2) piercing damage.
 - **Turn Undead (1/Day).** Each undead that can see or hear the prelate within 30 feet of it must make a DC 15 Wisdom saving throw. If the creature fails its saving throw, it is turned for 1 minute or until it takes any damage. A turned creature must spend its turns trying to move as far away from the prelate as it can, and it can't willingly move to a space within 30 feet of the prelate. It also can't take reactions. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there's nowhere to move, the creature can use the Dodge action.
 
-[(Back to Humanoids)](#humanoids)
+[▲ Back to Humanoids](#humanoids)
 
 ### Reaver
 
@@ -122,13 +122,13 @@ This page lists new custom-made monsters to complement those from the official D
 - **Handaxe (Melee).** Melee Weapon Attack: +8, reach 5 ft., one target. Hit: 10 (2d6+5) slashing damage.
 - **Handaxe (Thrown).** Ranged Weapon Attack: +8, range 20/60 ft., one target. Hit: 8 (1d6+5) slashing damage.
 
-[(Back to Humanoids)](#humanoids)
+[▲ Back to Humanoids](#humanoids)
 
 ## Beasts
 
 - [Juvenile Tyrannosaurus Rex (CR 6)](#juvenile-tyrannosaurus-rex)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Juvenile Tyrannosaurus Rex
 
@@ -153,4 +153,4 @@ This page lists new custom-made monsters to complement those from the official D
 - **Tail.** Melee Weapon Attack: +9, reach 15 ft., one target. Hit: 16 (3d6+6) bludgeoning damage. On a hit, if the target is a Large or smaller creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.
 - **Bite.** Melee Weapon Attack: +9, reach 10 ft., one target. Hit: 22 (3d10+6) piercing damage. On a hit, if the target is a Large or smaller creature, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the tyrannosaurus rex can't bite another target.
 
-[(Back to Beasts)](#beasts)
+[▲ Back to Beasts](#beasts)

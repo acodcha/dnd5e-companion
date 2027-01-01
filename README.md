@@ -20,7 +20,7 @@
 
 - **[Custom Rules](docs/custom_rules):** [Consent](docs/custom_rules#consent), [Character Creation](docs/custom_rules#character-creation), [Advancement](docs/custom_rules#advancement), [Adventuring](docs/custom_rules#adventuring), [Equipment](docs/custom_rules#equipment)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Game Master Resources
 
@@ -38,33 +38,33 @@
 
 - **[New Monsters](docs/new_monsters):** [Humanoids](docs/new_monsters#humanoids), [Beasts](docs/new_monsters#beasts)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Tokens
 
 - **[Monsters](tokens/monsters):** [Common](tokens/monsters/common), [Arctic](tokens/monsters/arctic), [Oceans](tokens/monsters/oceans), [Coastal](tokens/monsters/coastal), [Swamps](tokens/monsters/swamps), [Forests](tokens/monsters/forests), [Plains](tokens/monsters/plains), [Hills](tokens/monsters/hills), [Mountains](tokens/monsters/mountains), [Deserts](tokens/monsters/deserts), [Ruins](tokens/monsters/ruins), [Underground](tokens/monsters/underground), [Constructs](tokens/monsters/constructs), [Undead](tokens/monsters/undead), [Shadowfell](tokens/monsters/shadowfell), [Lower Planes](tokens/monsters/lower_planes), [Upper Planes](tokens/monsters/upper_planes), [Deities](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/monsters/deities), [Famous Characters](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/monsters/famous_characters)
 
-- **[Vehicles](tokens/vehicles):** [Land Vehicles](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/vehicles/land), [Water Vehicles](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/vehicles/water), [Siege Vehicles](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/vehicles/siege)
+- **[Vehicles](tokens/vehicles):** [Land Vehicles](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/vehicles/land), [Water Vehicles](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/vehicles/water), [Siege Vehicles](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/vehicles/siege)
 
-- **[Areas of Effect](tokens/areas_of_effect):** [Cones](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/areas_of_effect/cones), [Cubes](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/areas_of_effect/cubes), [Lines](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/areas_of_effect/lines), [Spheres](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/areas_of_effect/spheres)
+- **[Areas of Effect](tokens/areas_of_effect):** [Cones](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/areas_of_effect/cones), [Cubes](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/areas_of_effect/cubes), [Lines](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/areas_of_effect/lines), [Spheres](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/areas_of_effect/spheres)
 
-- **[Conditions](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/conditions)**
+- **[Conditions](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/conditions)**
 
-- **[Spells](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/spells)**
+- **[Spells](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/spells)**
 
-- **[Equipment](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/equipment)**
+- **[Equipment](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/equipment)**
 
-- **[Terrain](https://github.com/acodcha/DnD5eCompanion/tree/main/tokens/terrain)**
+- **[Terrain](https://github.com/acodcha/dnd5e-companion/tree/main/tokens/terrain)**
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Scenery
 
-- **[Maps](https://github.com/acodcha/DnD5eCompanion/tree/main/scenery/maps)**
+- **[Maps](https://github.com/acodcha/dnd5e-companion/tree/main/scenery/maps)**
 
-- **[Planes of Existence](https://github.com/acodcha/DnD5eCompanion/tree/main/scenery/planes_of_existence)**
+- **[Planes of Existence](https://github.com/acodcha/dnd5e-companion/tree/main/scenery/planes_of_existence)**
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 This work is maintained by Alexandre Coderre-Chabot (<https://github.com/acodcha>) and based on the Dungeons and Dragons game by Wizards of the Coast; I simply list and tabulate their content for ease of use. The contents, copyrights, and trademarks of everything involving Dungeons and Dragons are exclusively held by Wizards of the Coast; I make no claim to any of these in any way.
 

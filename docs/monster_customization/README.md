@@ -3,44 +3,44 @@
 - [Challenge Rating Examples](#challenge-rating-examples)
 - [Typical Monster Statistics](#typical-monster-statistics)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 ## Challenge Rating Examples
 
 The following table shows the approximate combat equivalence between monster challenge ratings (CR) and player character levels, along with a few sample monsters at each challenge rating. For example, a CR 1 monster is roughly equivalent to a 3rd-level player character in combat. Similarly, if a CR 1 monster is a spellcaster, it is likely a 3rd-level spellcaster.
 
-| Monster CR | Player Character | Sample Monsters |
-| :--------: | :--------------: | :-------------- |
-|    CR 0    |        –         | Crawling claw, homunculus, human commoner |
-|    CR ⅛    |        –         | Human bandit, kobold, manes demon, stirge |
-|    CR ¼    |     1st Level    | Goblin, pixie, pseudodragon, skeleton, zombie |
+| Monster CR | Player Character | Sample Monsters                                     |
+| :--------: | :--------------: | :-------------------------------------------------- |
+|    CR 0    |        –         | Crawling claw, homunculus, human commoner           |
+|    CR ⅛    |        –         | Human bandit, kobold, manes demon, stirge           |
+|    CR ¼    |     1st Level    | Goblin, pixie, pseudodragon, skeleton, zombie       |
 |    CR ½    |     2nd Level    | Cockatrice, gnoll, hobgoblin, lizardfolk, orc, worg |
-|    CR 1    |     3rd Level    | Animated armor, bugbear, ghoul, imp, specter |
-|    CR 2    |     4th Level    | Centaur, gargoyle, gelatinous cube, griffon, ogre |
-|    CR 3    |   5th–6th Level  | Basilisk, hell hound, minotaur, mummy, owlbear |
-|    CR 4    |     7th Level    | Banshee, flameskull, red dragon wyrmling, succubus |
-|    CR 5    |     8th Level    | Bulette, flesh golem, hill giant, troll, wraith |
-|    CR 6    |     9th Level    | Chimera, cyclops, medusa, vrock demon, wyvern |
-|    CR 7    |    10th Level    | Drow mage, illithid, shield guardian, stone giant |
-|    CR 8    |    11th Level    | Fomorian, frost giant, hezrou demon, hydra |
-|    CR 9    |    12th Level    | Clay golem, cloud giant, glabrezu demon, treant |
-|   CR 10    | 13th–14th Level  | Aboleth, deva angel, stone golem, young red dragon |
+|    CR 1    |     3rd Level    | Animated armor, bugbear, ghoul, imp, specter        |
+|    CR 2    |     4th Level    | Centaur, gargoyle, gelatinous cube, griffon, ogre   |
+|    CR 3    |   5th–6th Level  | Basilisk, hell hound, minotaur, mummy, owlbear      |
+|    CR 4    |     7th Level    | Banshee, flameskull, red dragon wyrmling, succubus  |
+|    CR 5    |     8th Level    | Bulette, flesh golem, hill giant, troll, wraith     |
+|    CR 6    |     9th Level    | Chimera, cyclops, medusa, vrock demon, wyvern       |
+|    CR 7    |    10th Level    | Drow mage, illithid, shield guardian, stone giant   |
+|    CR 8    |    11th Level    | Fomorian, frost giant, hezrou demon, hydra          |
+|    CR 9    |    12th Level    | Clay golem, cloud giant, glabrezu demon, treant     |
+|   CR 10    | 13th–14th Level  | Aboleth, deva angel, stone golem, young red dragon  |
 |   CR 11    | 15th–16th Level  | Behir, djinni, efreeti, malebranche devil, remorhaz |
-|   CR 12    | 17th–18th Level  | Boneclaw, eidolon, erinyes devil, ki-rin |
-|   CR 13    | 19th–20th Level  | Beholder, rakshasa, storm giant, vampire lord |
+|   CR 12    | 17th–18th Level  | Boneclaw, eidolon, erinyes devil, ki-rin            |
+|   CR 13    | 19th–20th Level  | Beholder, rakshasa, storm giant, vampire lord       |
 |  CR 14–15  |        –         | Elder brain, gelugon devil, mummy lord, purple worm |
 |  CR 16–17  |        –         | Adult red dragon, death knight, iron golem, phoenix |
-|  CR 18–19  |        –         | Amnizu devil, balor demon, demilich, sibriex demon |
-|  CR 20–24  |        –         | Ancient red dragon, kraken, lich, pit fiend devil |
-|  CR 25–29  |        –         | Archdevil Zariel, Demon Lord Orcus, marut |
-|  CR 30–34  |        –         | Avatars of lesser deities, the Tarrasque |
-|  CR 35–39  |        –         | Avatars of intermediate deities |
-|  CR 40–44  |        –         | Avatars of greater deities |
-|  CR 45–49  |        –         | Lesser deities |
-|  CR 50–54  |        –         | Intermediate deities |
-|  CR 55–60  |        –         | Greater deities |
+|  CR 18–19  |        –         | Amnizu devil, balor demon, demilich, sibriex demon  |
+|  CR 20–24  |        –         | Ancient red dragon, kraken, lich, pit fiend devil   |
+|  CR 25–29  |        –         | Archdevil Zariel, Demon Lord Orcus, marut           |
+|  CR 30–34  |        –         | Avatars of lesser deities, the Tarrasque            |
+|  CR 35–39  |        –         | Avatars of intermediate deities                     |
+|  CR 40–44  |        –         | Avatars of greater deities                          |
+|  CR 45–49  |        –         | Lesser deities                                      |
+|  CR 50–54  |        –         | Intermediate deities                                |
+|  CR 55–60  |        –         | Greater deities                                     |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Typical Monster Statistics
 
@@ -147,4 +147,4 @@ Abbreviations:
 | CR 59 | 925,000 XP | 5,400 pp | +16 | 46(+18) 42(+16) 36(+13) 32(+11) 30(+10) 26(+8) | +23 | 32 | 27 | 2,990 | 1,220 |
 | CR 60 | 955,000 XP | 5,600 pp | +16 | 46(+18) 42(+16) 38(+14) 32(+11) 30(+10) 26(+8) | +24 | 33 | 27 | 3,080 | 1,260 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
