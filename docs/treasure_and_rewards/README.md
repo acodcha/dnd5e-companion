@@ -5,14 +5,14 @@
 - **[Gemstones](#gemstones):** [10 gp Gemstones](#gemstones-10-gp), [50 gp Gemstones](#gemstones-50-gp), [100 gp Gemstones](#gemstones-100-gp), [500 gp Gemstones](#gemstones-500-gp), [1,000 gp Gemstones](#gemstones-1000-gp), [5,000 gp Gemstones](#gemstones-5000-gp)
 - **[Art Objects](#art-objects):** [25 gp Art Objects](#art-objects-25-gp), [250 gp Art Objects](#art-objects-250-gp), [750 gp Art Objects](#art-objects-750-gp), [2,500 gp Art Objects](#art-objects-2500-gp), [7,500 gp Art Objects](#art-objects-7500-gp)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 ## Treasure
 
 - [Individual Monster Treasure](#individual-monster-treasure)
 - [Treasure Hoards](#treasure-hoards)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Individual Monster Treasure
 
@@ -55,7 +55,7 @@ Not all monsters carry coinage on their person, but those that do can be expecte
 |   CR 29   | 135,000 XP | 1,200 pp |
 |   CR 30   | 155,000 XP | 1,300 pp |
 
-[(Back to Treasure)](#treasure)
+[▲ Back to Treasure](#treasure)
 
 ### Treasure Hoards
 
@@ -95,7 +95,7 @@ This table assumes that players are primarily spending their accumulated wealth 
 | 20th+3 |      6,100 pp      |     1 × 5,000 gp     |      ½ × 7,500 gp      |           1 × 29,000 gp           |          ¼ × 150,000 gp          |
 | 20th+4 |      8,500 pp      |     1 × 5,000 gp     |      ½ × 7,500 gp      |           1 × 40,000 gp           |          ¼ × 200,000 gp          |
 
-[(Back to Treasure)](#treasure)
+[▲ Back to Treasure](#treasure)
 
 ## Rewards
 
@@ -103,7 +103,7 @@ This table assumes that players are primarily spending their accumulated wealth 
 - [Minor Rewards](#minor-rewards)
 - [Game Session Rewards](#game-session-rewards)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Quest Rewards
 
@@ -136,7 +136,7 @@ The following table lists experience points and coinage awarded by a patron for 
 | 20th+3 |       5,000 XP        |       230 pp       |
 | 20th+4 |       5,000 XP        |       240 pp       |
 
-[(Back to Rewards)](#rewards)
+[▲ Back to Rewards](#rewards)
 
 ### Minor Rewards
 
@@ -169,7 +169,7 @@ The following table lists experience points awarded for achieving progress objec
 | 20th+3 |       1,000 XP        |
 | 20th+4 |       1,000 XP        |
 
-[(Back to Rewards)](#rewards)
+[▲ Back to Rewards](#rewards)
 
 ### Game Session Rewards
 
@@ -188,7 +188,7 @@ The following table lists bonus experience points awarded to each player charact
 |      9       |         900 XP        |
 |     10+      |       1,000 XP        |
 
-[(Back to Rewards)](#rewards)
+[▲ Back to Rewards](#rewards)
 
 ## Gemstones
 
@@ -199,7 +199,7 @@ The following table lists bonus experience points awarded to each player charact
 - [1,000 gp Gemstones](#gemstones-1000-gp)
 - [5,000 gp Gemstones](#gemstones-5000-gp)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Gemstones: 10 gp
 
@@ -218,7 +218,7 @@ The following table lists bonus experience points awarded to each player charact
 |  11   | Tiger eye     | Translucent brown with golden center                               |
 |  12   | Turquoise     | Opaque light blue-green                                            |
 
-[(Back to Gemstones)](#gemstones)
+[▲ Back to Gemstones](#gemstones)
 
 ### Gemstones: 50 gp
 
@@ -237,7 +237,7 @@ The following table lists bonus experience points awarded to each player charact
 |  11   | Star rose quartz | Translucent rosy stone with white star-shaped center    |
 |  12   | Zircon           | Transparent pale blue-green                             |
 
-[(Back to Gemstones)](#gemstones)
+[▲ Back to Gemstones](#gemstones)
 
 ### Gemstones: 100 gp
 
@@ -254,7 +254,7 @@ The following table lists bonus experience points awarded to each player charact
 |   9   | Spinel      | Transparent red, red-brown, or deep green     |
 |  10   | Tourmaline  | Transparent pale green, blue, brown, or red   |
 
-[(Back to Gemstones)](#gemstones)
+[▲ Back to Gemstones](#gemstones)
 
 ### Gemstones: 500 gp
 
@@ -267,7 +267,7 @@ The following table lists bonus experience points awarded to each player charact
 |   5   | Peridot     | Transparent rich olive green |
 |   6   | Topaz       | Transparent golden yellow    |
 
-[(Back to Gemstones)](#gemstones)
+[▲ Back to Gemstones](#gemstones)
 
 ### Gemstones: 1,000 gp
 
@@ -282,7 +282,7 @@ The following table lists bonus experience points awarded to each player charact
 |   7   | Star sapphire   | Translucent blue sapphire with white star-shaped center      |
 |   8   | Yellow sapphire | Transparent fiery yellow or yellow­ green                     |
 
-[(Back to Gemstones)](#gemstones)
+[▲ Back to Gemstones](#gemstones)
 
 ### Gemstones: 5,000 gp
 
@@ -293,7 +293,7 @@ The following table lists bonus experience points awarded to each player charact
 |   3   | Jacinth        | Transparent fiery orange                             |
 |   4   | Ruby           | Transparent clear red to deep crimson                |
 
-[(Back to Gemstones)](#gemstones)
+[▲ Back to Gemstones](#gemstones)
 
 ## Art Objects
 
@@ -303,7 +303,7 @@ The following table lists bonus experience points awarded to each player charact
 - [2,500 gp Art Objects](#art-objects-2500-gp)
 - [7,500 gp Art Objects](#art-objects-7500-gp)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Art Objects: 25 gp
 
@@ -320,7 +320,7 @@ The following table lists bonus experience points awarded to each player charact
 |   9   | Embroidered silk handkerchief                 |
 |  10  | Gold locket with a painted portrait inside     |
 
-[(Back to Art Objects)](#art-objects)
+[▲ Back to Art Objects](#art-objects)
 
 ### Art Objects: 250 gp
 
@@ -337,7 +337,7 @@ The following table lists bonus experience points awarded to each player charact
 |   9   | Box of turquoise animal figurines       |
 |  10   | Gold bird cage with electrum filigree   |
 
-[(Back to Art Objects)](#art-objects)
+[▲ Back to Art Objects](#art-objects)
 
 ### Art Objects: 750 gp
 
@@ -354,7 +354,7 @@ The following table lists bonus experience points awarded to each player charact
 |   9   | Obsidian statuette with gold fittings and inlay                    |
 |  10   | Painted gold war mask                                              |
 
-[(Back to Art Objects)](#art-objects)
+[▲ Back to Art Objects](#art-objects)
 
 ### Art Objects: 2,500 gp
 
@@ -371,7 +371,7 @@ The following table lists bonus experience points awarded to each player charact
 |   9   | Eye patch with a mock eye set in blue sapphire and moonstone    |
 |  10   | A necklace string of small pink pearls                          |
 
-[(Back to Art Objects)](#art-objects)
+[▲ Back to Art Objects](#art-objects)
 
 ### Art Objects: 7,500 gp
 
@@ -386,4 +386,4 @@ The following table lists bonus experience points awarded to each player charact
 |   7   | Jade game board with solid gold playing pieces   |
 |   8   | Bejeweled ivory drinking horn with gold filigree |
 
-[(Back to Art Objects)](#art-objects)
+[▲ Back to Art Objects](#art-objects)

@@ -6,7 +6,7 @@
 - **[Adventuring](#adventuring):** [Initiative](#adventuring-initiative), [Going Unconscious](#adventuring-going-unconscious), [Movement](#adventuring-movement), [Falling](#adventuring-falling)
 - **[Equipment](#equipment):** [Encumbrance](#equipment-encumbrance), [Coinage](#equipment-coinage), [Wilderness](#equipment-wilderness), [Ammunition](#equipment-ammunition), [Thrown Weapons](#equipment-thrown-weapons), [Spell Scrolls](#equipment-spell-scrolls), [Magic Items](#equipment-magic-items)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 This page lists the custom "homebrew" rules that I use in the games that I run.
 
@@ -15,19 +15,19 @@ This page lists the custom "homebrew" rules that I use in the games that I run.
 - [Story Elements](#consent-story-elements)
 - [Player Character Interactions](#consent-player-character-interactions)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Consent: Story Elements
 
 The players and the Game Master must each carefully read and fill out the [RPG Consent Checklist](https://mcpl.info/sites/default/files/images/consent-in-gaming-form-fillable-checklist-2019-09-13.pdf). Players hand the checklist over to the Game Master before the start of the campaign, such that the Game Master then aggregates and anonymizes the results and posts them for the gaming group to see. Players and the Game Master are expected to adhere to these restrictions on story elements during play. Failure to do so will result in warnings, and serious or repeated offences will result in expulsion from the gaming group.
 
-[(Back to Consent)](#consent)
+[▲ Back to Consent](#consent)
 
 ### Consent: Player Character Interactions
 
 Whenever a player character wishes to take an action that may directly harm or inconvenience another player character, both players must consent to that action; otherwise, the action cannot be taken. Some examples include: pocketing more than your fair share of looted treasure, stealing from a companion, including a companion in the area of effect of a spell, purposefully attacking a companion, purposefully pushing a companion off a ledge, or speaking ill of a companion to an important non-player character. Similarly, player characters in the same adventuring party are assumed to be sufficiently familiar with each other that they cannot effectively deceive or cheat each other.
 
-[(Back to Consent)](#consent)
+[▲ Back to Consent](#consent)
 
 ## Character Creation
 
@@ -44,7 +44,7 @@ Whenever a player character wishes to take an action that may directly harm or i
 - [Backstory](#character-creation-backstory)
 - [Portrait](#character-creation-portrait)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Character Creation: Source Material
 
@@ -52,13 +52,13 @@ When creating your character or leveling up your character, you may choose your 
 
 You may not use any Unearthed Arcana material, playtest material, or homebrew material. In addition, the Cartomancer feat from the *Book of Many Things* is banned and cannot be used.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Starting XP and Level
 
 Unless otherwise stated, start with 0 XP at 1st level. If you are creating a replacement character because your previous character died or was retired, consult the Game Master regarding your starting experience and level.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Starting Ability Scores
 
@@ -89,7 +89,7 @@ Use the Point Buy system for your starting ability scores. For a list of all pos
 | 15, 14, 13, 12,  9,  9 | 14, 14, 14, 12,  9,  9 | 13, 13, 13, 12, 12, 12 |
 | 15, 14, 13, 11, 11,  8 | 14, 14, 14, 11, 11,  8 |                        |
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Hit Points
 
@@ -113,19 +113,19 @@ Do not roll dice for hit points gained above 1st level. Instead, take the averag
 
 Remember that whenever your Constitution modifier changes, you must recalculate your 1st-level and higher-level hit points as if you had always had that different Constitution modifier.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Race
 
 You may customize your race as described in *Tasha's Cauldron of Everything*.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Height and Weight
 
 Some races are missing official heights and weights, and some races have inconsistent heights and weights. See [Character Creation – Height and Weight](../character_creation/#height-and-weight) for more consistent height and weight data. Your height and weight must lie within the minimum and maximum bounds of this data for your race.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Starting Equipment and Coinage
 
@@ -149,7 +149,7 @@ The variant rule from the *Player's Handbook* where you start with coinage inste
 
 If you are creating a replacement character because your previous character died or was retired, you start with additional wealth. Consult the Game Master regarding your starting wealth.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Class
 
@@ -165,7 +165,7 @@ If you have one or more levels in the paladin class, make careful note of the te
 
 If you have one or more levels in the warlock class, carefully detail your pact with your otherwordly patron. Depending on the specifics of your pact and the disposition of your otherwordly patron, your otherwordly patron may or may not tolerate your straying from your pact, in which case you may or may not run the risk of losing your warlock class features and spells.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Background
 
@@ -178,7 +178,7 @@ You may customize your background as described in the *Player's Handbook*. In su
 
 Regardless of your background, you are assumed to have a modest lifestyle, and lifestyle expenses are ignored.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Personality
 
@@ -198,7 +198,7 @@ You may choose your two personality traits, your ideal, your bond, and your flaw
 
 Your bond must involve one of your fellow adventuring party members. You may optionally have a second bond unrelated to the adventuring party.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Backstory
 
@@ -228,13 +228,13 @@ I idealize the concept of (IDEAL) because __________.
 I am (PERSONALITY TRAITS & FLAW) because __________.
 ```
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ### Character Creation: Portrait
 
 Find or create an image depicting your character, ideally a full-body image or a "from the waist up" image, to serve as your character's portrait. This portrait will be used to create a token for your character for use in the online tabletop. Your portrait must fit the campaign setting and tone, and your portrait cannot be lewd or inappropriate.
 
-[(Back to Character Creation)](#character-creation)
+[▲ Back to Character Creation](#character-creation)
 
 ## Advancement
 
@@ -242,7 +242,7 @@ Find or create an image depicting your character, ideally a full-body image or a
 - [Absenteeism](#advancement-absenteeism)
 - [Death and Retirement](#advancement-death-and-retirement)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Advancement: Levelling
 
@@ -250,7 +250,7 @@ Your character can only gain new levels in-between game sessions. When you acqui
 
 When you gain a new level, gain all of its benefits instantly, including new spell slots or newly-learned spells, even if the session ended in the middle of an encounter. Furthermore, if you are able to prepare one or more additional spells, you may do so instantly, although you cannot change your already-prepared spells.
 
-[(Back to Advancement)](#advancement)
+[▲ Back to Advancement](#advancement)
 
 ### Advancement: Absenteeism
 
@@ -262,7 +262,7 @@ If you are absent from a game session, your character fades into the background 
 
 Game session notes in the form of an adventuring journal are written by the Game Master and posted publicly. At the beginning of each game session, the previous session's journal is read as a recap. If you are absent from a game session, it is your responsibility to read the game session notes that would have been recapped during the game sessions you missed, so make sure to set aside some time to do so. You are encouraged to keep your own notes regarding story elements, such as events that occur, characters you encounter, places you visit, objects you find, knowledge you gain, and so on. The adventuring journal written by the Game Master serves as a useful summary but is in no way exhaustive, and failure to keep your own notes will result in you potentially forgetting important details of the story.
 
-[(Back to Advancement)](#advancement)
+[▲ Back to Advancement](#advancement)
 
 ### Advancement: Death and Retirement
 
@@ -270,7 +270,7 @@ Experience points are considered to be a property of the player that carry over 
 
 Unlike experience points, treasure and equipment is lost when your character dies or retires. Additionally, it is generally not possible for your teammates to recover the wealth and equipment of your dead or retired character for themselves. If you have enough experience points for your new character to start at 2nd level or higher, you start with additional wealth, which you can use to purchase additional mundane or magic equipment in addition to your normal 1st-level starting equipment. Consult the Game Master regarding your additional starting wealth.
 
-[(Back to Advancement)](#advancement)
+[▲ Back to Advancement](#advancement)
 
 ## Adventuring
 
@@ -279,13 +279,13 @@ Unlike experience points, treasure and equipment is lost when your character die
 - [Movement](#adventuring-movement)
 - [Falling](#adventuring-falling)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Adventuring: Initiative
 
 Player characters roll initiative as normal. However, all other creatures controlled by a player do not roll initiative and instead share the initiative of their respective player character. Such creatures include pets, mounts, summoned creatures (including arcane familiars), sidekicks, hirelings, and so on. Summoned creatures can act on the same turn they were summoned.
 
-[(Back to Adventuring)](#adventuring)
+[▲ Back to Adventuring](#adventuring)
 
 ### Adventuring: Going Unconscious
 
@@ -301,7 +301,7 @@ These rules also apply to certain monsters and non-player characters:
 - Celestials, elementals, fey, and fiends discorporate and eventually reform in their home plane upon dropping to 0 hit points in the Prime Material Plane, or are immediately destroyed upon dropping to 0 hit points in their home plane.
 - Aberrations might fall in any of the above categories depending on the particular kind of aberration.
 
-[(Back to Adventuring)](#adventuring)
+[▲ Back to Adventuring](#adventuring)
 
 ### Adventuring: Movement
 
@@ -311,13 +311,13 @@ Vertical movement is counted separately from horizontal movement, even when movi
 
 When a creature is mounted on a larger creature, the "center of mass" method is used to determine that rider's position and reach: the rider occupies the center-most 5-foot square in the mount's space, or, if the mount's center is an intersection, the rider occupies the four 5-foot squares that touch that intersection. For example, a Medium human riding a Large horse occupies the horse's entire space. A Medium human riding a Huge elephant occupies only the elephant's center 5-foot square. A Medium human riding a Gargantuan brontosaurus occupies a 10-foot square space in the center of the brontosaurus' space. In the case of the elephant and the brontosaurus, the Medium rider would need a reach weapon to attack creatures within 5 feet of the mount.
 
-[(Back to Adventuring)](#adventuring)
+[▲ Back to Adventuring](#adventuring)
 
 ### Adventuring: Falling
 
 Regarding falling, the rules from the *Player's Handbook*, *Xanathar's Guide to Everything*, and *Tasha's Cauldron of Everything* apply, with the following exception: at the end of a fall, a creature takes 1d6 bludgeoning damage for every 10 feet it fell, to a maximum of 50d6 (rather than 20d6).
 
-[(Back to Adventuring)](#adventuring)
+[▲ Back to Adventuring](#adventuring)
 
 ## Equipment
 
@@ -329,7 +329,7 @@ Regarding falling, the rules from the *Player's Handbook*, *Xanathar's Guide to 
 - [Spell Scrolls](#equipment-spell-scrolls)
 - [Magic Items](#equipment-magic-items)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Equipment: Encumbrance
 
@@ -343,7 +343,7 @@ If a creature carries weight in excess of twice its carrying capacity (20 times 
 
 Armor types retain their Strength requirements, even with this variant encumbrance rule. If an armor type has a Strength requirement, the armor reduces the wearer's speed by 10 feet unless the wearer has a Strength score equal to or greater than the listed score.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)
 
 ### Equipment: Coinage
 
@@ -351,7 +351,7 @@ Keep track of how many copper pieces (cp), silver pieces (sp), gold pieces (gp),
 
 Instead of carrying all of your coinage on your person, you may deposit excess coinage at a bank. Large cities are generally home to well-established and reputable banks. Consult the Game Master when doing so. Furthermore, most banks also feature safety deposit boxes, so in addition to depositing coinage, you may also deposit equipment at a bank for safekeeping.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)
 
 ### Equipment: Wilderness
 
@@ -367,7 +367,7 @@ While taking a long rest in the wilderness, you must have the following equipmen
 
 Each adventurer must have their own copy of the above equipment. However, you can ask one of your companions to carry your equipment for you. While traveling through the wilderness, keep track of how many rations you have as you consume them each day. You also drink the contents of one or more waterskins per day depending on the climate, so you will usually need to find one or more sources of water each day.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)
 
 ### Equipment: Ammunition
 
@@ -381,22 +381,22 @@ If you carry one standard bundle of ammunition along with an appropriate contain
 
 If you have less than one full bundle's worth of ammunition, you must keep track of their individual expenditure as normal, following the rules in the *Player's Handbook*. For example, if you have only 5 magical +1 arrows instead of 20, then you must track them as you use them.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)
 
 ### Equipment: Thrown Weapons
 
 If you carry 5 copies of a melee weapon with the thrown property (such as 5 javelins, 5 handaxes, 5 daggers, and so on), you are assumed to effectively have a limitless supply of that weapon, such you do not need to keep track of how many you have thrown. This applies to both mundane and magical thrown weapons.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)
 
 ### Equipment: Spell Scrolls
 
 Spell scrolls normally need to be carried in scroll cases that can each contain a few spell scrolls. However, counting scroll cases and tracking which spell scroll is in which scroll case is tedious and cumbersome. Instead, each spell scroll is assumed to simply be encased in a small lightweight container such that each spell scroll effectively weighs ¼ lb. Other than this, the usual rules from the *Player's Handbook* apply for scribing and using spell scrolls.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)
 
 ### Equipment: Magic Items
 
 Most magic items have costs and can be purchased and sold. However, buyers and sellers of magic items can generally only be found in large cities, and certain magic items may be more difficult to obtain than others. Consult the Game Master whenever you wish to purchase or sell a magic item. For magic item costs and weights, see [Consumable Magic Items](../consumable_magic_items) and [Permanent Magic Items](../permanent_magic_items). Some magic items do not have a listed cost; these magic items cannot be purchased, sold, or crafted.
 
-[(Back to Equipment)](#equipment)
+[▲ Back to Equipment](#equipment)

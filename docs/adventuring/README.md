@@ -6,7 +6,7 @@
 - **[Circumstances](#circumstances):** [Resting](#circumstance-resting), [Jumping](#circumstance-jumping), [Falling](#circumstance-falling), [Cover](#circumstance-cover), [Concealment and Light](#circumstance-concealment-and-light), [Mounted Combat](#circumstance-mounted-combat), [Underwater Combat](#circumstance-underwater-combat)
 - **[Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts):** [CR 0](#wild-shape-and-polymorph-beasts-challenge-rating-0), [CR ⅛](#wild-shape-and-polymorph-beasts-challenge-rating-), [CR ¼](#wild-shape-and-polymorph-beasts-challenge-rating--1), [CR ½](#wild-shape-and-polymorph-beasts-challenge-rating--2), [CR 1](#wild-shape-and-polymorph-beasts-challenge-rating-1), [CR 2](#wild-shape-and-polymorph-beasts-challenge-rating-2), [CR 3+](#wild-shape-and-polymorph-beasts-challenge-rating-3)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 ## Abilities
 
@@ -35,7 +35,7 @@
 - [Charisma (Performance)](#ability-charisma-performance)
 - [Charisma (Persuasion)](#ability-charisma-persuasion)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Ability: Strength
 
@@ -49,7 +49,7 @@
 - Tip over a statue.
 - Keep a boulder from rolling.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Strength (Athletics)
 
@@ -62,7 +62,7 @@
 - Swim or stay afloat in treacherous cur­rents, storm-tossed waves, or areas of thick seaweed.
 - Withstand another creature trying to push or pull you underwa­ter or otherwise interfere with your swimming.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Dexterity
 
@@ -74,7 +74,7 @@
 - Play a stringed instrument.
 - Craft a small or detailed object.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Dexterity (Acrobatics)
 
@@ -86,7 +86,7 @@
 - Stay upright on a rocking ship's deck.
 - Perform acrobatic stunts, including dives, rolls, somersaults, and flips.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Dexterity (Sleight of Hand)
 
@@ -97,7 +97,7 @@
 - Lift a coin purse off another person.
 - Slip something out of another person's pocket.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Dexterity (Stealth)
 
@@ -107,7 +107,7 @@
 - Slip away without being noticed.
 - Sneak up on someone without being seen or heard.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Constitution
 
@@ -118,7 +118,7 @@
 - Survive without food or water.
 - Quaff an entire stein of ale in one go.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Intelligence
 
@@ -129,21 +129,21 @@
 - Recall lore about a craft or trade.
 - Win a game of skill.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Intelligence (Arcana)
 
 - Recall lore about spells, magic items, eldritch symbols, magical traditions, the planes of existence, and the inhabitants of those planes.
 - Identify or recall lore about aberrations, celestials, constructs, elementals, or fiends.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Intelligence (History)
 
 - Recall lore about historical events, legendary people, ancient kingdoms, past disputes, recent wars, and lost civilizations.
 - Identify or recall lore about dragons, giants, or humanoids.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Intelligence (Investigation)
 
@@ -154,28 +154,28 @@
 - Determine the weakest point in a tunnel that could cause it to collapse.
 - Pore through ancient scrolls in search of a hidden fragment of knowledge.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Intelligence (Nature)
 
 - Recall lore about terrain, plants and animals, the weather, and natural cycles.
 - Identify or recall lore about beasts, fey, plants, or monstrosities.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Intelligence (Religion)
 
 - Recall lore about deities, rites and prayers, religious hierarchies, holy symbols, and the practices of secret cults.
 - Identify or recall lore about oozes or undead.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Wisdom
 
 - Get a gut feeling about what course of action to follow.
 - Discern whether a seemingly dead or living creature is undead.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Wisdom (Animal-Handling)
 
@@ -184,7 +184,7 @@
 - Intuit an animal's intentions.
 - Control your mount when you attempt a risky maneuver.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Wisdom (Insight)
 
@@ -195,7 +195,7 @@
 - Predict someone's next move.
 - Glean clues from body language, speech habits, and changes in mannerisms.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Wisdom (Medicine)
 
@@ -203,7 +203,7 @@
 - Stabilize a dying companion.
 - Diagnose an illness.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Wisdom (Perception)
 
@@ -214,7 +214,7 @@
 - Hear monsters moving stealthily in the forest.
 - Spot things that are obscured or easy to miss, whether they are orcs lying in ambush on a road, thugs hiding in the shadows of an alley, or candlelight under a closed secret door.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Wisdom (Survival)
 
@@ -225,7 +225,7 @@
 - Predict the weather.
 - Avoid quicksand and other natural hazards.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Charisma
 
@@ -234,7 +234,7 @@
 - Find the best person to talk to for news, rumors, and gossip.
 - Blend into a crowd to get the sense of key topics of conversation.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Charisma (Deception)
 
@@ -247,7 +247,7 @@
 - Dull someone's suspicions with false assurances.
 - Maintain a straight face while telling a blatant lie.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Charisma (Intimidation)
 
@@ -256,13 +256,13 @@
 - Convince street thugs to back down from a confrontation.
 - Use the edge of a broken bottle to convince a sneering vizier to reconsider a decision.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Charisma (Performance)
 
 - Delight an audience with music, dance, acting, storytelling, or some other form of entertainment.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ### Ability: Charisma (Persuasion)
 
@@ -272,7 +272,7 @@
 - Negotiate peace between warring tribes.
 - Inspire a crowd of townsfolk.
 
-[(Back to Abilities)](#abilities)
+[▲ Back to Abilities](#abilities)
 
 ## Actions
 
@@ -297,7 +297,7 @@
 - [Two-Weapon Fighting](#action-two-weapon-fighting)
 - [Use an Object](#action-use-an-object)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Action: Attack
 
@@ -308,13 +308,13 @@
 - If the target isn't in the location you targeted, you automatically miss, but the DM typically just says that the attack missed, not whether you guessed the target's location correctly.
 - When a creature can't see you, you have advantage on attack rolls against it. If you are hidden (both unseen and unheard) when you make an attack, you give away your location when the attack hits or misses.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Cast a Spell
 
 - Spellcasters have access to spells and can use them to great effect in combat. Each spell has a casting time, which specifies whether the caster must use an action, a reaction, minutes, or even hours to cast the spell. Casting a spell is, therefore, not necessarily an action. Most spells do have a casting time of 1 action, so a spellcaster often uses his or her action in combat to cast such a spell.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Climb onto a Bigger Creature
 
@@ -324,14 +324,14 @@
 - The larger creature's ability to attack the smaller creature depends on the smaller creature's location, and is left to the DM's discretion.
 - The larger creature can dislodge the smaller creature as an action by knocking it off, scraping it against a wall, or grabbing and throwing it by making a Strength (Athletics) check contested by the smaller creature's Strength (Athletics) or Dexterity (Acrobatics) check. The smaller creature chooses which ability to use.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Dash
 
 - When you take the Dash action, you gain extra movement for the current turn. The increase equals your speed, after applying any modifiers. With a speed of 30 feet, for example, you can move up to 60 feet on your turn if you dash.
 - Any increase or decrease to your speed changes this additional movement by the same amount. If your speed of 30 feet is reduced to 15 feet, for instance, you can move up to 30 feet this turn if you dash.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Disarm
 
@@ -339,26 +339,26 @@
 - The attacker has disadvantage on its attack roll if the target is holding the item with two or more hands.
 - The target has advantage on its ability check if it is larger than the attacking creature, or disadvantage if it is smaller.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Disengage
 
 - If you take the Disengage action, your movement doesn't provoke opportunity attacks for the rest of the turn.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Dodge
 
 - When you take the Dodge action, you focus entirely on avoiding attacks. Until the start of your next turn, any attack roll made against you has disadvantage if you can see the attacker, and you make Dexterity saving throws with advantage.
 - You lose this benefit if you are incapacitated or if your speed drops to 0.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Escape a Grapple
 
 - A grappled creature can use its action to escape. To do so, it must succeed on a Strength (Athletics) or Dexterity (Acrobatics) check contested by the grappling creature's Strength (Athletics) check.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Grapple
 
@@ -371,14 +371,14 @@
 - You can release the target whenever you like (no action required).
 - When you move, you can drag or carry the grappled creature with you, but your speed is halved, unless the creature is two or more sizes smaller than you.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Help
 
 - You can lend your aid to another creature in the completion of a task. When you take the Help action, the creature you aid gains advantage on the next ability check it makes to perform the task you are helping with, provided that it makes the check before the start of your next turn.
 - Alternatively, you can aid a friendly creature in attacking a creature within 5 feet of you. You feint, distract the target, or in some other way team up to make your ally's attack more effective. If your ally attacks the target before your next turn, the first attack roll is made with advantage.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Hide
 
@@ -390,7 +390,7 @@
 - In combat, most creatures stay alert for signs of danger all around, so if you come out of hiding and approach a creature, it usually sees you. However, under certain circumstances, the DM might allow you to stay hidden as you approach a creature that is distracted, allowing you to gain advantage on an attack roll before you are seen.
 - When you hide, there's a chance someone will notice you even if they aren't searching. To determine whether such a creature notices you, the DM compares your Dexterity (Stealth) check with that creature's passive Wisdom (Perception) score.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Identify a Spell
 
@@ -398,7 +398,7 @@
 - If the character perceived the casting, the spell's effect, or both, the character can make an Intelligence (Arcana) check with the reaction or action. The DC equals 15 + the spell's level.
 - If the spell is cast as a class spell and the character is a member of that class, the check is made with advantage. Some spells aren't associated with any class when they're cast, such as when a monster uses its Innate Spellcasting trait.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Opportunity Attack
 
@@ -408,7 +408,7 @@
 - You can avoid provoking an opportunity attack by taking the Disengage action.
 - You also don't provoke an opportunity attack when you teleport or when someone or something moves you without using your movement, action, or reaction.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Overrun
 
@@ -417,7 +417,7 @@
 - The creature attempting the overrun has advantage on this check if it is larger than the hostile creature, or disadvantage if it is smaller.
 - If the mover wins the contest, it can move through the hostile creature's space once this turn.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Ready
 
@@ -426,13 +426,13 @@
 - When the trigger occurs, you can either take your reaction right after the trigger finishes or ignore the trigger.
 - When you ready a spell, you cast it as normal but hold its energy, which you release with your reaction when the trigger occurs. To be readied, a spell must have a casting time of 1 action, and holding onto the spell's magic requires concentration. If your concentration is broken, the spell dissipates without taking effect.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Search
 
 - When you take the Search action, you devote your attention to finding something. Depending on the nature of your search, the DM might have you make a Wisdom (Perception) check or an Intelligence (Investigation) check.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Shove a Creature
 
@@ -444,7 +444,7 @@
 - If you succeed, you either knock the target prone or push it 5 feet away from you.
 - You can attempt to shove the target aside rather than away. You have disadvantage on your Strength (Athletics) check when you do so. If you succeed, you move the target 5 feet to a different space within your reach.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Tumble
 
@@ -452,7 +452,7 @@
 - As an action or a bonus action, you can make a Dexterity (Acrobatics) check contested by the hostile creature's Dexterity (Acrobatics) check.
 - If you win the contest, you can move through the hostile creature's space once this turn.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Two-Weapon Fighting
 
@@ -460,14 +460,14 @@
 - You don't add your ability modifier to the damage of the bonus attack, unless that modifier is negative.
 - If either weapon has the thrown property, you can throw the weapon, instead of making a melee attack with it.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ### Action: Use an Object
 
 - You can interact with one object or feature of the environment for free, during either your move or your action. For example, you can open a door during your move as you stride toward a foe, or you can draw your weapon as part of the same action you use to attack.
 - If you want to interact with a second object, you need to use your action. Some magic items and other special objects always require an action to use, as stated in their descriptions.
 
-[(Back to Actions)](#actions)
+[▲ Back to Actions](#actions)
 
 ## Conditions
 
@@ -489,27 +489,27 @@
 - [Suffocating](#condition-suffocating)
 - [Unconscious](#condition-unconscious)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Condition: Blinded
 
 - A blinded creature can't see and automatically fails any ability check that requires sight.
 - Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Charmed
 
 - A charmed creature can't attack the charmer or target the charmer with harmful abilities or magical effects.
 - The charmer has advantage on any ability check to interact socially with the creature.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Deafened
 
 - A deafened creature can't hear and automatically fails any ability check that requires hearing.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Exhaustion
 
@@ -528,14 +528,14 @@
 - Whenever you end a 24-hour period without finishing a long rest, you must succeed on a DC 10 Constitution saving throw or suffer one level of exhaustion. It becomes harder to fight off exhaustion if you stay awake for multiple days. After the first 24 hours, the DC increases by 5 for each consecutive 24-hour period without a long rest. The DC resets to 10 when you finish a long rest.
 - Also, being raised from the dead reduces a creature's exhaustion level by 1.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Frightened
 
 - A frightened creature has disadvantage on ability checks and attack rolls while the source of its fear is within line of sight.
 - The creature can't willingly move closer to the source of its fear.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Grappled
 
@@ -543,20 +543,20 @@
 - The condition ends if the grappler is incapacitated.
 - The condition also ends if an effect removes the grappled creature from the reach of the grappler or grappling effect.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Incapacitated
 
 - An incapacitated creature can't take actions or reactions.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Invisible
 
 - An invisible creature is impossible to see without the aid of magic or a special sense. For the purpose of hiding, the creature is heavily obscured. The crea­ture's location can be detected by any noise it makes or any tracks it leaves.
 - Attack rolls against the creature have disadvantage, and the creature's attack rolls have advantage.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Paralyzed
 
@@ -565,7 +565,7 @@
 - Attack rolls against the creature have advantage.
 - Any attack that hits the creature is a critical hit if the attacker is within 5 feet of the creature.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Petrified
 
@@ -576,13 +576,13 @@
 - The creature has resistance to all damage.
 - The creature is immune to poison and disease, although a poison or disease already in its system is suspended, not neutralized.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Poisoned
 
 - A poisoned creature has disadvantage on attack rolls and ability checks.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Prone
 
@@ -590,7 +590,7 @@
 - The creature has disadvantage on attack rolls.
 - An attack roll against the creature has advantage if the attacker is within 5 feet of the creature. Otherwise, the attack roll has disadvantage.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Restrained
 
@@ -598,7 +598,7 @@
 - Attack rolls against the creature have advantage, and the creature's attack rolls have disadvantage.
 - The creature has disadvantage on Dexterity saving throws.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Squeezing
 
@@ -606,7 +606,7 @@
 - While squeezing through a space, a creature must spend 1 extra foot for every foot it moves there, and it has disadvantage on attack rolls and Dexterity saving throws.
 - Attack rolls against the creature have advantage while it's in the smaller space.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Stunned
 
@@ -614,14 +614,14 @@
 - The creature automatically fails Strength and Dexterity saving throws.
 - Attack rolls against the creature have advantage.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Suffocating
 
 - A creature can hold its breath for a number of minutes equal to 1 + its Constitution modifier (minimum of 30 seconds).
 - When a creature runs out of breath or is choking, it can survive for a number of rounds equal to its Consti­tution modifier (minimum of 1 round). At the start of its next turn, it drops to 0 hit points and is dying, and it can't regain hit points or be stabilized until it can breathe again.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ### Condition: Unconscious
 
@@ -631,7 +631,7 @@
 - Attack rolls against the creature have advantage.
 - Any attack that hits the creature is a criti­cal hit if the attacker is within 5 feet of the creature.
 
-[(Back to Conditions)](#conditions)
+[▲ Back to Conditions](#conditions)
 
 ## Circumstances
 
@@ -643,7 +643,7 @@
 - [Mounted Combat](#circumstance-mounted-combat)
 - [Underwater Combat](#circumstance-underwater-combat)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Circumstance: Resting
 
@@ -652,7 +652,7 @@
 - Whenever you end a 24-hour period without finishing a long rest, you must succeed on a DC 10 Constitution saving throw or suffer one level of exhaustion. After the first 24 hours, the DC increases by 5 for each consecutive 24-hour period without a long rest. The DC resets to 10 when you finish a long rest.
 - Elves and warforged do not need to remove their armor during their Trance and Sentry's Rest, respectively.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ### Circumstance: Jumping
 
@@ -663,7 +663,7 @@
 - When you make a high jump, you can extend your arms half your height above yourself during a high jump. Thus, you can reach above you a distance equal to the height of the jump plus 1½ times your height.
 - In some circumstances, your DM might allow you to make a Strength (Athletics) check to jump higher or further than you normally can.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ### Circumstance: Falling
 
@@ -676,7 +676,7 @@
 - A creature that falls into water or another liquid can use its reaction to make a DC 15 Strength (Athlet­ics) or Dexterity (Acrobatics) check to hit the surface head or feet first. On a successful check, any dam­age resulting from the fall is halved.
 - If a creature falls into the space of a second creature and neither of them is Tiny, the second creature must succeed on a DC 15 Dexterity saving throw or be impacted by the falling creature, and any damage resulting from the fall is divided evenly between them. The impacted creature is also knocked prone, unless it is two or more sizes larger than the fall­ ing creature.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ### Circumstance: Cover
 
@@ -686,7 +686,7 @@
 - A target with three-quarters cover has a +5 bonus to AC and Dexterity saving throws. A target has three­-quarters cover if about three-quarters of it is covered by an obstacle. The obstacle might be a portcullis, an arrow slit, or a thick tree trunk.
 - A target with total cover can't be targeted directly by an attack or a spell, although some spells can reach such a target by including it in an area of effect. A target has total cover if it is completely concealed by an obstacle.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ### Circumstance: Concealment and Light
 
@@ -696,7 +696,7 @@
 - Darkness creates a heavily obscured area. Charac­ters face darkness outdoors at night (even most moonlit nights), within the confines of an unlit dungeon or a sub­terranean vault, or in an area of magical darkness.
 - A heavily obscured area such as darkness, opaque fog, or dense foliage blocks vision entirely. A creature effectively suffers from the blinded condition when trying to see something in that area.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ### Circumstance: Mounted Combat
 
@@ -716,7 +716,7 @@
   - An independent mount retains its place in the initiative order.
   - Bearing a rider puts no restrictions on the actions the mount can take, and it moves and acts as it wishes. It might flee from combat, rush to attack and devour a badly injured foe, or otherwise act against your wishes.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ### Circumstance: Underwater Combat
 
@@ -724,7 +724,7 @@
 - A ranged weapon attack automatically misses a target beyond the weapon's normal range. Even against a target within normal range, the attack roll has disadvantage unless the weapon is a crossbow, a net, or a thrown javelin, spear, trident, or dart.
 - Creatures and objects that are fully immersed in water have resistance to fire damage.
 
-[(Back to Circumstances)](#circumstances)
+[▲ Back to Circumstances](#circumstances)
 
 ## Wild Shape and Polymorph Beasts
 
@@ -736,7 +736,7 @@
 - [CR 2](#wild-shape-and-polymorph-beasts-challenge-rating-2)
 - [CR 3+](#wild-shape-and-polymorph-beasts-challenge-rating-3)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 The following tables list all beasts (excluding swarms of beasts). The druid's Wild Shape feature and the Polymorph spell can be used to transform into these beasts.
 
@@ -748,8 +748,8 @@ Abbreviations:
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating 0
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR 0 | Baboon (climb) | Small | MM 318 |
 | CR 0 | Badger (burrow) | Tiny | MM 318 |
 | CR 0 | Bat (fly) | Tiny | MM 318 |
@@ -776,12 +776,12 @@ Abbreviations:
 | CR 0 | Vulture (fly) | Med. | MM 339 |
 | CR 0 | Weasel | Tiny | MM 340 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating ⅛
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR ⅛ | Camel | Large | MM 320 |
 | CR ⅛ | Crab, giant (swim) | Med. | MM 324 |
 | CR ⅛ | Dolphin (swim) | Med. | Volo 208 |
@@ -795,12 +795,12 @@ Abbreviations:
 | CR ⅛ | Stirge (fly) | Tiny | MM 284 |
 | CR ⅛ | Weasel, giant | Med. | MM 329 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating ¼
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR ¼ | Axe beak | Large | MM 317 |
 | CR ¼ | Badger, giant (burrow) | Med. | MM 323 |
 | CR ¼ | Bat, giant (fly) | Large | MM 323 |
@@ -827,12 +827,12 @@ Abbreviations:
 | CR ¼ | Spider, wolf, giant (climb) | Med. | MM 330 |
 | CR ¼ | Wolf | Med. | MM 341 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating ½
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR ½ | Ape (climb) | Med. | MM 317 |
 | CR ½ | Bear, black (climb) | Med. | MM 318 |
 | CR ½ | Crocodile (swim) | Large | MM 320 |
@@ -842,12 +842,12 @@ Abbreviations:
 | CR ½ | Warhorse | Large | MM 340 |
 | CR ½ | Wasp, giant (fly) | Med. | MM 329 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating 1
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR 1 | Bear, brown (climb) | Large | MM 319 |
 | CR 1 | Dinosaur, clawfoot | Med. | Eber 289 |
 | CR 1 | Dinosaur, deinonychus | Med. | Volo 139 |
@@ -861,12 +861,12 @@ Abbreviations:
 | CR 1 | Vulture, giant (fly) | Large | MM 329 |
 | CR 1 | Wolf, dire | Large | MM 321 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating 2
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR 2 | Aurochs | Large | Volo 207 |
 | CR 2 | Bear, cave (swim) | Large | MM 334 |
 | CR 2 | Bear, polar (swim) | Large | MM 334 |
@@ -880,12 +880,12 @@ Abbreviations:
 | CR 2 | Snake, constrictor, giant (swim) | Huge | MM 324 |
 | CR 2 | Tiger, saber-toothed | Large | MM 336 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)
 
 ### Wild Shape and Polymorph Beasts: Challenge Rating 3+
 
-|  CR   | Name | Size | Source |
-| :---: | :--- | :--- | -----: |
+| CR | Name | Size | Source |
+| :---: | :--- | :--- | ---: |
 | CR 3 | Dinosaur, ankylosaurus | Huge | MM 79 |
 | CR 3 | Killer whale (swim) | Huge | MM 331 |
 | CR 3 | Scorpion, giant | Large | MM 327 |
@@ -899,4 +899,4 @@ Abbreviations:
 | CR 7 | Ape, giant (climb) | Huge | MM 323 |
 | CR 8 | Dinosaur, tyrannosaurus rex | Huge | MM 80 |
 
-[(Back to Wild Shape and Polymorph Beasts)](#wild-shape-and-polymorph-beasts)
+[▲ Back to Wild Shape and Polymorph Beasts](#wild-shape-and-polymorph-beasts)

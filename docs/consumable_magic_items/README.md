@@ -7,7 +7,7 @@
 - [Miscellaneous](#miscellaneous)
 - [All Consumable Magic Items by Cost](#all-consumable-magic-items-by-cost)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 Magic items with a listed cost can be purchased at that cost and sold at half that cost. Magic items without a listed cost cannot be purchased or sold. All costs are listed in gold pieces (gp). Always check with your Game Master before buying or selling magic items.
 
@@ -43,7 +43,7 @@ Once magical ammunition hits a target, it becomes nonmagical.
 | Arrow of slaying (each)                             |     600 gp |  1/20 lb |  DMG 152 |
 | Crossbow bolt of slaying (each)                     |     600 gp | 1½/20 lb |  DMG 152 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Potions
 
@@ -92,7 +92,7 @@ Once magical ammunition hits a target, it becomes nonmagical.
 | Potion of cloud giant strength                      |  30,000 gp |   ½ lb   |  DMG 187 |
 | Potion of storm giant strength                      |  60,000 gp |   ½ lb   |  DMG 187 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Spell Scrolls
 
@@ -117,7 +117,7 @@ Spell scrolls normally need to be carried in scroll cases that can each contain 
 | Spell scroll 8th-level |    100,000 gp |     50,000 gp | 160 work days |  ¼ lb  |   18    |     +10      | DMG 200 |
 | Spell scroll 9th-level |    500,000 gp |    250,000 gp | 240 work days |  ¼ lb  |   19    |     +11      | DMG 200 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Tattoos
 
@@ -142,7 +142,7 @@ Once a spellwrought tattoo is on your skin, you can cast its spell, requiring no
 | Spellwrought tattoo 4th-level | 10,000 gp |   –    |   15    |      +7      | TCoE 135 |
 | Spellwrought tattoo 5th-level | 20,000 gp |   –    |   17    |      +9      | TCoE 135 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## Miscellaneous
 
@@ -185,7 +185,7 @@ Once a spellwrought tattoo is on your skin, you can cast its spell, requiring no
 | Candle of invocation (attunement)                   | 300,000 gp |    –     |  DMG 157 |
 | Deck of many things                                 | 700,000 gp |    –     |  DMG 162 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ## All Consumable Magic Items by Cost
 
@@ -305,4 +305,4 @@ Once a spellwrought tattoo is on your skin, you can cast its spell, requiring no
 | Spell scroll 9th-level                              | 500,000 gp |   ¼ lb   |  DMG 200 |
 | Deck of many things                                 | 700,000 gp |    –     |  DMG 162 |
 
-[(Back to Top)](#)
+[▲ Back to Top](#)

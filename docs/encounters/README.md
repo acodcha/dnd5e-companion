@@ -10,7 +10,7 @@
 - **[8 Player Characters](#8-player-characters):** [1 Encounter per Day](#8-player-characters-1-encounter-per-day), [2 Encounters per Day](#8-player-characters-2-encounters-per-day), [3 Encounters per Day](#8-player-characters-3-encounters-per-day), [4 Encounters per Day](#8-player-characters-4-encounters-per-day)
 - **[Encounter Calculator](#encounter-calculator):** [Experience Adjustment Factor](#encounter-calculator-experience-adjustment-factor), [Adjusted Experience per Player Character](#encounter-calculator-adjusted-experience-per-player-character)
 
-[(Back to Main Page)](../../#)
+[◀ Back to Main Page](../../#)
 
 The following tables are used to design combat encounters of appropriate difficulty for a well-optimized adventuring party. The tables make the following assumptions:
 
@@ -32,7 +32,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#1-player-character-3-encounters-per-day)
 - [4 Encounters per Day](#1-player-character-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 1 Player Character: 1 Encounter per Day
 
@@ -62,7 +62,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 20 × 1 , CR 13 × 2 , CR 9 × 3 , CR 8 × 4 , CR 7 × 5 , CR 6 × 6 , CR 5 × 7 , CR 4 × 10 , CR 3 × 15 |
 | 20th+3 | CR 20 × 1 , CR 13 × 2 , CR 10 × 3 , CR 8 × 4 , CR 7 × 5 , CR 6 × 6 , CR 5 × 8 , CR 4 × 12 , CR 3 × 17 |
 
-[(Back to 1 Player Character)](#1-player-character)
+[▲ Back to 1 Player Character](#1-player-character)
 
 ### 1 Player Character: 2 Encounters per Day
 
@@ -92,7 +92,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 18 × 1 , CR 11 × 2 , CR 9 × 3 , CR 7 × 4 , CR 6 × 5 , CR 5 × 6 , CR 4 × 9 , CR 3 × 13 , CR 2 × 19 |
 | 20th+3 | CR 19 × 1 , CR 12 × 2 , CR 9 × 3 , CR 8 × 4 , CR 7 × 5 , CR 6 × 6 , CR 5 × 7 , CR 4 × 10 , CR 3 × 14 , CR 2 × 20 |
 
-[(Back to 1 Player Character)](#1-player-character)
+[▲ Back to 1 Player Character](#1-player-character)
 
 ### 1 Player Character: 3 Encounters per Day
 
@@ -122,7 +122,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 17 × 1 , CR 10 × 2 , CR 8 × 3 , CR 6 × 4 , CR 5 × 5 , CR 4 × 8 , CR 3 × 11 , CR 2 × 16 |
 | 20th+3 | CR 17 × 1 , CR 11 × 2 , CR 8 × 3 , CR 7 × 4 , CR 6 × 5 , CR 5 × 6 , CR 4 × 8 , CR 3 × 12 , CR 2 × 17 |
 
-[(Back to 1 Player Character)](#1-player-character)
+[▲ Back to 1 Player Character](#1-player-character)
 
 ### 1 Player Character: 4 Encounters per Day
 
@@ -152,7 +152,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 15 × 1 , CR 9 × 2 , CR 7 × 3 , CR 5 × 4 , CR 4 × 6 , CR 3 × 9 , CR 2 × 12 |
 | 20th+3 | CR 16 × 1 , CR 9 × 2 , CR 7 × 3 , CR 6 × 4 , CR 5 × 5 , CR 4 × 7 , CR 3 × 9 , CR 2 × 14 |
 
-[(Back to 1 Player Character)](#1-player-character)
+[▲ Back to 1 Player Character](#1-player-character)
 
 ## 2 Player Characters
 
@@ -161,7 +161,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#2-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#2-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 2 Player Characters: 1 Encounter per Day
 
@@ -191,7 +191,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 25 × 1 , CR 20 × 2 , CR 16 × 3 , CR 13 × 4 , CR 11 × 5 , CR 10 × 6 , CR 9 × 7 , CR 8 × 8 , CR 7 × 10 , CR 6 × 12 , CR 5 × 15 |
 | 20th+3 | CR 25 × 1 , CR 20 × 2 , CR 16 × 3 , CR 13 × 4 , CR 12 × 5 , CR 10 × 6 , CR 9 × 7 , CR 8 × 9 , CR 7 × 11 , CR 6 × 13 , CR 5 × 16 |
 
-[(Back to 2 Player Characters)](#2-player-characters)
+[▲ Back to 2 Player Characters](#2-player-characters)
 
 ### 2 Player Characters: 2 Encounters per Day
 
@@ -221,7 +221,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 24 × 1 , CR 18 × 2 , CR 14 × 3 , CR 12 × 4 , CR 10 × 5 , CR 9 × 6 , CR 8 × 7 , CR 7 × 9 , CR 6 × 10 , CR 5 × 13 , CR 4 × 19 |
 | 20th+3 | CR 24 × 1 , CR 19 × 2 , CR 15 × 3 , CR 12 × 4 , CR 11 × 5 , CR 9 × 6 , CR 8 × 7 , CR 7 × 9 , CR 6 × 11 , CR 5 × 14 , CR 4 × 20 |
 
-[(Back to 2 Player Characters)](#2-player-characters)
+[▲ Back to 2 Player Characters](#2-player-characters)
 
 ### 2 Player Characters: 3 Encounters per Day
 
@@ -251,7 +251,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 23 × 1 , CR 17 × 2 , CR 13 × 3 , CR 10 × 4 , CR 9 × 5 , CR 8 × 6 , CR 7 × 7 , CR 6 × 9 , CR 5 × 10 , CR 4 × 16 |
 | 20th+3 | CR 23 × 1 , CR 17 × 2 , CR 13 × 3 , CR 11 × 4 , CR 9 × 5 , CR 8 × 6 , CR 7 × 8 , CR 6 × 10 , CR 5 × 12 , CR 4 × 17 |
 
-[(Back to 2 Player Characters)](#2-player-characters)
+[▲ Back to 2 Player Characters](#2-player-characters)
 
 ### 2 Player Characters: 4 Encounters per Day
 
@@ -281,7 +281,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 21 × 1 , CR 15 × 2 , CR 11 × 3 , CR 9 × 4 , CR 8 × 5 , CR 7 × 6 , CR 6 × 7 , CR 5 × 8 , CR 4 × 12 , CR 3 × 18 |
 | 20th+3 | CR 22 × 1 , CR 15 × 2 , CR 12 × 3 , CR 9 × 4 , CR 8 × 5 , CR 7 × 6 , CR 6 × 8 , CR 5 × 9 , CR 4 × 14 , CR 3 × 20 |
 
-[(Back to 2 Player Characters)](#2-player-characters)
+[▲ Back to 2 Player Characters](#2-player-characters)
 
 ## 3 Player Characters
 
@@ -290,7 +290,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#3-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#3-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 3 Player Characters: 1 Encounter per Day
 
@@ -320,7 +320,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 29 × 1 , CR 22 × 2 , CR 20 × 3 , CR 17 × 4 , CR 15 × 5 , CR 13 × 6 , CR 12 × 7 , CR 11 × 8 , CR 10 × 9 , CR 9 × 10 , CR 8 × 12 |
 | 20th+3 | CR 30 × 1 , CR 23 × 2 , CR 20 × 3 , CR 17 × 4 , CR 16 × 5 , CR 14 × 6 , CR 12 × 7 , CR 11 × 8 , CR 10 × 10 , CR 9 × 11 , CR 8 × 13 |
 
-[(Back to 3 Player Characters)](#3-player-characters)
+[▲ Back to 3 Player Characters](#3-player-characters)
 
 ### 3 Player Characters: 2 Encounters per Day
 
@@ -350,7 +350,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 28 × 1 , CR 22 × 2 , CR 18 × 3 , CR 16 × 4 , CR 13 × 5 , CR 12 × 6 , CR 11 × 7 , CR 10 × 8 , CR 9 × 9 , CR 8 × 11 , CR 7 × 13 |
 | 20th+3 | CR 29 × 1 , CR 22 × 2 , CR 20 × 3 , CR 16 × 4 , CR 14 × 5 , CR 12 × 6 , CR 11 × 7 , CR 10 × 8 , CR 9 × 10 , CR 8 × 12 , CR 7 × 15 |
 
-[(Back to 3 Player Characters)](#3-player-characters)
+[▲ Back to 3 Player Characters](#3-player-characters)
 
 ### 3 Player Characters: 3 Encounters per Day
 
@@ -380,7 +380,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 26 × 1 , CR 21 × 2 , CR 17 × 3 , CR 14 × 4 , CR 12 × 5 , CR 10 × 6 , CR 9 × 7 , CR 8 × 9 , CR 7 × 11 , CR 6 × 13 , CR 5 × 16 |
 | 20th+3 | CR 27 × 1 , CR 21 × 2 , CR 17 × 3 , CR 15 × 4 , CR 13 × 5 , CR 11 × 6 , CR 10 × 7 , CR 9 × 8 , CR 8 × 10 , CR 7 × 12 , CR 6 × 15 |
 
-[(Back to 3 Player Characters)](#3-player-characters)
+[▲ Back to 3 Player Characters](#3-player-characters)
 
 ### 3 Player Characters: 4 Encounters per Day
 
@@ -410,7 +410,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 25 × 1 , CR 19 × 2 , CR 15 × 3 , CR 12 × 4 , CR 10 × 5 , CR 9 × 6 , CR 8 × 7 , CR 7 × 9 , CR 6 × 11 , CR 5 × 13 , CR 4 × 19 |
 | 20th+3 | CR 25 × 1 , CR 20 × 2 , CR 16 × 3 , CR 13 × 4 , CR 11 × 5 , CR 9 × 6 , CR 8 × 8 , CR 7 × 10 , CR 6 × 12 , CR 5 × 14 , CR 4 × 20 |
 
-[(Back to 3 Player Characters)](#3-player-characters)
+[▲ Back to 3 Player Characters](#3-player-characters)
 
 ## 4 Player Characters
 
@@ -419,7 +419,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#4-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#4-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 4 Player Characters: 1 Encounter per Day
 
@@ -449,7 +449,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 25 × 2 , CR 22 × 3 , CR 20 × 4 , CR 17 × 5 , CR 16 × 6 , CR 14 × 7 , CR 13 × 8 , CR 12 × 9 , CR 11 × 10 , CR 10 × 12 , CR 9 × 14 |
 | 20th+3 | CR 25 × 2 , CR 22 × 3 , CR 20 × 4 , CR 19 × 5 , CR 17 × 6 , CR 15 × 7 , CR 14 × 8 , CR 13 × 9 , CR 12 × 10 , CR 11 × 11 , CR 10 × 13 |
 
-[(Back to 4 Player Characters)](#4-player-characters)
+[▲ Back to 4 Player Characters](#4-player-characters)
 
 ### 4 Player Characters: 2 Encounters per Day
 
@@ -479,7 +479,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 24 × 2 , CR 21 × 3 , CR 19 × 4 , CR 16 × 5 , CR 15 × 6 , CR 13 × 7 , CR 12 × 8 , CR 11 × 9 , CR 10 × 11 , CR 9 × 12 , CR 8 × 15 |
 | 20th+3 | CR 24 × 2 , CR 21 × 3 , CR 20 × 4 , CR 17 × 5 , CR 15 × 6 , CR 14 × 7 , CR 13 × 8 , CR 12 × 9 , CR 11 × 10 , CR 10 × 12 , CR 9 × 13 |
 
-[(Back to 4 Player Characters)](#4-player-characters)
+[▲ Back to 4 Player Characters](#4-player-characters)
 
 ### 4 Player Characters: 3 Encounters per Day
 
@@ -509,7 +509,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 30 × 1 , CR 23 × 2 , CR 20 × 3 , CR 17 × 4 , CR 15 × 5 , CR 13 × 6 , CR 12 × 7 , CR 11 × 8 , CR 10 × 9 , CR 9 × 10 , CR 8 × 12 |
 | 20th+3 | CR 30 × 1 , CR 23 × 2 , CR 20 × 3 , CR 18 × 4 , CR 16 × 5 , CR 14 × 6 , CR 12 × 7 , CR 11 × 8 , CR 10 × 10 , CR 9 × 11 , CR 8 × 13 |
 
-[(Back to 4 Player Characters)](#4-player-characters)
+[▲ Back to 4 Player Characters](#4-player-characters)
 
 ### 4 Player Characters: 4 Encounters per Day
 
@@ -539,7 +539,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 27 × 1 , CR 21 × 2 , CR 18 × 3 , CR 15 × 4 , CR 13 × 5 , CR 11 × 6 , CR 10 × 7 , CR 9 × 8 , CR 8 × 10 , CR 7 × 12 , CR 6 × 15 |
 | 20th+3 | CR 28 × 1 , CR 22 × 2 , CR 19 × 3 , CR 16 × 4 , CR 13 × 5 , CR 12 × 6 , CR 11 × 7 , CR 10 × 8 , CR 9 × 9 , CR 8 × 11 , CR 7 × 13 |
 
-[(Back to 4 Player Characters)](#4-player-characters)
+[▲ Back to 4 Player Characters](#4-player-characters)
 
 ## 5 Player Characters
 
@@ -548,7 +548,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#5-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#5-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 5 Player Characters: 1 Encounter per Day
 
@@ -578,7 +578,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 27 × 2 , CR 24 × 3 , CR 22 × 4 , CR 20 × 5 , CR 19 × 6 , CR 17 × 7 , CR 16 × 8 , CR 15 × 9 , CR 13 × 10 , CR 12 × 12 , CR 11 × 13 |
 | 20th+3 | CR 28 × 2 , CR 24 × 3 , CR 22 × 4 , CR 21 × 5 , CR 20 × 6 , CR 18 × 7 , CR 16 × 8 , CR 15 × 9 , CR 14 × 10 , CR 13 × 11 , CR 12 × 13 |
 
-[(Back to 5 Player Characters)](#5-player-characters)
+[▲ Back to 5 Player Characters](#5-player-characters)
 
 ### 5 Player Characters: 2 Encounters per Day
 
@@ -608,7 +608,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 26 × 2 , CR 23 × 3 , CR 21 × 4 , CR 19 × 5 , CR 17 × 6 , CR 16 × 7 , CR 14 × 8 , CR 13 × 9 , CR 12 × 10 , CR 11 × 12 , CR 10 × 14 |
 | 20th+3 | CR 27 × 2 , CR 23 × 3 , CR 21 × 4 , CR 20 × 5 , CR 18 × 6 , CR 16 × 7 , CR 15 × 8 , CR 14 × 9 , CR 13 × 10 , CR 12 × 11 , CR 11 × 13 |
 
-[(Back to 5 Player Characters)](#5-player-characters)
+[▲ Back to 5 Player Characters](#5-player-characters)
 
 ### 5 Player Characters: 3 Encounters per Day
 
@@ -638,7 +638,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 25 × 2 , CR 22 × 3 , CR 20 × 4 , CR 17 × 5 , CR 15 × 6 , CR 14 × 7 , CR 13 × 8 , CR 12 × 9 , CR 11 × 10 , CR 10 × 11 , CR 9 × 13 |
 | 20th+3 | CR 25 × 2 , CR 22 × 3 , CR 20 × 4 , CR 18 × 5 , CR 16 × 6 , CR 15 × 7 , CR 14 × 8 , CR 13 × 8 , CR 12 × 10 , CR 11 × 11 , CR 10 × 12 |
 
-[(Back to 5 Player Characters)](#5-player-characters)
+[▲ Back to 5 Player Characters](#5-player-characters)
 
 ### 5 Player Characters: 4 Encounters per Day
 
@@ -668,7 +668,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 23 × 2 , CR 20 × 3 , CR 17 × 4 , CR 15 × 5 , CR 13 × 6 , CR 12 × 7 , CR 11 × 8 , CR 10 × 9 , CR 9 × 10 , CR 8 × 13 , CR 7 × 16 |
 | 20th+3 | CR 24 × 2 , CR 21 × 3 , CR 18 × 4 , CR 16 × 5 , CR 14 × 6 , CR 13 × 7 , CR 12 × 8 , CR 11 × 9 , CR 10 × 10 , CR 9 × 11 , CR 8 × 14 |
 
-[(Back to 5 Player Characters)](#5-player-characters)
+[▲ Back to 5 Player Characters](#5-player-characters)
 
 ## 6 Player Characters
 
@@ -677,7 +677,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#6-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#6-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 6 Player Characters: 1 Encounter per Day
 
@@ -707,7 +707,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 30 × 2 , CR 25 × 3 , CR 23 × 4 , CR 21 × 5 , CR 20 × 6 , CR 19 × 7 , CR 17 × 8 , CR 16 × 9 , CR 15 × 11 , CR 14 × 12 , CR 13 × 13 |
 | 20th+3 | CR 26 × 3 , CR 24 × 4 , CR 22 × 5 , CR 21 × 6 , CR 20 × 7 , CR 19 × 8 , CR 17 × 9 , CR 16 × 10 , CR 15 × 12 , CR 14 × 13 , CR 13 × 14 |
 
-[(Back to 6 Player Characters)](#6-player-characters)
+[▲ Back to 6 Player Characters](#6-player-characters)
 
 ### 6 Player Characters: 2 Encounters per Day
 
@@ -737,7 +737,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 29 × 2 , CR 24 × 3 , CR 22 × 4 , CR 21 × 5 , CR 20 × 6 , CR 17 × 7 , CR 16 × 8 , CR 15 × 9 , CR 14 × 10 , CR 13 × 11 , CR 12 × 13 |
 | 20th+3 | CR 30 × 2 , CR 25 × 3 , CR 23 × 4 , CR 21 × 5 , CR 20 × 6 , CR 19 × 7 , CR 17 × 8 , CR 16 × 9 , CR 15 × 10 , CR 14 × 11 , CR 13 × 12 |
 
-[(Back to 6 Player Characters)](#6-player-characters)
+[▲ Back to 6 Player Characters](#6-player-characters)
 
 ### 6 Player Characters: 3 Encounters per Day
 
@@ -767,7 +767,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 27 × 2 , CR 23 × 3 , CR 21 × 4 , CR 20 × 5 , CR 17 × 6 , CR 16 × 7 , CR 15 × 8 , CR 14 × 9 , CR 13 × 9 , CR 12 × 11 , CR 11 × 12 |
 | 20th+3 | CR 28 × 2 , CR 24 × 3 , CR 22 × 4 , CR 20 × 5 , CR 19 × 6 , CR 17 × 7 , CR 16 × 8 , CR 14 × 9 , CR 13 × 10 , CR 12 × 12 , CR 11 × 13 |
 
-[(Back to 6 Player Characters)](#6-player-characters)
+[▲ Back to 6 Player Characters](#6-player-characters)
 
 ### 6 Player Characters: 4 Encounters per Day
 
@@ -797,7 +797,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 25 × 2 , CR 22 × 3 , CR 20 × 4 , CR 17 × 5 , CR 16 × 6 , CR 14 × 7 , CR 13 × 8 , CR 12 × 9 , CR 11 × 10 , CR 10 × 11 , CR 9 × 13 |
 | 20th+3 | CR 26 × 2 , CR 22 × 3 , CR 20 × 4 , CR 18 × 5 , CR 16 × 6 , CR 15 × 7 , CR 14 × 8 , CR 13 × 8 , CR 12 × 9 , CR 11 × 11 , CR 10 × 12 |
 
-[(Back to 6 Player Characters)](#6-player-characters)
+[▲ Back to 6 Player Characters](#6-player-characters)
 
 ## 7 Player Characters
 
@@ -806,7 +806,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#7-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#7-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 7 Player Characters: 1 Encounter per Day
 
@@ -836,7 +836,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 27 × 3 , CR 24 × 4 , CR 23 × 5 , CR 21 × 6 , CR 21 × 7 , CR 20 × 8 , CR 18 × 9 , CR 17 × 10 , CR 16 × 11 , CR 15 × 13 , CR 14 × 14 |
 | 20th+3 | CR 28 × 3 , CR 25 × 4 , CR 23 × 5 , CR 22 × 6 , CR 21 × 7 , CR 20 × 8 , CR 19 × 9 , CR 18 × 10 , CR 17 × 11 , CR 16 × 12 , CR 15 × 14 |
 
-[(Back to 7 Player Characters)](#7-player-characters)
+[▲ Back to 7 Player Characters](#7-player-characters)
 
 ### 7 Player Characters: 2 Encounters per Day
 
@@ -866,7 +866,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 30 × 2 , CR 26 × 3 , CR 23 × 4 , CR 22 × 5 , CR 21 × 6 , CR 20 × 7 , CR 18 × 8 , CR 17 × 9 , CR 16 × 10 , CR 15 × 11 , CR 14 × 12 |
 | 20th+3 | CR 26 × 3 , CR 24 × 4 , CR 22 × 5 , CR 21 × 6 , CR 20 × 7 , CR 19 × 8 , CR 18 × 9 , CR 17 × 10 , CR 16 × 11 , CR 15 × 12 , CR 14 × 13 |
 
-[(Back to 7 Player Characters)](#7-player-characters)
+[▲ Back to 7 Player Characters](#7-player-characters)
 
 ### 7 Player Characters: 3 Encounters per Day
 
@@ -896,7 +896,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 29 × 2 , CR 25 × 3 , CR 22 × 4 , CR 21 × 5 , CR 20 × 6 , CR 18 × 7 , CR 16 × 8 , CR 15 × 9 , CR 14 × 10 , CR 13 × 11 , CR 12 × 13 |
 | 20th+3 | CR 30 × 2 , CR 25 × 3 , CR 23 × 4 , CR 21 × 5 , CR 20 × 6 , CR 19 × 7 , CR 17 × 8 , CR 16 × 9 , CR 15 × 10 , CR 14 × 11 , CR 13 × 12 |
 
-[(Back to 7 Player Characters)](#7-player-characters)
+[▲ Back to 7 Player Characters](#7-player-characters)
 
 ### 7 Player Characters: 4 Encounters per Day
 
@@ -926,7 +926,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 27 × 2 , CR 23 × 3 , CR 21 × 4 , CR 19 × 5 , CR 17 × 6 , CR 16 × 7 , CR 15 × 8 , CR 13 × 9 , CR 12 × 10 , CR 11 × 12 , CR 10 × 13 |
 | 20th+3 | CR 28 × 2 , CR 24 × 3 , CR 22 × 4 , CR 20 × 5 , CR 18 × 6 , CR 16 × 7 , CR 15 × 8 , CR 14 × 9 , CR 13 × 10 , CR 12 × 11 , CR 11 × 13 |
 
-[(Back to 7 Player Characters)](#7-player-characters)
+[▲ Back to 7 Player Characters](#7-player-characters)
 
 ## 8 Player Characters
 
@@ -935,7 +935,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 - [3 Encounters per Day](#8-player-characters-3-encounters-per-day)
 - [4 Encounters per Day](#8-player-characters-4-encounters-per-day)
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### 8 Player Characters: 1 Encounter per Day
 
@@ -965,7 +965,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 29 × 3 , CR 26 × 4 , CR 24 × 5 , CR 23 × 6 , CR 21 × 7 , CR 21 × 8 , CR 20 × 9 , CR 19 × 10 , CR 18 × 11 , CR 17 × 12 , CR 16 × 13 |
 | 20th+3 | CR 30 × 3 , CR 26 × 4 , CR 24 × 5 , CR 23 × 6 , CR 22 × 7 , CR 21 × 8 , CR 20 × 10 , CR 19 × 11 , CR 18 × 12 , CR 17 × 13 , CR 16 × 15 |
 
-[(Back to 8 Player Characters)](#8-player-characters)
+[▲ Back to 8 Player Characters](#8-player-characters)
 
 ### 8 Player Characters: 2 Encounters per Day
 
@@ -995,7 +995,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 27 × 3 , CR 25 × 4 , CR 23 × 5 , CR 22 × 6 , CR 21 × 7 , CR 20 × 8 , CR 19 × 9 , CR 17 × 10 , CR 16 × 12 , CR 15 × 13 , CR 14 × 14 |
 | 20th+3 | CR 28 × 3 , CR 25 × 4 , CR 24 × 5 , CR 22 × 6 , CR 21 × 7 , CR 20 × 9 , CR 18 × 10 , CR 17 × 11 , CR 16 × 13 , CR 15 × 14 , CR 14 × 15 |
 
-[(Back to 8 Player Characters)](#8-player-characters)
+[▲ Back to 8 Player Characters](#8-player-characters)
 
 ### 8 Player Characters: 3 Encounters per Day
 
@@ -1025,7 +1025,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 26 × 3 , CR 24 × 4 , CR 22 × 5 , CR 21 × 6 , CR 20 × 7 , CR 18 × 8 , CR 17 × 9 , CR 16 × 10 , CR 15 × 11 , CR 14 × 12 , CR 13 × 13 |
 | 20th+3 | CR 27 × 3 , CR 24 × 4 , CR 22 × 5 , CR 21 × 6 , CR 20 × 7 , CR 19 × 8 , CR 18 × 9 , CR 17 × 10 , CR 16 × 11 , CR 15 × 12 , CR 14 × 13 |
 
-[(Back to 8 Player Characters)](#8-player-characters)
+[▲ Back to 8 Player Characters](#8-player-characters)
 
 ### 8 Player Characters: 4 Encounters per Day
 
@@ -1055,7 +1055,7 @@ If any of the above assumptions do not hold, use easier encounters than those pr
 | 20th+2 | CR 29 × 2 , CR 24 × 3 , CR 22 × 4 , CR 21 × 5 , CR 19 × 6 , CR 17 × 7 , CR 16 × 8 , CR 15 × 9 , CR 14 × 10 , CR 13 × 11 , CR 12 × 12 |
 | 20th+3 | CR 30 × 2 , CR 25 × 3 , CR 23 × 4 , CR 21 × 5 , CR 20 × 6 , CR 18 × 7 , CR 17 × 8 , CR 16 × 9 , CR 15 × 10 , CR 14 × 11 , CR 13 × 12 |
 
-[(Back to 8 Player Characters)](#8-player-characters)
+[▲ Back to 8 Player Characters](#8-player-characters)
 
 ## Encounter Calculator
 
@@ -1066,61 +1066,61 @@ The following tables are used to design combat encounters containing monsters wi
 
 Example using these tables: A party of 4 × 5th-level characters are fighting 2 × CR 3 monsters and 4 × CR 1 monsters. Each CR 3 monster is worth 700 XP and each CR 1 monster is worth 200 XP, so the total base experience of the encounter is 2 × 700 XP + 4 × 200 XP = 2,200 XP. From the first table, since there are 4 player characters fighting 6 monsters, the experience adjustment factor is 2.39. The total adjusted experience of the encounter is therefore 2,200 XP × 2.39 = 5,258 XP, which is 5,258 XP / 4 = 1,315 XP per player character. From the second table, this corresponds to 2 encounters per day. The party can therefore be expected to expend roughly half its resources during this encounter.
 
-[(Back to Top)](#)
+[▲ Back to Top](#)
 
 ### Encounter Calculator: Experience Adjustment Factor
 
 | Monsters | 1 P.C. | 2 P.C. | 3 P.C. | 4 P.C. | 5 P.C. | 6 P.C. | 7 P.C. | 8 P.C. |
 | :------: | :----: | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
-| × 1 | 2.12 | 1.47 | 1.14 | 1.00 | 0.68 | 0.47 | 0.38 | 0.26 |
-| × 2 | 2.85 | 2.13 | 1.75 | 1.51 | 1.23 | 1.01 | 0.89 | 0.76 |
-| × 3 | 3.27 | 2.52 | 2.10 | 1.84 | 1.55 | 1.33 | 1.19 | 1.05 |
-| × 4 | 3.58 | 2.79 | 2.36 | 2.07 | 1.78 | 1.55 | 1.41 | 1.26 |
-| × 5 | 3.81 | 3.00 | 2.55 | 2.25 | 1.96 | 1.73 | 1.57 | 1.42 |
-| × 6 | 4.00 | 3.18 | 2.71 | 2.39 | 2.10 | 1.87 | 1.71 | 1.55 |
-| × 7 | 4.16 | 3.32 | 2.85 | 2.51 | 2.23 | 1.99 | 1.82 | 1.66 |
-| × 8 | 4.30 | 3.45 | 2.96 | 2.62 | 2.33 | 2.10 | 1.92 | 1.75 |
-| × 9 | 4.43 | 3.56 | 3.07 | 2.72 | 2.43 | 2.19 | 2.01 | 1.84 |
-| × 10 | 4.54 | 3.66 | 3.16 | 2.80 | 2.51 | 2.27 | 2.08 | 1.91 |
-| × 11 | 4.64 | 3.76 | 3.24 | 2.88 | 2.58 | 2.34 | 2.16 | 1.98 |
-| × 12 | 4.73 | 3.84 | 3.32 | 2.95 | 2.65 | 2.41 | 2.22 | 2.05 |
-| × 13 | 4.81 | 3.91 | 3.39 | 3.01 | 2.72 | 2.47 | 2.28 | 2.10 |
-| × 14 | 4.89 | 3.99 | 3.45 | 3.07 | 2.78 | 2.53 | 2.33 | 2.16 |
-| × 15 | 4.96 | 4.05 | 3.51 | 3.12 | 2.83 | 2.59 | 2.38 | 2.21 |
-| × 16 | 5.03 | 4.11 | 3.57 | 3.18 | 2.88 | 2.64 | 2.43 | 2.25 |
-| × 17 | 5.09 | 4.17 | 3.62 | 3.22 | 2.93 | 2.68 | 2.48 | 2.30 |
-| × 18 | 5.15 | 4.22 | 3.67 | 3.27 | 2.98 | 2.73 | 2.52 | 2.34 |
-| × 19 | 5.21 | 4.28 | 3.72 | 3.31 | 3.02 | 2.77 | 2.56 | 2.38 |
-| × 20 | 5.27 | 4.32 | 3.77 | 3.35 | 3.06 | 2.81 | 2.60 | 2.41 |
+|    × 1   |  2.12  |  1.47  |  1.14  |  1.00  |  0.68  |  0.47  |  0.38  |  0.26  |
+|    × 2   |  2.85  |  2.13  |  1.75  |  1.51  |  1.23  |  1.01  |  0.89  |  0.76  |
+|    × 3   |  3.27  |  2.52  |  2.10  |  1.84  |  1.55  |  1.33  |  1.19  |  1.05  |
+|    × 4   |  3.58  |  2.79  |  2.36  |  2.07  |  1.78  |  1.55  |  1.41  |  1.26  |
+|    × 5   |  3.81  |  3.00  |  2.55  |  2.25  |  1.96  |  1.73  |  1.57  |  1.42  |
+|    × 6   |  4.00  |  3.18  |  2.71  |  2.39  |  2.10  |  1.87  |  1.71  |  1.55  |
+|    × 7   |  4.16  |  3.32  |  2.85  |  2.51  |  2.23  |  1.99  |  1.82  |  1.66  |
+|    × 8   |  4.30  |  3.45  |  2.96  |  2.62  |  2.33  |  2.10  |  1.92  |  1.75  |
+|    × 9   |  4.43  |  3.56  |  3.07  |  2.72  |  2.43  |  2.19  |  2.01  |  1.84  |
+|   × 10   |  4.54  |  3.66  |  3.16  |  2.80  |  2.51  |  2.27  |  2.08  |  1.91  |
+|   × 11   |  4.64  |  3.76  |  3.24  |  2.88  |  2.58  |  2.34  |  2.16  |  1.98  |
+|   × 12   |  4.73  |  3.84  |  3.32  |  2.95  |  2.65  |  2.41  |  2.22  |  2.05  |
+|   × 13   |  4.81  |  3.91  |  3.39  |  3.01  |  2.72  |  2.47  |  2.28  |  2.10  |
+|   × 14   |  4.89  |  3.99  |  3.45  |  3.07  |  2.78  |  2.53  |  2.33  |  2.16  |
+|   × 15   |  4.96  |  4.05  |  3.51  |  3.12  |  2.83  |  2.59  |  2.38  |  2.21  |
+|   × 16   |  5.03  |  4.11  |  3.57  |  3.18  |  2.88  |  2.64  |  2.43  |  2.25  |
+|   × 17   |  5.09  |  4.17  |  3.62  |  3.22  |  2.93  |  2.68  |  2.48  |  2.30  |
+|   × 18   |  5.15  |  4.22  |  3.67  |  3.27  |  2.98  |  2.73  |  2.52  |  2.34  |
+|   × 19   |  5.21  |  4.28  |  3.72  |  3.31  |  3.02  |  2.77  |  2.56  |  2.38  |
+|   × 20   |  5.27  |  4.32  |  3.77  |  3.35  |  3.06  |  2.81  |  2.60  |  2.41  |
 
-[(Back to Encounter Calculator)](#encounter-calculator)
+[▲ Back to Encounter Calculator](#encounter-calculator)
 
 ### Encounter Calculator: Adjusted Experience per Player Character
 
-| Level | 1 Enc./Day | 2 Enc./Day | 3 Enc./Day | 4 Enc./Day |
-| :---: | ---------: | ---------: | ---------: | ---------: |
-| 1st | 150 XP | 125 XP | 100 XP | 75 XP |
-| 2nd | 300 XP | 250 XP | 200 XP | 150 XP |
-| 3rd | 600 XP | 500 XP | 400 XP | 300 XP |
-| 4th | 1,050 XP | 875 XP | 700 XP | 525 XP |
-| 5th | 1,650 XP | 1,375 XP | 1,100 XP | 825 XP |
-| 6th | 2,400 XP | 2,000 XP | 1,600 XP | 1,200 XP |
-| 7th | 3,300 XP | 2,750 XP | 2,200 XP | 1,650 XP |
-| 8th | 4,500 XP | 3,750 XP | 3,000 XP | 2,250 XP |
-| 9th | 5,100 XP | 4,250 XP | 3,400 XP | 2,550 XP |
-| 10th | 6,600 XP | 5,500 XP | 4,400 XP | 3,300 XP |
-| 11th | 8,400 XP | 7,000 XP | 5,600 XP | 4,200 XP |
-| 12th | 10,500 XP | 8,750 XP | 7,000 XP | 5,250 XP |
-| 13th | 13,200 XP | 11,000 XP | 8,800 XP | 6,600 XP |
-| 14th | 16,200 XP | 13,500 XP | 10,800 XP | 8,100 XP |
-| 15th | 19,500 XP | 16,250 XP | 13,000 XP | 9,750 XP |
-| 16th | 23,100 XP | 19,250 XP | 15,400 XP | 11,550 XP |
-| 17th | 27,000 XP | 22,500 XP | 18,000 XP | 13,500 XP |
-| 18th | 31,200 XP | 26,000 XP | 20,800 XP | 15,600 XP |
-| 19th | 35,700 XP | 29,750 XP | 23,800 XP | 17,850 XP |
-| 20th | 40,500 XP | 33,750 XP | 27,000 XP | 20,250 XP |
-| 20th+1 | 46,500 XP | 38,750 XP | 31,000 XP | 23,250 XP |
-| 20th+2 | 52,650 XP | 43,875 XP | 35,100 XP | 26,325 XP |
-| 20th+3 | 59,400 XP | 49,500 XP | 39,600 XP | 29,700 XP |
+|  Level | 1 Enc./Day | 2 Enc./Day | 3 Enc./Day | 4 Enc./Day |
+| :----: | ---------: | ---------: | ---------: | ---------: |
+|   1st  |     150 XP |     125 XP |     100 XP |      75 XP |
+|   2nd  |     300 XP |     250 XP |     200 XP |     150 XP |
+|   3rd  |     600 XP |     500 XP |     400 XP |     300 XP |
+|   4th  |   1,050 XP |     875 XP |     700 XP |     525 XP |
+|   5th  |   1,650 XP |   1,375 XP |   1,100 XP |     825 XP |
+|   6th  |   2,400 XP |   2,000 XP |   1,600 XP |   1,200 XP |
+|   7th  |   3,300 XP |   2,750 XP |   2,200 XP |   1,650 XP |
+|   8th  |   4,500 XP |   3,750 XP |   3,000 XP |   2,250 XP |
+|   9th  |   5,100 XP |   4,250 XP |   3,400 XP |   2,550 XP |
+|  10th  |   6,600 XP |   5,500 XP |   4,400 XP |   3,300 XP |
+|  11th  |   8,400 XP |   7,000 XP |   5,600 XP |   4,200 XP |
+|  12th  |  10,500 XP |   8,750 XP |   7,000 XP |   5,250 XP |
+|  13th  |  13,200 XP |  11,000 XP |   8,800 XP |   6,600 XP |
+|  14th  |  16,200 XP |  13,500 XP |  10,800 XP |   8,100 XP |
+|  15th  |  19,500 XP |  16,250 XP |  13,000 XP |   9,750 XP |
+|  16th  |  23,100 XP |  19,250 XP |  15,400 XP |  11,550 XP |
+|  17th  |  27,000 XP |  22,500 XP |  18,000 XP |  13,500 XP |
+|  18th  |  31,200 XP |  26,000 XP |  20,800 XP |  15,600 XP |
+|  19th  |  35,700 XP |  29,750 XP |  23,800 XP |  17,850 XP |
+|  20th  |  40,500 XP |  33,750 XP |  27,000 XP |  20,250 XP |
+| 20th+1 |  46,500 XP |  38,750 XP |  31,000 XP |  23,250 XP |
+| 20th+2 |  52,650 XP |  43,875 XP |  35,100 XP |  26,325 XP |
+| 20th+3 |  59,400 XP |  49,500 XP |  39,600 XP |  29,700 XP |
 
-[(Back to Encounter Calculator)](#encounter-calculator)
+[▲ Back to Encounter Calculator](#encounter-calculator)
