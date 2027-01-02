@@ -401,13 +401,13 @@ This page lists monsters from Dungeons and Dragons publications that have been r
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 16 (+3) | 14 (+2) | 15 (+2) | 09 (−1) | 11 (+0) | 10 (+0) |
+| 16 (+3) | 14 (+2) | 13 (+1) | 09 (−1) | 11 (+0) | 12 (+1) |
 
 - **Armor Class:** 14 (hide armor).
 - **Hit Points:** 97 (15d8+30).
 - **Speed:** 30 ft.
-- **Saving Throws:** CON +4.
-- **Skills:** Athletics +5, Intimidation +2, Survival +2.
+- **Saving Throws:** CON +3.
+- **Skills:** Athletics +5, Intimidation +3, Survival +2.
 - **Senses:** Passive Perception 10.
 - **Languages:** Any one language (usually Common).
 - **Challenge:** 2 (450 XP).
