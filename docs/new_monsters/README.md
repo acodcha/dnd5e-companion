@@ -97,13 +97,13 @@ This page lists new custom-made monsters to complement those from the official D
 
 |   STR   |   DEX   |   CON   |   INT   |   WIS   |   CHA   |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 20 (+5) | 15 (+2) | 16 (+3) | 09 (−1) | 14 (+2) | 11 (+0) |
+| 20 (+5) | 14 (+2) | 15 (+2) | 09 (−1) | 14 (+2) | 13 (+1) |
 
 - **Armor Class:** 14 (hide armor).
-- **Hit Points:** 150 (20d8+60).
+- **Hit Points:** 149 (23d8+46).
 - **Speed:** 30 ft.
-- **Saving Throws:** STR +8, CON +6.
-- **Skills:** Acrobatics +5, Athletics +8, Intimidation +3, Survival +5.
+- **Saving Throws:** STR +8, CON +5.
+- **Skills:** Acrobatics +5, Athletics +8, Intimidation +4, Survival +5.
 - **Senses:** Passive Perception 12.
 - **Languages:** Any one language (usually Common).
 - **Challenge:** 7 (2900 XP).
@@ -121,7 +121,7 @@ This page lists new custom-made monsters to complement those from the official D
 
 ***Actions***
 
-- **Multiattack.** The reaver makes three melee weapon attacks or two thrown javelin attacks.
+- **Multiattack.** The reaver makes three melee weapon attacks or two thrown handaxe attacks.
 - **Greataxe.** Melee Weapon Attack: +8, reach 5 ft, one target. Hit: 18 (2d12+5) slashing damage.
 - **Flail.** Melee Weapon Attack: +8, reach 5 ft, one target. Hit: 14 (2d8+5) bludgeoning damage.
 - **Handaxe (Melee).** Melee Weapon Attack: +8, reach 5 ft, one target. Hit: 10 (2d6+5) slashing damage.
